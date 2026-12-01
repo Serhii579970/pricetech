@@ -24,6 +24,9 @@ LEGACY_FILE = ROOT / "products.json"  # місце збереження в ст�
 BACKUP_DIR = DATA_DIR / "backup"
 BACKUP_KEEP = int(os.environ.get("BACKUP_KEEP", "14"))  # скільки добових копій тримати
 SILPO_PAGES_DIR = ROOT / "pages_silpo"  # збережені сторінки silpo.ua/category/... (.html/.htm/.txt)
+RUKAV_PAGES_DIR = ROOT / "pages_rukavychka"  # збережені сторінки market.rukavychka.ua (.html/.htm/.txt)
+RUKAV_ENABLED = os.environ.get("RUKAV_ENABLED", "1").strip().lower() not in ("0", "false", "no", "")
+RUKAV_STORE = "Рукавичка"
 CSV_FILE = ROOT / "atb_export.csv"
 ATB_SITE = "https://www.atbmarket.com"
 PAGES_DIR = ROOT / "pages"  # збережені сторінки категорій atbmarket.com (.html/.htm/.txt)
@@ -168,7 +171,7 @@ CAT_EMOJI = [("морозив", "🍦"), ("пельмен", "🥟"), ("варе�
              ("ковбас", "🌭"), ("сосиск", "🌭"), ("делікатес", "🥓"), ("пиво", "🍺"), ("алкогол", "🍷"),
              ("вино", "🍷"), ("цукерк", "🍬"), ("шоколад", "🍫"), ("печиво", "🍪"), ("вафл", "🧇"),
              ("круасан", "🥐"), ("горіх", "🥜"), ("сухофрукт", "🥜"), ("соління", "🥒"), ("батончик", "🍫"),
-             ("молоч", "🥛"), ("сир", "🧀"), ("кава", "☕"), ("чай", "🍵"), ("м'яс", "🍖")]
+             ("молоч", "🥛"), ("сир", "🧀"), ("кава", "☕"), ("чай", "🍵"), ("м'яс", "🍖"), ("акці", "🏷️")]
 
 
 def emoji_for(category):
@@ -345,6 +348,76 @@ def read_silpo_pages():
     return rows
 
 
+def _rukav_text(s):
+    return " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", s or "")).split())
+
+
+def _rukav_name(s):
+    """Рукавичка пише назви ВЕЛИКИМИ літерами — робимо звичайний регістр."""
+    s = _rukav_text(s)
+    return (s[:1].upper() + s[1:].lower()) if s.isupper() else s
+
+
+def parse_rukav_html(text):
+    """Картки товарів <div class="fm-module-item"> зі збереженої сторінки market.rukavychka.ua."""
+    page_cat = "Акції та пропозиції"  # головна сторінка: там лише акційні товари
+    bc = re.search(r'class="breadcrumb fm-breadcrumb"[^>]*>(.*?)</ul>', text, re.S)
+    if bc:
+        crumbs = [_rukav_text(c) for c in re.findall(r"<li\b.*?</li>", bc.group(1), re.S)]
+        crumbs = [c for c in crumbs if c]
+        if crumbs:
+            page_cat = crumbs[-1]
+    rows = []
+    for card in re.split(r'(?=<div class="fm-module-item\b)', text)[1:]:
+        card = card.split('<div class="fm-module-overlay">')[0]
+        t = re.search(r'fm-module-title">\s*<a href="([^"]+)">(.*?)</a>', card, re.S)
+        p = re.search(r'fm-module-price-new[^"]*">\s*([\d\s.,]+)\s*грн', card)
+        if not t or not p:
+            continue  # немає назви або ціни
+        old = re.search(r'fm-module-price-old">\s*([\d\s.,]+)\s*грн', card)
+        code = re.search(r"Код товару:\s*(\w+)", card)
+        pid = re.search(r'name="product_id"\s+value="(\d+)"', card)
+        img = re.search(r'<div class="fm-module-img">.*?<img[^>]*?\ssrc="([^"]+)"', card, re.S)
+        sticker = re.search(r'fm-module-stickers-sticker[^"]*">\s*([^<]+?)\s*</div>', card)
+        cat = page_cat.replace("\u2019", "'")
+        href = htmllib.unescape(t.group(1)).strip()
+        image = htmllib.unescape(img.group(1)).strip() if img else None
+        if image and image.startswith("//"):
+            image = "https:" + image
+        key = code.group(1) if code else (pid.group(1) if pid else href)
+        rows.append({
+            "key": "rukavychka:" + key,
+            "name": _rukav_name(t.group(2)),
+            "brand": cat,
+            "category": cat,
+            "price": p.group(1).replace(" ", "").replace(",", "."),
+            "old": old.group(1).replace(" ", "").replace(",", ".") if old else None,
+            "deal": None,  # якщо є стара ціна, normalize() підставить «−N%»
+            "emoji": emoji_for(cat),
+            "store": RUKAV_STORE,
+            "image": image if image and image.startswith("https://") else None,
+            "link": href if href.startswith("https://") else None,
+        })
+    return rows
+
+
+def read_rukav_pages():
+    rows, seen = [], set()
+    if not RUKAV_PAGES_DIR.is_dir():
+        return rows
+    for f in sorted(f for f in RUKAV_PAGES_DIR.glob("*") if f.suffix.lower() in (".html", ".htm", ".txt")):
+        try:
+            got = parse_rukav_html(f.read_text(encoding="utf-8", errors="replace"))
+        except Exception as e:
+            log("  Рукавичка (сторінка) %s: помилка %r" % (f.name, e))
+            continue
+        new = [r for r in got if r["key"] not in seen]  # дублікати між файлами відкидаємо
+        seen.update(r["key"] for r in new)
+        log("  Рукавичка (сторінка) %s: знайдено %d, нових %d" % (f.name, len(got), len(new)))
+        rows += new
+    return rows
+
+
 def fetch_silpo():
     """Усі товари заданих категорій Сільпо -> рядки у нашому форматі."""
     titles = silpo_section_titles()
@@ -455,6 +528,11 @@ def update():
             except Exception as e:
                 carry_silpo = True
                 log("ПОМИЛКА Сільпо (лишаю попередні товари):", repr(e))
+        if RUKAV_ENABLED:
+            rukav = read_rukav_pages()  # збережені сторінки з архіву (папка pages_rukavychka/)
+            if rukav:
+                rows += rukav
+                sources.append("збережені сторінки market.rukavychka.ua (папка pages_rukavychka/)")
         fresh = normalize(dedupe(rows))
         # Те, що вже було в data/products.json, але джерело зараз не віддало, — переносимо далі.
         have = {p["id"] for p in fresh}
