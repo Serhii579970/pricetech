@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
 
     <!-- Власні стилі PriceTech -->
-    <link rel="stylesheet" href="map.css">
+    <link rel="stylesheet" href="map-prototype/map.css">
     <link rel="stylesheet" href="avatar.css">
 </head>
 <body>
@@ -74,7 +74,7 @@
                 <label class="map-search" for="nameSearch">
                     <span>⌕</span>
                     <input id="nameSearch" type="search" placeholder="Пошук магазину або адреси..." autocomplete="off">
-                    <button type="button" id="clear-search" title="Очистити пошук" aria-label="Очистити пошук">&times;</button>
+                    
                 </label>
 
                 <button class="location-button" id="geoBtn" type="button">
@@ -262,15 +262,15 @@
 </div>
 
 <!-- 1. Бази даних магазинів та міст -->
-<script src="storesDB.js"></script>
-<script src="citiesDB.js"></script>
+<script src="map-prototype/storesDB.js"></script>
+<script src="map-prototype/citiesDB.js"></script>
 
 <!-- 2. Бібліотека Leaflet та MarkerCluster -->
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 
 <!-- 3. Логіка карти та аватар -->
-<script src="app.js"></script>
+<script src="map-prototype/app.js"></script>
 <script type="module" src="avatar.js"></script>
 </body>
 </html>

@@ -7,7 +7,6 @@
     --panel-light: #102139;
     --green: #19e99b;
     --green-dark: #08c987;
-    --blue: #38bdf8;
     --white: #fff;
     --muted: #91a2b9;
     --border: rgba(255,255,255,.09);
@@ -19,7 +18,6 @@ body {
     color: var(--white);
     font-family: Arial, sans-serif;
 }
-body.pt-fullscreen-lock { overflow: hidden; }
 button, input { font: inherit; }
 button { cursor: pointer; }
 
@@ -103,7 +101,7 @@ button { cursor: pointer; }
 .location small { color: var(--muted); font-size: 11px; }
 .location p { font-size: 12px; margin-top: 4px; }
 .top-actions { display: flex; align-items: center; gap: 17px; }
-.icon-button { background: transparent; border: none; color: white; font-size: 23px; text-decoration: none; }
+.icon-button { background: transparent; border: none; color: white; font-size: 23px; }
 .avatar {
     width: 37px; height: 37px; border-radius: 50%;
     background: linear-gradient(135deg, #1ceca0, #087a9c);
@@ -119,1038 +117,147 @@ button { cursor: pointer; }
 .eyebrow { color: var(--green); font-size: 10px; letter-spacing: 2px; }
 .page-heading h1 { font-size: 29px; margin: 8px 0; }
 .page-heading p { color: var(--muted); font-size: 13px; }
-
-/* Оболонка локатора (пошук + карта + список + сповіщення) */
-.map-locator-shell {
-    position: relative;
+.map-status {
+    color: #9db0c6; font-size: 11px;
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 20px; padding: 9px 12px; white-space: nowrap;
 }
+.status-dot { display: inline-block; width: 7px; height: 7px; background: var(--green); border-radius: 50%; margin-right: 6px; }
 
 /* Пошук */
-.map-search-row { display: flex; gap: 12px; margin-bottom: 18px; align-items: stretch; }
-.city-search-wrapper {
-    position: relative;
-    width: 240px;
-    flex-shrink: 0;
-}
-.city-search-wrapper input {
-    width: 100%;
-    height: 100%;
-    padding: 13px 16px;
-    background: var(--panel-light);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    color: var(--white);
-    outline: none;
-    transition: border-color .2s;
-}
-.city-search-wrapper input::placeholder { color: var(--muted); }
-.city-search-wrapper input:focus { border-color: rgba(25,233,155,.55); }
-
-.pt-autocomplete-list {
-    position: absolute;
-    top: calc(100% + 4px);
-    left: 0;
-    right: 0;
-    background: var(--panel);
-    border: 1px solid rgba(25,233,155,.25);
-    border-radius: 10px;
-    list-style: none;
-    max-height: 240px;
-    overflow-y: auto;
-    box-shadow: 0 10px 28px rgba(0,0,0,.45);
-    display: none;
-    z-index: 1200;
-}
-.pt-autocomplete-list li {
-    padding: 10px 14px;
-    cursor: pointer;
-    border-bottom: 1px solid var(--border);
-    font-size: 13px;
-    color: #d6e1ee;
-}
-.pt-autocomplete-list li:last-child { border-bottom: none; }
-.pt-autocomplete-list li:hover {
-    background: rgba(25,233,155,.12);
-    color: var(--green);
-}
-
+.map-search-row { display: flex; gap: 12px; margin-bottom: 18px; }
 .map-search {
     flex: 1; display: flex; align-items: center; gap: 12px;
     padding: 13px 16px; background: var(--panel-light);
     border: 1px solid var(--border); border-radius: 12px;
 }
-.map-search:focus-within { border-color: rgba(25,233,155,.55); }
 .map-search > span { color: var(--green); font-size: 21px; }
 .map-search input { flex: 1; min-width: 0; background: transparent; border: 0; outline: 0; color: white; }
 .map-search input::placeholder { color: var(--muted); }
-.map-search button { border: 0; background: transparent; color: var(--muted); font-size: 22px; line-height: 1; }
-.map-search button:hover { color: var(--white); }
-
+.map-search button { border: 0; background: transparent; color: var(--muted); font-size: 22px; }
 .location-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 7px;
-    padding: 0 18px;
-    border: 1px solid rgba(25,233,155,.35);
-    border-radius: 12px;
-    background: rgba(25,233,155,.08);
-    color: var(--green);
-    font-size: 13px;
-    font-weight: bold;
-    white-space: nowrap;
-    transition: .2s;
+    padding: 0 17px; border: 1px solid rgba(25,233,155,.35);
+    border-radius: 12px; background: rgba(25,233,155,.08);
+    color: var(--green); font-size: 12px; font-weight: bold;
 }
-.location-button:hover { background: rgba(25,233,155,.16); }
-.location-button.pt-btn-secondary {
-    background: rgba(239,77,72,.14);
-    border-color: rgba(239,77,72,.45);
-    color: #ff9c99;
-}
-.location-button.pt-btn-secondary:hover { background: rgba(239,77,72,.22); }
-.location-button:disabled { opacity: .65; cursor: not-allowed; }
 
 /* Карта та список */
 .map-workspace {
-    display: grid;
-    grid-template-columns: minmax(0, 1.55fr) minmax(300px, .85fr);
-    gap: 17px;
-    align-items: stretch;
+    display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(285px, .85fr);
+    gap: 17px; align-items: stretch;
 }
-
-/* Повноекранний режим оболонки локатора */
-.map-locator-shell:fullscreen,
-.map-locator-shell:-webkit-full-screen {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    width: 100vw;
-    height: 100vh;
-    padding: 14px;
-    background: var(--bg);
-    overflow: hidden;
-}
-.map-locator-shell.is-fullscreen {
-    position: fixed;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    width: 100vw;
-    height: 100vh;
-    padding: 14px;
-    background: var(--bg);
-    overflow: hidden;
-    z-index: 9999;
-}
-
-.map-locator-shell:fullscreen .map-search-row,
-.map-locator-shell:-webkit-full-screen .map-search-row,
-.map-locator-shell.is-fullscreen .map-search-row {
-    margin-bottom: 0;
-    flex-shrink: 0;
-}
-
-.map-locator-shell:fullscreen .map-workspace,
-.map-locator-shell:-webkit-full-screen .map-workspace,
-.map-locator-shell.is-fullscreen .map-workspace {
-    flex: 1 1 auto;
-    min-height: 0;
-    gap: 14px;
-}
-
-.map-locator-shell.is-stores-collapsed .map-workspace {
-    grid-template-columns: minmax(0, 1fr);
-}
-.map-locator-shell.is-stores-collapsed .stores-panel {
-    display: none;
-}
-
-.map-locator-shell:fullscreen .map-card,
-.map-locator-shell:-webkit-full-screen .map-card,
-.map-locator-shell.is-fullscreen .map-card,
-.map-locator-shell:fullscreen .stores-panel,
-.map-locator-shell:-webkit-full-screen .stores-panel,
-.map-locator-shell.is-fullscreen .stores-panel {
-    height: 100%;
-    min-height: 0;
-}
-
-.map-locator-shell:fullscreen .map-placeholder,
-.map-locator-shell:-webkit-full-screen .map-placeholder,
-.map-locator-shell.is-fullscreen .map-placeholder {
-    flex: 1 1 auto;
-    height: auto;
-    min-height: 0;
-    max-height: none;
-}
-
-.map-locator-shell:fullscreen .store-list,
-.map-locator-shell:-webkit-full-screen .store-list,
-.map-locator-shell.is-fullscreen .store-list {
-    flex: 1 1 auto;
-    min-height: 0;
-    max-height: none;
-}
-
-/* Стандартний zoom Leaflet прихований — замість нього завжди працює панель PriceTech */
-.leaflet-control-zoom {
-    display: none;
-}
-
-/* Панель керування картою (масштаб завжди видимий, додаткові кнопки — у повноекранному режимі) */
-.pt-fs-map-controls {
-    display: flex;
-    position: absolute;
-    top: 14px;
-    left: 14px;
-    z-index: 1000;
-    flex-direction: column;
-    gap: 10px;
-    pointer-events: auto;
-}
-
-.pt-fs-control-group {
-    display: flex;
-    flex-direction: column;
-    background: rgba(11, 25, 45, 0.94);
-    border: 1px solid rgba(25, 233, 155, 0.28);
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-    backdrop-filter: blur(8px);
-}
-
-.pt-fs-only-group {
-    display: none;
-}
-.map-locator-shell:fullscreen .pt-fs-only-group,
-.map-locator-shell:-webkit-full-screen .pt-fs-only-group,
-.map-locator-shell.is-fullscreen .pt-fs-only-group {
-    display: flex;
-}
-
-.pt-fs-ctrl-btn {
-    width: 40px;
-    height: 38px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: transparent;
-    border: 0;
-    border-bottom: 1px solid var(--border);
-    color: #dce6f2;
-    transition: background .15s, color .15s;
-}
-.pt-fs-ctrl-btn:last-child {
-    border-bottom: 0;
-}
-.pt-fs-ctrl-btn:hover {
-    background: rgba(25, 233, 155, 0.14);
-    color: var(--green);
-}
-.pt-fs-ctrl-btn:focus-visible {
-    outline: 2px solid var(--green);
-    outline-offset: -2px;
-}
-.pt-fs-ctrl-btn.active {
-    background: rgba(25, 233, 155, 0.2);
-    color: var(--green);
-}
-
-.pt-fs-zoom-badge {
-    width: 40px;
-    height: 24px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--green);
-    background: rgba(16, 33, 57, 0.9);
-    border-bottom: 1px solid var(--border);
-    user-select: none;
-}
-
 .map-card, .stores-panel {
     min-width: 0; background: var(--panel);
     border: 1px solid var(--border); border-radius: 15px; padding: 16px;
 }
-.map-card { display: flex; flex-direction: column; }
 .map-card-top, .stores-heading {
     display: flex; align-items: center; justify-content: space-between;
     gap: 12px; margin-bottom: 14px;
 }
 .map-card-top h2, .stores-heading h2 { font-size: 15px; }
-.map-card-top p, .stores-heading p { color: var(--muted); font-size: 11px; margin-top: 4px; }
-.map-card-actions { display: flex; align-items: center; gap: 10px; }
+.map-card-top p, .stores-heading p { color: var(--muted); font-size: 10px; margin-top: 5px; }
 .map-count { color: var(--muted); font-size: 11px; white-space: nowrap; }
 .map-count strong { color: var(--green); font-size: 15px; }
 
-/* Кнопка відкриття планувальника маршруту */
-.planner-toggle-button {
-    height: 34px;
-    padding: 0 12px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    background: var(--panel-light);
-    color: #d6e1ee;
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    font-size: 12px;
-    font-weight: 700;
-    white-space: nowrap;
-    transition: .2s;
-}
-.planner-toggle-button:hover,
-.planner-toggle-button.active {
-    border-color: rgba(25,233,155,.5);
-    background: rgba(25,233,155,.14);
-    color: var(--green);
-}
-.pt-planner-badge {
-    min-width: 18px;
-    height: 18px;
-    padding: 0 5px;
-    border-radius: 999px;
-    background: var(--green);
-    color: #06150f;
-    font-size: 10px;
-    font-weight: 900;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    line-height: 1;
-}
-.pt-planner-badge[hidden] { display: none; }
-
-.fullscreen-button {
-    width: 34px;
-    height: 34px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--panel-light);
-    color: #c7d4e5;
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    transition: .2s;
-}
-.fullscreen-button:hover {
-    border-color: rgba(25,233,155,.45);
-    color: var(--green);
-}
-
-/* Контейнер реальної карти Leaflet */
+/* Це стилізований макет, який згодом замінить справжня карта */
 .map-placeholder {
-    position: relative;
-    flex: 1 1 auto;
-    min-height: 535px;
-    height: calc(100vh - 255px);
-    max-height: 720px;
+    position: relative; min-height: 535px; height: calc(100vh - 255px);
+    max-height: 720px; overflow: hidden; border-radius: 12px;
+    background: #10243b; isolation: isolate;
+}
+.map-art {
+    position: absolute; inset: -3%; transform: scale(1);
+    transform-origin: center; transition: transform .25s ease;
     overflow: hidden;
-    border-radius: 12px;
-    background: #10243b;
-    isolation: isolate;
+    background-color: #142b43;
+    background-image:
+        radial-gradient(ellipse at 20% 22%, rgba(29,70,91,.65), transparent 24%),
+        radial-gradient(ellipse at 80% 78%, rgba(28,75,70,.45), transparent 25%),
+        repeating-linear-gradient(28deg, transparent 0 52px, rgba(66,96,119,.24) 53px 56px, transparent 57px 105px),
+        repeating-linear-gradient(112deg, transparent 0 68px, rgba(74,103,127,.22) 69px 72px, transparent 73px 132px);
 }
-#map {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 1;
+.map-water {
+    position: absolute; width: 125%; height: 75px; left: -10%; top: 53%;
+    transform: rotate(-24deg); background: rgba(18,87,116,.32);
+    border: 1px solid rgba(60,151,180,.22); filter: blur(1px);
 }
-.map-placeholder.is-picking-start #map {
-    cursor: crosshair;
+.map-park { position: absolute; background: rgba(25,116,91,.25); border: 1px solid rgba(70,166,127,.18); border-radius: 45% 55% 38% 62%; }
+.park-one { width: 145px; height: 105px; left: 8%; top: 10%; transform: rotate(22deg); }
+.park-two { width: 180px; height: 125px; right: 5%; bottom: 8%; transform: rotate(-18deg); }
+.road {
+    position: absolute; height: 9px; background: #344d68;
+    border: 1px solid rgba(139,164,187,.38); border-radius: 10px;
+    box-shadow: 0 0 0 2px rgba(8,22,39,.4);
 }
+.road-a { width: 120%; top: 19%; left: -8%; transform: rotate(18deg); }
+.road-b { width: 115%; top: 48%; left: -6%; transform: rotate(-12deg); }
+.road-c { width: 110%; top: 78%; left: -4%; transform: rotate(13deg); }
+.road-d { width: 9px; height: 120%; left: 24%; top: -8%; transform: rotate(17deg); }
+.road-e { width: 9px; height: 120%; left: 57%; top: -8%; transform: rotate(-11deg); }
+.road-f { width: 9px; height: 120%; left: 82%; top: -8%; transform: rotate(21deg); }
+.road-g { width: 75%; top: 34%; left: 13%; transform: rotate(39deg); height: 6px; opacity: .7; }
+.road-h { width: 70%; top: 65%; left: 24%; transform: rotate(-38deg); height: 6px; opacity: .7; }
+.road-i { width: 60%; top: 91%; left: 10%; transform: rotate(-5deg); height: 5px; opacity: .6; }
+.road-label { position: absolute; color: rgba(190,211,224,.55); font-size: 8px; letter-spacing: 1.5px; }
+.label-one { top: 25%; left: 37%; transform: rotate(-12deg); }
+.label-two { top: 58%; left: 12%; transform: rotate(18deg); }
+.label-three { bottom: 14%; right: 13%; transform: rotate(-35deg); }
 
-/* Підказка вибору точки старту на карті */
-.pt-map-pick-hint {
-    position: absolute;
-    top: 14px;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 1005;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 8px 12px;
-    border-radius: 10px;
-    background: rgba(11, 25, 45, 0.96);
-    border: 1px solid rgba(56, 189, 248, 0.55);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-    font-size: 12px;
-    color: #e6f1ff;
-    white-space: nowrap;
-}
-.pt-map-pick-hint[hidden] { display: none; }
-.pt-map-pick-hint button {
-    border: 1px solid rgba(255,255,255,.16);
-    background: rgba(255,255,255,.08);
-    color: var(--white);
-    border-radius: 6px;
-    padding: 4px 8px;
-    font-size: 11px;
-    font-weight: 700;
-}
-.pt-map-pick-hint button:hover {
-    background: rgba(239,77,72,.25);
-    border-color: rgba(239,77,72,.5);
-}
-
-/* Маркери локацій магазинів у стилі іконок .store-logo */
-.pt-store-marker {
-    background: transparent;
-    border: 0;
-}
-.pt-store-pin {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 34px;
-    height: 42px;
-    filter: drop-shadow(0 3px 6px rgba(5, 13, 28, 0.55));
-    transition: transform .16s ease, filter .16s ease;
-    transform-origin: bottom center;
-}
-.pt-store-marker:hover .pt-store-pin {
-    transform: scale(1.12);
-    filter: drop-shadow(0 5px 10px rgba(5, 13, 28, 0.7));
-}
-.pt-store-pin-badge {
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 900;
-    font-size: 10px;
-    line-height: 1;
-    background: #ffffff;
-    color: #e53b35;
-    border: 2.5px solid #0b192d;
-    box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.85);
-}
-.pt-store-pin-tail {
-    width: 0;
-    height: 0;
-    margin-top: -2px;
-    border-left: 6px solid transparent;
-    border-right: 6px solid transparent;
-    border-top: 9px solid #0b192d;
-}
-
-/* Брендові кольори точок локацій (синхронно з .store-logo) */
-.pt-store-pin-badge.logo-atb {
-    background: #ffffff;
-    color: #1261c8;
-    font-size: 9.5px;
-    letter-spacing: -0.3px;
-}
-.pt-store-pin-badge.logo-silpo {
-    background: #ffffff;
-    color: #e64b46;
-    font-size: 16px;
-}
-.pt-store-pin-badge.logo-varus {
-    background: #f58220;
-    color: #ffffff;
-    font-size: 15px;
-    box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.45);
-}
-.pt-store-pin-badge.logo-aushan {
-    background: #ffffff;
-    color: #e23f38;
-    font-size: 16px;
-}
-.pt-store-pin-badge.logo-default {
-    background: var(--green);
-    color: #06150f;
-    font-size: 11px;
-    box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.4);
-}
-
-/* Підсвітка обраного магазину на карті */
-.pt-store-marker.is-selected .pt-store-pin {
-    transform: scale(1.16);
-    filter: drop-shadow(0 0 8px rgba(25, 233, 155, 0.7));
-}
-.pt-store-marker.is-selected .pt-store-pin-badge {
-    border-color: var(--green);
-    box-shadow: 0 0 0 3px rgba(25, 233, 155, 0.3);
-}
-.pt-store-marker.is-selected .pt-store-pin-tail {
-    border-top-color: var(--green);
-}
-
-/* Нумеровані маркери зупинок маршруту та кастомний старт */
-.pt-waypoint-marker,
-.pt-custom-start-marker {
-    background: transparent;
-    border: 0;
-}
-.pt-waypoint-badge {
-    width: 26px;
-    height: 26px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--green);
-    color: #06150f;
-    border: 2.5px solid #0b192d;
-    font-size: 12px;
-    font-weight: 900;
-    box-shadow: 0 2px 8px rgba(5, 13, 28, 0.65), 0 0 0 2px rgba(25, 233, 155, 0.35);
-}
-.pt-custom-start-pin {
-    width: 26px;
-    height: 26px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #f59e0b;
-    color: #0b192d;
-    border: 2.5px solid #ffffff;
-    font-size: 12px;
-    font-weight: 900;
-    box-shadow: 0 2px 10px rgba(5, 13, 28, 0.65), 0 0 0 5px rgba(245, 158, 11, 0.28);
-}
-
-/* Кластер магазинів у тому ж стилі круглої іконки */
-.pt-cluster-icon {
-    background: transparent;
-    border: 0;
-}
-.pt-cluster-badge {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--green);
-    color: #06150f;
-    border: 3px solid #0b192d;
-    font-size: 13px;
-    font-weight: 900;
-    box-shadow: 0 3px 10px rgba(5, 13, 28, 0.55), inset 0 0 0 1.5px rgba(255, 255, 255, 0.35);
-    transition: transform .15s ease;
-}
-.pt-cluster-icon:hover .pt-cluster-badge {
-    transform: scale(1.08);
-}
-
-/* Точка геолокації користувача */
-.pt-user-marker {
-    background: transparent;
-    border: 0;
-}
-.pt-user-pin {
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    background: #11baff;
-    border: 2.5px solid #ffffff;
-    box-shadow: 0 0 0 6px rgba(17, 186, 255, 0.28), 0 2px 8px rgba(5, 13, 28, 0.5);
-}
-
-/* Темна стилізація Leaflet popup у стилі PriceTech */
-.leaflet-popup-content-wrapper {
-    background: var(--panel);
-    color: var(--white);
-    border: 1px solid rgba(25,233,155,.28);
-    border-radius: 12px;
-    box-shadow: 0 10px 26px rgba(0,0,0,.45);
-}
-.leaflet-popup-tip {
-    background: var(--panel);
-    border: 1px solid rgba(25,233,155,.28);
-}
-.leaflet-container a.leaflet-popup-close-button {
-    color: var(--muted);
-    padding: 6px 8px 0 0;
-}
-.leaflet-container a.leaflet-popup-close-button:hover {
-    color: var(--white);
-}
-
-.pt-infowindow {
-    min-width: 220px;
-}
-.pt-infowindow h4 {
-    margin: 0 0 5px;
-    font-size: 14px;
-    color: var(--green);
-}
-.pt-infowindow p {
-    margin: 0 0 6px;
-    font-size: 12px;
-    color: #d6e1ee;
-    line-height: 1.4;
-}
-.pt-popup-route-actions {
-    display: flex;
-    gap: 8px;
-    margin-top: 10px;
-}
-.pt-popup-route-btn {
-    flex: 1;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    padding: 7px 10px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    background: var(--panel-light);
-    color: var(--white);
-    font-size: 12px;
-    font-weight: 700;
-    transition: .15s;
-}
-.pt-popup-route-btn[data-route-mode="car"]:hover {
-    background: #1765d1;
-    border-color: #38bdf8;
-    color: var(--white);
-}
-.pt-popup-route-btn[data-route-mode="foot"]:hover {
-    background: var(--green);
-    border-color: var(--green);
-    color: #06150f;
-}
-.pt-popup-plan-btn {
-    width: 100%;
-    margin-top: 7px;
-    padding: 7px 10px;
-    border: 1px solid rgba(25, 233, 155, 0.35);
-    border-radius: 8px;
-    background: rgba(25, 233, 155, 0.1);
-    color: var(--green);
-    font-size: 12px;
-    font-weight: 700;
-    transition: .15s;
-}
-.pt-popup-plan-btn:hover {
-    background: rgba(25, 233, 155, 0.2);
-}
-.pt-popup-plan-btn.in-plan {
-    background: rgba(25, 233, 155, 0.22);
-    border-color: var(--green);
-    color: #b7ffe4;
-}
-
-/* Плаваюча панель планувальника маршруту на карті */
-.pt-route-panel {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    width: 325px;
-    max-width: calc(100% - 24px);
-    max-height: calc(100% - 24px);
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    background: rgba(11, 25, 45, 0.96);
-    border: 1px solid rgba(25, 233, 155, 0.32);
-    border-radius: 12px;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
-    padding: 12px 14px;
-    z-index: 1000;
-    backdrop-filter: blur(8px);
-    overflow-y: auto;
-}
-.pt-route-panel[hidden] { display: none; }
-.pt-route-panel::-webkit-scrollbar { width: 5px; }
-.pt-route-panel::-webkit-scrollbar-thumb {
-    background: rgba(255,255,255,.16);
-    border-radius: 6px;
-}
-
-.pt-route-panel-header {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 10px;
-}
-.pt-route-destination {
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-    min-width: 0;
-}
-.pt-route-destination strong {
-    font-size: 13px;
-    color: var(--green);
-    line-height: 1.3;
-}
-.pt-route-destination span {
-    font-size: 11px;
-    color: var(--muted);
-    line-height: 1.3;
-}
-.pt-route-close {
-    flex-shrink: 0;
-    width: 26px;
-    height: 26px;
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    background: var(--panel-light);
-    color: #c5d3e3;
-    font-size: 17px;
-    line-height: 1;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    transition: .15s;
-}
-.pt-route-close:hover {
-    background: rgba(239,77,72,.2);
-    border-color: rgba(239,77,72,.45);
-    color: var(--white);
-}
-
-.pt-route-modes {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-}
-.pt-route-mode-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    padding: 7px 10px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    background: var(--panel-light);
-    color: #d6e1ee;
-    font-size: 12px;
-    font-weight: 700;
-    transition: .15s;
-}
-.pt-route-mode-btn:hover { background: #162c4a; }
-.pt-route-mode-btn.active[data-mode="car"] {
-    background: #1765d1;
-    border-color: #38bdf8;
-    color: var(--white);
-}
-.pt-route-mode-btn.active[data-mode="foot"] {
-    background: var(--green);
-    border-color: var(--green);
-    color: #06150f;
-}
-
-/* Секції планувальника */
-.pt-planner-section {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-.pt-planner-label-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-}
-.pt-planner-label {
-    font-size: 11px;
-    font-weight: 700;
-    color: #b4c6dc;
-    text-transform: uppercase;
-    letter-spacing: 0.4px;
-}
-.pt-planner-mini-actions {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-.pt-planner-link-btn {
-    border: 0;
-    background: transparent;
-    color: var(--green);
-    font-size: 11px;
-    font-weight: 700;
-    padding: 0;
-    transition: opacity .15s, color .15s;
-}
-.pt-planner-link-btn:hover:not(:disabled) { color: #8affcd; }
-.pt-planner-link-btn:disabled { opacity: 0.4; cursor: not-allowed; }
-.pt-planner-link-btn.pt-danger-link { color: #ff9c99; }
-.pt-planner-link-btn.pt-danger-link:hover:not(:disabled) { color: #ffc1bf; }
-
-.pt-start-mode-group {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 5px;
-}
-.pt-start-mode-btn {
-    padding: 6px 6px;
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    background: var(--panel-light);
-    color: #c7d4e5;
-    font-size: 11px;
-    font-weight: 700;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    transition: .15s;
-}
-.pt-start-mode-btn:hover { background: #162c4a; }
-.pt-start-mode-btn.active {
-    background: rgba(56, 189, 248, 0.18);
-    border-color: rgba(56, 189, 248, 0.55);
-    color: #7dd3fc;
-}
-.pt-start-status {
-    font-size: 11px;
-    color: var(--muted);
-    line-height: 1.35;
-}
-
-/* Список зупинок маршруту */
-.pt-route-stops-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    max-height: 175px;
-    overflow-y: auto;
-    padding-right: 2px;
-}
-.pt-route-stops-list::-webkit-scrollbar { width: 5px; }
-.pt-route-stops-list::-webkit-scrollbar-thumb {
-    background: rgba(255,255,255,.15);
-    border-radius: 6px;
-}
-.pt-route-stops-empty {
-    font-size: 11px;
-    color: var(--muted);
-    background: rgba(16, 33, 57, 0.7);
-    border: 1px dashed var(--border);
-    border-radius: 8px;
-    padding: 10px;
-    line-height: 1.45;
-}
-.pt-route-stops-empty strong { color: var(--green); }
-
-.pt-route-stop-item {
-    display: grid;
-    grid-template-columns: 22px minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 8px;
-    padding: 7px 8px;
-    border-radius: 8px;
-    background: var(--panel-light);
-    border: 1px solid var(--border);
-}
-.pt-route-stop-num {
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    background: var(--green);
-    color: #06150f;
-    font-size: 11px;
-    font-weight: 900;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-}
-.pt-route-stop-info {
-    min-width: 0;
-}
-.pt-route-stop-info strong {
-    display: block;
-    font-size: 12px;
-    color: var(--white);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-.pt-route-stop-info small {
-    display: block;
-    font-size: 10px;
-    color: var(--muted);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    margin-top: 2px;
-}
-.pt-route-stop-leg {
-    display: inline-block;
-    margin-top: 3px;
-    font-size: 10px;
-    color: #7dd3fc;
-    font-weight: 700;
-}
-.pt-route-stop-controls {
-    display: flex;
-    align-items: center;
-    gap: 3px;
-}
-.pt-stop-ctrl-btn {
-    width: 22px;
-    height: 22px;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    background: rgba(255,255,255,.04);
-    color: #c5d3e3;
-    font-size: 12px;
-    line-height: 1;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    transition: .15s;
-}
-.pt-stop-ctrl-btn:hover:not(:disabled) {
-    border-color: rgba(25,233,155,.45);
-    color: var(--green);
-}
-.pt-stop-ctrl-btn.pt-stop-remove:hover {
-    border-color: rgba(239,77,72,.5);
-    color: #ff9c99;
-    background: rgba(239,77,72,.16);
-}
-.pt-stop-ctrl-btn:disabled {
-    opacity: 0.3;
-    cursor: not-allowed;
-}
-
-/* Перемикач кільцевого маршруту */
-.pt-roundtrip-toggle {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 11px;
-    color: #cbd7e6;
-    cursor: pointer;
-    user-select: none;
-}
-.pt-roundtrip-toggle input {
-    accent-color: var(--green);
-    width: 14px;
-    height: 14px;
-    cursor: pointer;
-}
-
-.pt-route-summary {
-    font-size: 12px;
-    color: #dce6f2;
-    background: var(--panel-light);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 9px 10px;
-    line-height: 1.4;
-}
-.pt-route-metrics {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    font-weight: 700;
-}
-.pt-route-submeta {
-    margin-top: 4px;
-    font-size: 11px;
-    color: #93c5fd;
-}
-.pt-route-note {
-    margin-top: 4px;
-    font-size: 10px;
-    color: var(--muted);
-}
-.pt-route-error { color: #ff8e8b; }
-
-.pt-planner-footer {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-}
-.pt-planner-primary-btn,
-.pt-planner-secondary-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 5px;
-    padding: 8px 10px;
-    border-radius: 8px;
-    font-size: 12px;
-    font-weight: 700;
-    text-decoration: none;
-    transition: .15s;
-}
-.pt-planner-primary-btn {
-    border: 1px solid var(--green);
-    background: var(--green);
-    color: #06150f;
-}
-.pt-planner-primary-btn:hover:not(:disabled) {
-    background: var(--green-dark);
-    border-color: var(--green-dark);
-}
-.pt-planner-primary-btn:disabled {
-    opacity: 0.45;
-    cursor: not-allowed;
-}
-.pt-planner-secondary-btn {
-    border: 1px solid rgba(56, 189, 248, 0.35);
-    background: rgba(56, 189, 248, 0.1);
-    color: #7dd3fc;
-}
-.pt-planner-secondary-btn:hover:not(.is-disabled) {
-    background: rgba(56, 189, 248, 0.2);
-}
-.pt-planner-secondary-btn.is-disabled {
-    opacity: 0.4;
-    pointer-events: none;
-}
+.map-marker {
+    position: absolute; left: var(--x); top: var(--y); z-index: 3;
+    width: 39px; height: 39px; transform: translate(-50%,-50%);
+    border: 3px solid rgba(255,255,255,.9); border-radius: 50% 50% 50% 8px;
+    rotate: -45deg; color: #fff; font-size: 11px; font-weight: 800;
+    box-shadow: 0 5px 15px rgba(0,0,0,.35); transition: .2s;
+}
+.map-marker::first-letter { rotate: 45deg; }
+.map-marker:hover, .map-marker.selected { scale: 1.17; box-shadow: 0 0 0 7px rgba(25,233,155,.17), 0 5px 16px #06101e; }
+.marker-atb { background: #1765d1; }
+.marker-silpo { background: #ef4d48; }
+.marker-varus { background: #f18a20; }
+.marker-aushan { background: #e84d3f; }
+.user-location {
+    position: absolute; left: 48%; top: 53%; width: 27px; height: 27px;
+    border-radius: 50%; background: rgba(0,174,255,.22);
+    border: 2px solid rgba(0,190,255,.55); z-index: 2;
+    box-shadow: 0 0 0 12px rgba(0,174,255,.10), 0 0 0 25px rgba(0,174,255,.06);
+}
+.user-location span { position: absolute; inset: 6px; background: #11baff; border: 2px solid #b7efff; border-radius: 50%; }
+.map-zoom {
+    position: absolute; left: 14px; bottom: 55px; z-index: 5;
+    display: flex; flex-direction: column; overflow: hidden;
+    border: 1px solid rgba(255,255,255,.2); border-radius: 9px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.25);
+}
+.map-zoom button { width: 34px; height: 34px; border: 0; background: #071729; color: white; font-size: 22px; }
+.map-zoom button + button { border-top: 1px solid var(--border); }
+.map-zoom button:hover { color: var(--green); }
+.map-legend {
+    position: absolute; left: 14px; bottom: 13px; z-index: 4;
+    display: flex; gap: 13px; padding: 8px 10px;
+    background: rgba(5,13,28,.83); border: 1px solid var(--border);
+    border-radius: 8px; color: #c2cfdd; font-size: 9px;
+}
+.map-legend i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 4px; }
+.legend-user { background: #11baff; }
+.legend-store { background: var(--green); }
+.map-note { position: absolute; right: 10px; bottom: 13px; color: rgba(225,235,245,.55); font-size: 8px; }
 
 /* Список магазинів */
-.stores-panel {
-    display: flex;
-    flex-direction: column;
-    min-height: 0;
-}
+.stores-panel { display: flex; flex-direction: column; }
 .stores-heading { align-items: flex-start; }
 .sort-button {
     border: 1px solid var(--border); background: var(--panel-light);
-    color: #bdc9d8; border-radius: 8px; padding: 8px 10px; font-size: 11px; white-space: nowrap;
-    transition: .15s;
+    color: #bdc9d8; border-radius: 8px; padding: 8px 9px; font-size: 9px; white-space: nowrap;
 }
-.sort-button:hover { border-color: rgba(25,233,155,.45); color: var(--green); }
-
-.store-list {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    overflow-y: auto;
-    max-height: calc(100vh - 360px);
-    min-height: 360px;
-    padding-right: 4px;
-    margin-bottom: 12px;
-}
-.store-list::-webkit-scrollbar { width: 6px; }
-.store-list::-webkit-scrollbar-thumb {
-    background: rgba(255,255,255,.15);
-    border-radius: 6px;
-}
-
+.store-list { display: flex; flex-direction: column; gap: 10px; }
 .store-card {
     display: grid; grid-template-columns: 48px minmax(0,1fr); gap: 11px;
     align-items: center; padding: 12px;
     background: #0d1e34; border: 1px solid var(--border);
-    border-radius: 12px; cursor: pointer; transition: .2s;
+    border-radius: 12px; transition: .2s;
 }
-.store-card:hover, .store-card.selected {
-    border-color: rgba(25,233,155,.55);
-    background: #10283b;
-}
+.store-card:hover, .store-card.selected { border-color: rgba(25,233,155,.55); background: #10283b; }
 .store-logo {
     width: 44px; height: 44px; border-radius: 50%; display: flex;
     align-items: center; justify-content: center; font-weight: 900; font-size: 11px;
@@ -1160,70 +267,16 @@ button { cursor: pointer; }
 .logo-silpo { color: #e64b46; font-size: 20px; }
 .logo-varus { background: #f58220; color: #fff; }
 .logo-aushan { color: #e23f38; font-size: 20px; }
-.logo-default { background: var(--green); color: #06150f; font-size: 14px; }
-
 .store-details { min-width: 0; }
-.store-details h3 { font-size: 13px; margin-bottom: 4px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-.store-details p { color: var(--muted); font-size: 11px; margin-bottom: 5px; line-height: 1.35; }
-.store-details > span { color: #75d9b0; font-size: 11px; display: block; }
-.pt-nearest-label {
-    background: rgba(25,233,155,.18);
-    color: var(--green);
-    border: 1px solid rgba(25,233,155,.4);
-    font-size: 9px;
-    font-weight: 700;
-    padding: 2px 6px;
-    border-radius: 5px;
-    text-transform: uppercase;
-}
-.store-card-actions {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 7px;
-}
+.store-details h3 { font-size: 13px; margin-bottom: 4px; }
+.store-details p { color: var(--muted); font-size: 10px; margin-bottom: 5px; }
+.store-details > span { color: #75d9b0; font-size: 10px; }
 .route-button {
-    display: inline-block; padding: 0;
+    display: block; margin-top: 7px; padding: 0;
     border: 0; background: transparent; color: var(--green);
-    font-size: 11px; font-weight: bold;
+    font-size: 10px; font-weight: bold;
 }
 .route-button:hover { color: #8affcd; }
-.plan-add-button {
-    padding: 3px 8px;
-    border: 1px solid rgba(56, 189, 248, 0.35);
-    border-radius: 6px;
-    background: rgba(56, 189, 248, 0.1);
-    color: #7dd3fc;
-    font-size: 11px;
-    font-weight: 700;
-    transition: .15s;
-}
-.plan-add-button:hover {
-    background: rgba(56, 189, 248, 0.2);
-}
-.plan-add-button.in-plan {
-    border-color: rgba(25, 233, 155, 0.5);
-    background: rgba(25, 233, 155, 0.16);
-    color: var(--green);
-}
-
-.load-more-button {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    background: var(--panel-light);
-    color: var(--green);
-    font-size: 12px;
-    font-weight: 700;
-    transition: .15s;
-}
-.load-more-button:hover {
-    border-color: rgba(25,233,155,.45);
-    background: rgba(25,233,155,.1);
-}
-
 .no-stores { padding: 22px 10px; text-align: center; color: var(--muted); font-size: 12px; }
 .selected-store-info {
     display: flex; gap: 10px; align-items: center;
@@ -1231,12 +284,11 @@ button { cursor: pointer; }
     background: rgba(25,233,155,.07); border: 1px solid rgba(25,233,155,.18);
 }
 .info-icon { color: var(--green); font-size: 22px; }
-.selected-store-info strong { display: block; font-size: 12px; }
-.selected-store-info small { display: block; color: var(--muted); font-size: 10px; margin-top: 4px; }
+.selected-store-info strong { display: block; font-size: 11px; }
+.selected-store-info small { display: block; color: var(--muted); font-size: 9px; margin-top: 4px; }
 .page-footer { padding: 24px 0 8px; color: var(--muted); font-size: 11px; text-align: center; }
-
 .toast {
-    position: fixed; right: 24px; bottom: 24px; z-index: 10010;
+    position: fixed; right: 24px; bottom: 24px; z-index: 20;
     max-width: min(360px, calc(100vw - 32px));
     padding: 13px 17px; border-radius: 10px;
     background: #12334a; border: 1px solid rgba(25,233,155,.4);
@@ -1261,52 +313,15 @@ button { cursor: pointer; }
     .sidebar-bottom { display: none; }
     .topbar { flex-wrap: wrap; margin-bottom: 22px; }
     .top-search { width: 100%; order: 3; }
-    .map-search-row { flex-wrap: wrap; }
-    .city-search-wrapper { width: 100%; }
     .map-workspace { grid-template-columns: 1fr; }
     .map-placeholder { height: 440px; min-height: 360px; }
-    .store-list { max-height: 360px; min-height: 200px; }
     .page-heading { align-items: flex-start; flex-direction: column; }
-
-    .map-locator-shell:fullscreen .map-workspace,
-    .map-locator-shell:-webkit-full-screen .map-workspace,
-    .map-locator-shell.is-fullscreen .map-workspace {
-        grid-template-rows: minmax(0, 1fr) minmax(180px, 38%);
-    }
-    .map-locator-shell.is-stores-collapsed .map-workspace {
-        grid-template-rows: minmax(0, 1fr);
-    }
 }
 @media (max-width: 480px) {
     .main-content { padding: 14px; }
     .map-search-row { flex-direction: column; }
-    .location-button { min-height: 44px; }
-    .map-placeholder { height: 420px; }
+    .location-button { min-height: 42px; }
+    .map-placeholder { height: 360px; }
     .map-card, .stores-panel { padding: 12px; }
-    .map-card-top { flex-wrap: wrap; }
-    .pt-route-panel {
-        top: auto;
-        bottom: 10px;
-        left: 10px;
-        right: 10px;
-        width: auto;
-        max-height: 68%;
-    }
-    .pt-map-pick-hint {
-        white-space: normal;
-        max-width: calc(100% - 20px);
-        text-align: center;
-    }
-    .pt-fs-map-controls {
-        top: 10px;
-        left: 10px;
-        gap: 8px;
-    }
-    .pt-fs-ctrl-btn {
-        width: 36px;
-        height: 34px;
-    }
-    .pt-fs-zoom-badge {
-        width: 36px;
-    }
+    .map-note { display: none; }
 }
