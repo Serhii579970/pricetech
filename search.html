@@ -10,6 +10,7 @@
 
     <link rel="stylesheet" href="search.css">
     <link rel="stylesheet" href="avatar.css">
+    <link rel="stylesheet" href="refresh-widget.css">
 </head>
 
 <body>
@@ -302,6 +303,15 @@
                         <strong id="cart-total">0,00 ₴</strong>
                     </div>
 
+                    <div class="cart-kcal">
+                        <span>🔥 Калорії:</span>
+                        <strong id="cart-kcal">≈ 0 ккал</strong>
+                    </div>
+
+                    <button id="to-calories" class="clear-cart-button">
+                        Порахувати калорії →
+                    </button>
+
                     <button id="clear-cart" class="clear-cart-button">
                         Очистити кошик
                     </button>
@@ -324,7 +334,9 @@
 
 </div>
 
+<script src="nutrition.js"></script>
 <script src="search.js"></script>
+<script src="refresh-widget.js"></script>
 
     <script type="module" src="avatar.js"></script>
 </body>
