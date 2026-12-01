@@ -42,7 +42,7 @@
             <div>
                 <span class="eyebrow">FOOD & NUTRITION</span>
                 <h1>Аналіз харчування та калорій</h1>
-                <p>Переглядай поживну цінність продуктів у своєму списку.</p>
+                <p>Рахуй калорії, БЖВ і вартість калорій для товарів з каталогу.</p>
             </div>
             <span class="calories-date" id="today-date">Сьогодні</span>
         </section>
@@ -55,46 +55,94 @@
                 </div>
                 <div class="nutrition-content">
                     <div class="donut-chart" id="macro-chart" role="img" aria-label="Розподіл білків, жирів та вуглеводів">
-                        <div class="donut-hole"><strong id="total-calories">1 243</strong><span>ккал</span></div>
+                        <div class="donut-hole"><strong id="total-calories">0</strong><span>ккал</span></div>
                     </div>
                     <div class="macro-legend">
-                        <div><i class="macro-dot protein"></i><span>Білки</span><strong id="protein-value">42 г (13%)</strong></div>
-                        <div><i class="macro-dot fat"></i><span>Жири</span><strong id="fat-value">56 г (39%)</strong></div>
-                        <div><i class="macro-dot carbs"></i><span>Вуглеводи</span><strong id="carbs-value">134 г (48%)</strong></div>
+                        <div><i class="macro-dot protein"></i><span>Білки</span><strong id="protein-value">0 г</strong></div>
+                        <div><i class="macro-dot fat"></i><span>Жири</span><strong id="fat-value">0 г</strong></div>
+                        <div><i class="macro-dot carbs"></i><span>Вуглеводи</span><strong id="carbs-value">0 г</strong></div>
                     </div>
                 </div>
-                <p class="nutrition-note">Орієнтовні значення залежать від продукту, порції та способу приготування.</p>
+
+                <div class="calc-stats">
+                    <div><span>Загальна вага</span><strong id="stat-weight">0 г</strong></div>
+                    <div><span>Загальна вартість</span><strong id="stat-cost">0 ₴</strong></div>
+                    <div><span>Ціна за 1000 ккал</span><strong id="stat-per1000">—</strong></div>
+                    <div><span>Ккал на 100 г</span><strong id="stat-density">—</strong></div>
+                </div>
+
+                <div class="norm-box">
+                    <label for="norm">Денна норма, ккал</label>
+                    <input type="number" id="norm" value="2000" min="1000" max="6000" step="100">
+                    <strong id="stat-days">—</strong>
+                </div>
+
+                <p class="calc-notes" id="calc-notes"></p>
+                <p class="nutrition-note">Орієнтовні значення: калорійність визначається за назвою товару, а вага — з назви чи одиниці продажу.</p>
             </section>
 
             <section class="panel foods-panel">
                 <div class="panel-heading">
-                    <div><h2>Ваші продукти</h2><p><span id="food-count">4</span> позиції у списку</p></div>
+                    <div><h2>Ваші продукти</h2><p><span id="food-count">0</span> позицій у розрахунку</p></div>
                     <button type="button" class="text-button" id="reset-foods">Очистити</button>
                 </div>
 
-                <form class="add-food-form" id="add-food-form">
-                    <label class="sr-only" for="food-select">Оберіть продукт</label>
-                    <select id="food-select">
-                        <option value="banana">Банан</option>
-                        <option value="chicken">Куряче філе</option>
-                        <option value="buckwheat">Гречка варена</option>
-                        <option value="yogurt">Йогурт натуральний</option>
-                        <option value="apple">Яблуко</option>
-                        <option value="egg">Яйце варене</option>
-                        <option value="oats">Вівсянка</option>
-                    </select>
-                    <button type="submit" class="add-food-button">Додати +</button>
-                </form>
+                <div class="food-search">
+                    <input id="food-search" type="search" placeholder="Знайти товар: молоко, банан, гречка…" autocomplete="off" aria-label="Пошук товару для розрахунку">
+                    <ul class="food-suggest" id="food-suggest" hidden></ul>
+                </div>
 
-                <ul class="food-list" id="food-list" aria-live="polite">
-                    <li class="food-item" data-id="1"><span class="food-emoji">🍌</span><span class="food-info"><strong>Банан</strong><small>120 г · 105 ккал</small></span><button type="button" class="remove-food" aria-label="Видалити Банан">›</button></li>
-                    <li class="food-item" data-id="2"><span class="food-emoji">🍗</span><span class="food-info"><strong>Куряче філе</strong><small>200 г · 330 ккал</small></span><button type="button" class="remove-food" aria-label="Видалити Куряче філе">›</button></li>
-                    <li class="food-item" data-id="3"><span class="food-emoji">🥣</span><span class="food-info"><strong>Гречка варена</strong><small>150 г · 165 ккал</small></span><button type="button" class="remove-food" aria-label="Видалити Гречка варена">›</button></li>
-                    <li class="food-item" data-id="4"><span class="food-emoji">🥛</span><span class="food-info"><strong>Йогурт натуральний</strong><small>150 г · 143 ккал</small></span><button type="button" class="remove-food" aria-label="Видалити Йогурт натуральний">›</button></li>
-                </ul>
-                <p class="empty-foods" id="empty-foods" hidden>Поки немає доданих продуктів. Обери продукт вище.</p>
-                <p class="foods-footnote">Демонстраційні дані · значення приблизні</p>
+                <ul class="food-list" id="food-list" aria-live="polite"></ul>
+                <p class="empty-foods" id="empty-foods" hidden>Поки порожньо. Додай популярні продукти нижче, знайди свій або перенеси кошик зі сторінки пошуку.</p>
+
+                <div class="popular-box" id="popular-box" hidden>
+                    <h3>Популярні продукти</h3>
+                    <ul class="pop-list" id="popular-list"></ul>
+                </div>
+                <p class="foods-footnote" id="catalog-note">Завантаження каталогу…</p>
             </section>
+        </section>
+
+        <section class="panel rank-panel">
+            <div class="panel-heading">
+                <div><h2>Підбір продуктів за поживністю</h2><p>Фільтруй каталог за калоріями, білками, жирами та вуглеводами (на 100 г)</p></div>
+                <button type="button" class="text-button" id="nf-reset">Скинути</button>
+            </div>
+
+            <div class="preset-row">
+                <button type="button" class="preset-chip" data-preset="protein">💪 Багато білка</button>
+                <button type="button" class="preset-chip" data-preset="lowfat">🥗 Мало жирів</button>
+                <button type="button" class="preset-chip" data-preset="lowcarb">🥩 Мало вуглеводів</button>
+                <button type="button" class="preset-chip" data-preset="light">🔥 Низькокалорійні</button>
+                <button type="button" class="preset-chip" data-preset="pcost">💰 Дешевий білок</button>
+                <button type="button" class="preset-chip" data-preset="energy">⚡ Дешева енергія</button>
+            </div>
+
+            <div class="nf-grid">
+                <input id="nf-name" type="search" placeholder="Назва (необов'язково)" aria-label="Назва товару">
+                <select id="nf-store" aria-label="Магазин"><option value="">Усі магазини</option></select>
+                <select id="rank-sort" aria-label="Сортування">
+                    <option value="cheap">Найдешевші калорії (₴ за 1000 ккал)</option>
+                    <option value="pcost">Найдешевший білок (₴ за 100 г білка)</option>
+                    <option value="pdesc">Найбільше білка</option>
+                    <option value="fasc">Найменше жирів</option>
+                    <option value="fdesc">Найбільше жирів</option>
+                    <option value="casc">Найменше вуглеводів</option>
+                    <option value="cdesc">Найбільше вуглеводів</option>
+                    <option value="kasc">Найменше калорій</option>
+                    <option value="kdesc">Найбільше калорій</option>
+                </select>
+
+                <div class="nf-range"><label>Ккал / 100 г</label><input id="nf-k-min" type="number" min="0" placeholder="від"><span>—</span><input id="nf-k-max" type="number" min="0" placeholder="до"></div>
+                <div class="nf-range"><label>Білки, г</label><input id="nf-p-min" type="number" min="0" placeholder="від"><span>—</span><input id="nf-p-max" type="number" min="0" placeholder="до"></div>
+                <div class="nf-range"><label>Жири, г</label><input id="nf-f-min" type="number" min="0" placeholder="від"><span>—</span><input id="nf-f-max" type="number" min="0" placeholder="до"></div>
+                <div class="nf-range"><label>Вуглеводи, г</label><input id="nf-c-min" type="number" min="0" placeholder="від"><span>—</span><input id="nf-c-max" type="number" min="0" placeholder="до"></div>
+                <div class="nf-range"><label>Ціна товару, ₴</label><input id="nf-price-min" type="number" min="0" placeholder="від"><span>—</span><input id="nf-price-max" type="number" min="0" placeholder="до"></div>
+            </div>
+
+            <p class="rank-meta" id="rank-meta"></p>
+            <ol class="rank-list" id="rank-list"></ol>
+            <div class="rank-pager" id="rank-pager"></div>
         </section>
 
         <section class="panel calories-info">
@@ -106,6 +154,7 @@
     </main>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="nutrition.js"></script>
 <script src="calories.js"></script>
     <script type="module" src="avatar.js"></script>
 </body>

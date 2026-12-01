@@ -48,3 +48,20 @@ class StaticFilesTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RukavychkaTest(unittest.TestCase):
+    CARD = ('<div class="fm-module-item d-flex"><div class="fm-module-img"><a href="https://market.rukavychka.ua/x-1">'
+            '<img src="https://market.rukavychka.ua/i.jpg"></a></div>'
+            '<div class="fm-category-product-model">Код товару: 111</div>'
+            '<div class="fm-module-title"><a href="https://market.rukavychka.ua/x-1">МОЛОКО 1Л</a></div>'
+            '<div class="fm-module-price"><span class="fm-module-price-old">50.00 грн.</span>'
+            '<span class="fm-module-price-new new-special-price">40.00 грн.</span></div>'
+            '<div class="fm-module-overlay"></div></div>')
+
+    def test_parses_card(self):
+        rows = server.parse_rukav_html(self.CARD + self.CARD.replace("111", "222"))
+        self.assertEqual([r["key"] for r in rows], ["rukavychka:111", "rukavychka:222"])
+        out = server.normalize(rows)[0]
+        self.assertEqual((out["name"], out["price"], out["old"], out["deal"], out["store"]),
+                         ("Молоко 1л", 40.0, 50.0, "−20%", "Рукавичка"))
