@@ -166,3 +166,247 @@
     .macro-legend strong { grid-column: 2; }
     .calories-heading { align-items: flex-start; }
 }
+
+/* ===== калькулятор ===== */
+.calc-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.calc-stats > div {
+    padding: 11px 12px;
+    background: var(--panel-light);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    display: grid;
+    gap: 5px;
+}
+.calc-stats span { color: var(--muted); font-size: 10px; }
+.calc-stats strong { font-size: 15px; }
+
+.norm-box {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border: 1px solid rgba(25,233,155,.18);
+    border-radius: 11px;
+    background: rgba(25,233,155,.05);
+    font-size: 11px;
+    color: #b4c1d2;
+}
+.norm-box input {
+    width: 78px;
+    padding: 7px 8px;
+    background: var(--panel-light);
+    color: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+}
+.norm-box strong { color: var(--green); margin-left: auto; font-size: 12px; }
+.calc-notes { margin-bottom: 12px; color: #b4c1d2; font-size: 11px; line-height: 1.7; }
+.calc-notes:empty { display: none; }
+
+/* пошук і підказки */
+.food-search { position: relative; margin-bottom: 10px; }
+.food-search input {
+    width: 100%;
+    padding: 11px 13px;
+    background: #102139;
+    color: #eaf3ff;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: 12px;
+    outline: none;
+}
+.food-search input:focus { border-color: var(--green); }
+.food-suggest {
+    position: absolute;
+    z-index: 20;
+    left: 0; right: 0; top: calc(100% + 4px);
+    list-style: none;
+    max-height: 330px;
+    overflow-y: auto;
+    background: #0d1c33;
+    border: 1px solid rgba(25,233,155,.35);
+    border-radius: 11px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.45);
+}
+.food-suggest li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 12px;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(255,255,255,.05);
+}
+.food-suggest li:hover { background: rgba(25,233,155,.08); }
+.food-suggest .sg-name { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.food-suggest b { font-size: 12px; font-weight: 600; }
+.food-suggest small { color: var(--muted); font-size: 10px; }
+.food-suggest em { color: var(--green); font-style: normal; font-size: 19px; }
+.sg-empty { color: var(--muted); font-size: 11px; cursor: default !important; }
+
+/* рядок продукту */
+.foods-panel .food-list { max-height: 440px; overflow-y: auto; scrollbar-width: thin; }
+.food-info strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qty-box {
+    display: flex; align-items: center; gap: 6px;
+    padding: 3px;
+    background: #102139;
+    border-radius: 9px;
+}
+.qty-box button {
+    width: 24px; height: 24px;
+    border: 0; border-radius: 6px;
+    background: rgba(255,255,255,.06);
+    color: #fff; font-size: 15px;
+}
+.qty-box button:hover { background: var(--green); color: #04150f; }
+.qty-box b { min-width: 24px; text-align: center; font-size: 12px; }
+.food-total { min-width: 74px; text-align: right; display: grid; gap: 3px; }
+.food-total b { font-size: 12px; color: #ffb46b; }
+.food-total small { color: var(--muted); font-size: 10px; }
+.grams-input {
+    width: 78px;
+    padding: 3px 6px;
+    background: #102139;
+    color: #fff;
+    border: 1px solid var(--green);
+    border-radius: 6px;
+    font-size: 10px;
+}
+
+/* рейтинг */
+.rank-panel { margin-top: 16px; padding: 17px; background: var(--panel); border: 1px solid var(--border); border-radius: 15px; }
+.rank-panel .panel-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.rank-panel select {
+    max-width: 100%;
+    padding: 10px 11px;
+    background: #102139; color: #eaf3ff;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: 11px; outline: none;
+}
+.rank-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 22px; counter-reset: rank; }
+.rank-list li {
+    counter-increment: rank;
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 3px;
+    border-bottom: 1px solid rgba(255,255,255,.055);
+}
+.rank-list li::before { content: counter(rank); width: 18px; color: var(--muted); font-size: 11px; text-align: center; }
+.rank-list li > b { font-size: 11px; color: var(--green); white-space: nowrap; }
+.rank-list .add-food-button { padding: 8px 11px; min-height: 30px; cursor: pointer; }
+.rank-list .sg-empty { grid-column: 1 / -1; }
+
+@media (max-width: 950px) { .rank-list { grid-template-columns: 1fr; } }
+@media (max-width: 520px) {
+    .food-item { flex-wrap: wrap; }
+    .food-info { flex-basis: calc(100% - 100px); }
+    .food-total { margin-left: auto; }
+    .rank-list li { flex-wrap: wrap; }
+}
+
+
+/* фото товарів */
+.food-emoji { overflow: hidden; width: 42px; height: 42px; flex: 0 0 42px; }
+.food-emoji.has-img { background: #fff; padding: 2px; }
+.food-emoji img { width: 100%; height: 100%; object-fit: contain; }
+.food-suggest .food-emoji { flex-shrink: 0; }
+
+/* популярні продукти */
+.popular-box { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+.popular-box h3 { margin-bottom: 10px; font-size: 12px; color: #b4c1d2; }
+.pop-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 8px;
+}
+.pop-list li {
+    display: flex; align-items: center; gap: 9px;
+    padding: 8px;
+    background: var(--panel-light);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .2s;
+}
+.pop-list li:hover { border-color: var(--green); }
+.pop-list .sg-name { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.pop-list b {
+    font-size: 11px; font-weight: 600;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.pop-list small { color: var(--muted); font-size: 9px; }
+.pop-list em { color: var(--green); font-style: normal; font-size: 18px; }
+
+
+/* ===== підбір за поживністю ===== */
+.preset-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.preset-chip {
+    padding: 8px 13px;
+    background: var(--panel-light);
+    color: #b4c1d2;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    font-size: 11px;
+    transition: .2s;
+}
+.preset-chip:hover { border-color: var(--green); }
+.preset-chip.active { background: var(--green); color: #04150f; font-weight: 700; border-color: var(--green); }
+
+.nf-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.nf-grid > input, .nf-grid > select, .nf-range input {
+    min-width: 0;
+    padding: 10px 11px;
+    background: #102139;
+    color: #eaf3ff;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: 11px;
+    outline: none;
+}
+.nf-grid > input:focus, .nf-grid > select:focus, .nf-range input:focus { border-color: var(--green); }
+.nf-range {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 6px;
+}
+.nf-range label { grid-column: 1 / -1; color: var(--muted); font-size: 10px; }
+.nf-range span { color: var(--muted); }
+.nf-range input { width: 100%; padding: 8px 9px; }
+
+.rank-meta { margin-bottom: 8px; color: var(--muted); font-size: 11px; }
+
+.macro-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.mc { font-style: normal; padding: 2px 6px; border-radius: 6px; font-size: 9px; background: rgba(255,255,255,.06); color: #cfe0f2; }
+.mc.p { color: #19e99b; }
+.mc.f { color: #f5c84b; }
+.mc.c { color: #5bb8f0; }
+.mc.k { color: #ffb46b; }
+
+.rank-pager { display: flex; justify-content: center; align-items: center; gap: 12px; padding-top: 14px; color: var(--muted); font-size: 11px; }
+.rank-pager:empty { display: none; }
+.page-btn {
+    padding: 8px 14px;
+    background: var(--panel-light);
+    color: #cfe0f2;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: 11px;
+}
+.page-btn:hover:not(:disabled) { border-color: var(--green); color: var(--green); }
+.page-btn:disabled { opacity: .35; cursor: default; }
+
+@media (max-width: 950px) { .nf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .nf-grid { grid-template-columns: 1fr; } }
