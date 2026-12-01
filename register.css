@@ -1,0 +1,309 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #061326;
+    --panel: #0b1c33;
+    --card: #10233c;
+    --input: #0a1a2e;
+    --green: #20ed9a;
+    --green-hover: #12d985;
+    --white: #f4f8ff;
+    --muted: #91a5bd;
+    --border: #203b59;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--white);
+    min-height: 100vh;
+}
+
+.register-container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* Ліва частина */
+
+.register-intro {
+    background:
+        radial-gradient(circle at 75% 35%, #123c4c 0, transparent 35%),
+        linear-gradient(145deg, #07182d, #061326);
+    padding: 55px 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 1px solid var(--border);
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo span:last-child,
+.mobile-logo span {
+    color: var(--green);
+}
+
+.logo-icon {
+    font-size: 30px;
+}
+
+.intro-content {
+    max-width: 540px;
+    margin: 60px auto;
+}
+
+.intro-label,
+.form-label {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.intro-content h1 {
+    font-size: clamp(34px, 4vw, 55px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.intro-content h1 span {
+    display: block;
+    color: var(--green);
+}
+
+.intro-content p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 430px;
+}
+
+.intro-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.intro-features div {
+    border: 1px solid var(--border);
+    background: rgba(16, 35, 60, 0.7);
+    padding: 12px 15px;
+    border-radius: 9px;
+    color: var(--green);
+    font-size: 13px;
+}
+
+.intro-footer {
+    color: #637c99;
+    font-size: 13px;
+}
+
+/* Права частина */
+
+.register-form-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 25px;
+    background: #08172b;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 460px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 42px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.mobile-logo {
+    display: none;
+}
+
+.form-heading {
+    margin-bottom: 30px;
+}
+
+.form-heading h2 {
+    font-size: 30px;
+    margin: 13px 0;
+}
+
+.form-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 49px;
+    padding: 0 15px;
+    background: var(--input);
+    color: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-group input::placeholder {
+    color: #7188a2;
+}
+
+.form-group input:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(32, 237, 154, 0.1);
+}
+
+button {
+    width: 100%;
+    height: 52px;
+    margin-top: 10px;
+    background: var(--green);
+    color: #062319;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button span {
+    margin-left: 8px;
+    font-size: 18px;
+}
+
+button:hover {
+    background: var(--green-hover);
+    transform: translateY(-1px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+#register-message {
+    margin-top: 15px;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.form-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 28px 0 17px;
+}
+
+.form-divider::before,
+.form-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+
+.form-divider span {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.login-link {
+    text-align: center;
+}
+
+.login-link a {
+    color: var(--green);
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+.terms {
+    color: #7188a2;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* Адаптація для телефонів */
+
+@media (max-width: 850px) {
+    .register-container {
+        grid-template-columns: 1fr;
+    }
+
+    .register-intro {
+        display: none;
+    }
+
+    .register-form-section {
+        min-height: 100vh;
+        padding: 25px 16px;
+    }
+
+    .register-card {
+        max-width: 480px;
+    }
+
+    .mobile-logo {
+        display: block;
+        color: white;
+        text-align: center;
+        font-size: 26px;
+        font-weight: bold;
+        text-decoration: none;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .register-card {
+        padding: 28px 22px;
+    }
+
+    .form-heading h2 {
+        font-size: 25px;
+    }
+}

@@ -1,5 +1,5 @@
 """WSGI-вхід для хостингу (PythonAnywhere тощо). Віддає сайт і /api/products з data/products.json.
-Оновлення цін тут не робиться — його запускає планувальник: python3 update_once.py"""
+Оновлення цін: кожні 30 хв у фоні (autorefresh.py), за кнопкою «Оновити» або планувальником: python3 update_once.py"""
 import sys
 from pathlib import Path
 
@@ -8,6 +8,11 @@ sys.path.insert(0, str(ROOT))
 import server  # noqa: E402  (server.py при імпорті нічого не запускає)
 
 server.migrate_legacy()
+
+import autorefresh  # noqa: E402  автооновлення кожні 30 хв + кнопка «Оновити» (/api/status, /api/refresh)
+from http import HTTPStatus  # noqa: E402
+
+autorefresh.install(server)
 
 
 def _respond(start_response, code, body, ctype, extra=()):
@@ -18,6 +23,11 @@ def _respond(start_response, code, body, ctype, extra=()):
 
 def application(environ, start_response):
     path = (environ.get("PATH_INFO") or "/").split("?")[0]
+    res = autorefresh.handle(environ.get("REQUEST_METHOD", "GET"), path)
+    if res:
+        code, body, ctype = res
+        return _respond(start_response, "%d %s" % (code, HTTPStatus(code).phrase), body, ctype,
+                        [("Cache-Control", "no-store")])
     if path == "/api/products":
         try:
             body = server.DATA_FILE.read_bytes()

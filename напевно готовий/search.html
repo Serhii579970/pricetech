@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Пошук товарів | PriceTech</title>
+
+    <link rel="stylesheet" href="search.css">
+    <link rel="stylesheet" href="avatar.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- БІЧНЕ МЕНЮ -->
+    <aside class="sidebar">
+
+        <a href="index.html" class="sidebar-logo">
+            <img src="assets/logo.png" alt="PriceTech">
+        </a>
+
+        <nav class="sidebar-nav">
+
+            <a href="index.html" class="sidebar-link">
+                <span>⌂</span> Головна
+            </a>
+
+            <a href="search.html" class="sidebar-link active">
+                <span>⌕</span> Пошук
+            </a>
+
+              <a href="map.html" class="sidebar-link"><span>▧</span> Карта магазинів</a>
+             <a href="shopping-list.html" class="sidebar-link"><span>🛒</span> Список покупок</a>
+           
+
+              <a href="calories.html" class="sidebar-link "><span>◉</span> Калорії</a>
+
+            <a href="#" class="sidebar-link">
+                <span>▥</span> Аналітика цін
+            </a>
+              
+            <a href="notifications.html" class="sidebar-link "> 
+                <span>♧</span> Сповіщення
+            </a>
+
+            <a href="profile.html" class="sidebar-link"><span>♙</span> Профіль</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>PriceTech © 2026</p>
+            <p>Розумні покупки — ближче</p>
+        </div>
+
+    </aside>
+
+
+    <!-- ОСНОВНА ЧАСТИНА -->
+    <main class="main-content">
+
+        <!-- ВЕРХНЯ ПАНЕЛЬ -->
+        <header class="topbar">
+
+            <div class="top-search">
+                <span>⌕</span>
+
+                <input
+                    type="text"
+                    id="global-search"
+                    placeholder="Я шукаю..."
+                >
+            </div>
+
+            <div class="location">
+                <span>📍</span>
+
+                <div>
+                    <small>Ваше місце</small>
+                    <p>Київ, вул. Хрещатик, 12</p>
+                </div>
+            </div>
+
+            <div class="top-actions">
+               <a class="icon-button" href="notifications.html" aria-label="Сповіщення">♧</a>
+                <div class="avatar">В</div>
+            </div>
+
+        </header>
+
+
+        <!-- ЗАГОЛОВОК -->
+        <section class="page-heading">
+
+            <div>
+                <span class="eyebrow">PRICE FINDER</span>
+                <h1>Пошук товарів</h1>
+                <p>Знаходь найкращі ціни у магазинах поруч із собою</p>
+            </div>
+
+            <div class="result-counter">
+                Знайдено: <strong id="result-count">0</strong> товарів
+            </div>
+
+        </section>
+
+
+        <!-- РЯДОК ПОШУКУ -->
+        <section class="search-section">
+
+            <div class="search-input-wrapper">
+                <span>⌕</span>
+
+                <input
+                    type="text"
+                    id="product-search"
+                    placeholder="Наприклад, молоко, кава, яйця..."
+                >
+
+                <button id="clear-search" aria-label="Очистити пошук">×</button>
+            </div>
+
+        </section>
+
+
+        <!-- КАТЕГОРІЇ -->
+        <section class="categories">
+
+            <button class="category-chip selected" data-category="all">Усі</button>
+            <button class="category-chip" data-category="Продукти">Продукти</button>
+            <button class="category-chip" data-category="Молочні">Молочні</button>
+            <button class="category-chip" data-category="Бакалія">Бакалія</button>
+            <button class="category-chip" data-category="Напої">Напої</button>
+            <button class="category-chip" data-category="Побутова хімія">Побутова хімія</button>
+            <button class="category-chip" data-category="Краса">Краса та догляд</button>
+            <button class="category-chip" data-category="Електроніка">Електроніка</button>
+
+        </section>
+
+
+        <!-- ОСНОВНА РОБОЧА ЗОНА -->
+        <section class="workspace">
+
+
+            <!-- ФІЛЬТРИ -->
+            <aside class="filters-panel">
+
+                <div class="panel-heading">
+                    <h2>⚙ Фільтри</h2>
+                    <button id="reset-filters">Скинути</button>
+                </div>
+
+
+                <!-- ЦІНА -->
+                <div class="filter-group">
+
+                    <h3>Ціна, ₴</h3>
+
+                    <div class="price-inputs">
+
+                        <input
+                            type="number"
+                            id="min-price"
+                            placeholder="Від"
+                            min="0"
+                        >
+
+                        <span>—</span>
+
+                        <input
+                            type="number"
+                            id="max-price"
+                            placeholder="До"
+                            min="0"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- МАГАЗИНИ -->
+                <div class="filter-group">
+
+                    <h3>Магазин</h3>
+
+                    <label class="filter-option">
+                        <input type="checkbox" name="store" value="АТБ">
+                        <span>АТБ</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" name="store" value="Сільпо">
+                        <span>Сільпо</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" name="store" value="VARUS">
+                        <span>VARUS</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" name="store" value="Ашан">
+                        <span>Ашан</span>
+                    </label>
+
+                </div>
+
+
+                <!-- ВІДСТАНЬ -->
+                <div class="filter-group">
+
+                    <h3>Відстань</h3>
+
+                    <select id="distance-filter">
+                        <option value="all">Будь-яка</option>
+                        <option value="1">До 1 км</option>
+                        <option value="3">До 3 км</option>
+                        <option value="5">До 5 км</option>
+                    </select>
+
+                </div>
+
+
+                <!-- АКЦІЇ -->
+                <div class="filter-group">
+
+                    <h3>Спеціальні пропозиції</h3>
+
+                    <label class="filter-option">
+                        <input type="checkbox" id="discount-filter">
+                        <span>Тільки акційні товари</span>
+                    </label>
+
+                </div>
+
+
+                <button class="apply-button" id="apply-filters">
+                    Застосувати фільтри
+                </button>
+
+            </aside>
+
+
+            <!-- РЕЗУЛЬТАТИ ПОШУКУ -->
+            <div class="results-area">
+
+                <div class="results-toolbar">
+
+                    <div>
+                        <h2>Знайдені товари</h2>
+                        <p>Порівнюй пропозиції різних магазинів</p>
+                    </div>
+
+                    <div class="sorting">
+
+                        <label for="sort-select">Сортувати:</label>
+
+                        <select id="sort-select">
+                            <option value="price-asc">За ціною ↑</option>
+                            <option value="price-desc">За ціною ↓</option>
+                            <option value="name">За назвою</option>
+                            <option value="discount">За знижкою</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- КАРТКИ ТОВАРІВ СЮДИ ДОДАЄ JAVASCRIPT -->
+                <div class="product-grid" id="product-grid"></div>
+
+            </div>
+
+
+            <!-- КОШИК -->
+            <aside class="cart-panel">
+
+                <div class="panel-heading">
+                    <h2>🛒 Мій кошик</h2>
+                    <span id="cart-count">0</span>
+                </div>
+
+                <div id="cart-items">
+
+                    <div class="cart-empty">
+                        <span>🛍️</span>
+                        <p>Тут поки порожньо</p>
+                        <small>Додавай товари з результатів пошуку</small>
+                    </div>
+
+                </div>
+
+                <div class="cart-footer">
+
+                    <div class="cart-total">
+                        <span>Загальна сума:</span>
+                        <strong id="cart-total">0,00 ₴</strong>
+                    </div>
+
+                    <button id="clear-cart" class="clear-cart-button">
+                        Очистити кошик
+                    </button>
+
+                    <button id="checkout-button" class="apply-button">
+                        Перейти до кошика →
+                    </button>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+        <footer class="page-footer">
+            PriceTech © 2026. Розумні покупки — ближче.
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="search.js"></script>
+
+    <script type="module" src="avatar.js"></script>
+</body>
+</html>

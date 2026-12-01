@@ -4,14 +4,13 @@
 Запуск:   python3 server.py        ->  http://localhost:8000
 Сільпо: товари тягнуться автоматично з офіційного JSON API silpo.ua
   (sf-ecom-api.silpo.ua) при кожному оновленні й додаються до решти даних.
-Ашан: так само автоматично, з каталогу auchan.zakaz.ua (stores-api.zakaz.ua), ціни оновлюються разом із сайтом.
 Інші джерела (за пріоритетом):
   1) ATB_FEED_URL  - офіційний/партнерський фід (JSON або CSV)
   2) папка pages/  - збережені вами сторінки категорій atbmarket.com
   3) atb_export.csv - ваш файл експорту поруч зі скриптом
 Лише стандартна бібліотека Python 3.8+.
 """
-import csv, hashlib, html as htmllib, io, json, os, re, shutil, threading, time, urllib.request
+import csv, hashlib, html as htmllib, io, json, os, re, shutil, threading, time, urllib.error, urllib.request
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -25,9 +24,6 @@ LEGACY_FILE = ROOT / "products.json"  # місце збереження в ст�
 BACKUP_DIR = DATA_DIR / "backup"
 BACKUP_KEEP = int(os.environ.get("BACKUP_KEEP", "14"))  # скільки добових копій тримати
 SILPO_PAGES_DIR = ROOT / "pages_silpo"  # збережені сторінки silpo.ua/category/... (.html/.htm/.txt)
-RUKAV_PAGES_DIR = ROOT / "pages_rukavychka"  # збережені сторінки market.rukavychka.ua (.html/.htm/.txt)
-RUKAV_ENABLED = os.environ.get("RUKAV_ENABLED", "1").strip().lower() not in ("0", "false", "no", "")
-RUKAV_STORE = "Рукавичка"
 CSV_FILE = ROOT / "atb_export.csv"
 ATB_SITE = "https://www.atbmarket.com"
 PAGES_DIR = ROOT / "pages"  # збережені сторінки категорій atbmarket.com (.html/.htm/.txt)
@@ -59,20 +55,22 @@ SILPO_BRANCH = os.environ.get("SILPO_BRANCH", "00000000-0000-0000-0000-000000000
 SILPO_STORE = "Сільпо"
 # Категорії для імпорту: slug з адреси silpo.ua/category/<slug>, через кому; "slug=Мітка" задає
 # підпис на картці для товарів без знижки. Приклад: SILPO_CATEGORIES="15-povertayemo-balobonusamy=15% балобонусами,pyvo-100"
-# За замовчуванням — основні відділи (морозиво окремо й перед «замороженою продукцією», щоб точно потрапило).
-SILPO_CATEGORIES = os.environ.get("SILPO_CATEGORIES", ",".join((
-    "molochni-produkty-ta-iaitsia-234", "frukty-ovochi-4788", "kovbasni-vyroby-i-m-iasni-delikatesy-4731",
-    "bakaliia-i-konservy-4870", "napoi-52", "solodoshchi-498", "morozyvo-i-deserty-5176",
-    "zamorozhena-produktsiia-264", "alkogol-22")))
-# Скільки найпопулярніших товарів брати з кожної категорії (порядок задає sortBy=popularity). 0 — усі.
-SILPO_TOP = int(os.environ.get("SILPO_TOP", "30"))
+SILPO_CATEGORIES = os.environ.get("SILPO_CATEGORIES", "15-povertayemo-balobonusamy=15% балобонусами")
 SILPO_PAGE_SIZE = int(os.environ.get("SILPO_PAGE_SIZE", "100"))
 SILPO_MAX_ITEMS = int(os.environ.get("SILPO_MAX_ITEMS", "3000"))  # запобіжник на категорію
-# Параметри запиту товарів (як у запиті, який робить сам сайт у DevTools → Network → /products)
-SILPO_QUERY = os.environ.get(
-    "SILPO_QUERY",
-    "limit={limit}&offset={offset}&deliveryType=DeliveryHome&category={slug}"
-    "&includeChildCategories=true&inStock=true&sortBy=popularity&sortDirection=desc")
+# Параметри запиту товарів (як у запиті, який робить сам сайт: DevTools → Network → /products).
+# Якщо SILPO_QUERY не задано, сервер сам перебирає кілька варіантів і лишає той, що дає кількість товарів,
+# як на збереженій сторінці категорії.
+_BASE = "limit={limit}&offset={offset}&category={slug}&includeChildCategories=true"
+SILPO_QUERIES = [os.environ["SILPO_QUERY"]] if os.environ.get("SILPO_QUERY") else [
+    _BASE + "&deliveryType=DeliveryHome&inStock=true&sortBy=popularity&sortDirection=desc",
+    _BASE + "&deliveryType=DeliveryHome&sortBy=popularity&sortDirection=desc",
+    _BASE + "&inStock=true",
+    _BASE,
+    "limit={limit}&offset={offset}&category={slug}&deliveryType=DeliveryHome",
+]
+SILPO_AUTO_PAGES = os.environ.get("SILPO_AUTO_PAGES", "1").strip().lower() not in ("0", "false", "no", "")
+_silpo_query_ok = [None]  # робочий варіант запиту, запам'ятовується між категоріями
 SILPO_HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
     "Accept": "application/json, text/plain, */*",
@@ -82,42 +80,6 @@ SILPO_HEADERS = {
 }
 SILPO_IMG = "https://images.silpo.ua/v2/products/300x300/webp/"
 SILPO_SITE = "https://silpo.ua/product/"
-
-# --- Ашан: автоматичне оновлення з каталогу auchan.zakaz.ua (API stores-api.zakaz.ua) -----------
-AUCHAN_ENABLED = os.environ.get("AUCHAN_ENABLED", "1").strip().lower() not in ("0", "false", "no", "")
-AUCHAN_API = os.environ.get("AUCHAN_API", "https://stores-api.zakaz.ua").rstrip("/")
-AUCHAN_SITE = "https://auchan.zakaz.ua"
-# id магазину Ашан на zakaz.ua (ціни й наявність залежать від магазину). 48246409 — Ашан у Львові.
-AUCHAN_STORE_ID = os.environ.get("AUCHAN_STORE_ID", "48246409").strip()
-AUCHAN_STORE = "Ашан"
-# Категорії: slug з адреси auchan.zakaz.ua/uk/categories/<slug>/, через кому; "slug=Назва" задає назву відділу на сайті.
-AUCHAN_CATEGORY_NAMES = {
-    "dairy-and-eggs-auchan": "Молочні продукти та яйця",
-    "fruits-and-vegetables-auchan": "Овочі та фрукти",
-    "meat-fish-poultry-auchan": "М'ясо, риба, птиця",
-    "bakery-auchan": "Хліб і випічка",
-    "grocery-and-sweets-auchan": "Бакалія",
-    "sweets-and-snacks-auchan": "Солодощі та снеки",
-    "canned-food-auchan": "Консерви",
-    "sauces-and-spices-auchan": "Соуси та спеції",
-    "drinks-auchan": "Напої",
-    "hot-drinks-auchan": "Чай і кава",
-    "frozen-auchan": "Заморожена продукція",
-    "ready-meals-auchan": "Готові страви",
-    "eighteen-plus-auchan": "Алкоголь",
-}
-AUCHAN_CATEGORIES = os.environ.get("AUCHAN_CATEGORIES", ",".join(AUCHAN_CATEGORY_NAMES))
-# Скільки перших (найпопулярніших у видачі каталогу) товарів брати з кожної категорії. 0 — усі.
-AUCHAN_TOP = int(os.environ.get("AUCHAN_TOP", "30"))
-AUCHAN_PAGE_SIZE = int(os.environ.get("AUCHAN_PAGE_SIZE", "30"))
-AUCHAN_MAX_ITEMS = int(os.environ.get("AUCHAN_MAX_ITEMS", "3000"))  # запобіжник на категорію
-AUCHAN_HEADERS = {
-    "User-Agent": SILPO_HEADERS["User-Agent"],
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "uk",
-    "Origin": AUCHAN_SITE,
-    "Referer": AUCHAN_SITE + "/",
-}
 
 
 def log(*a):
@@ -208,7 +170,7 @@ CAT_EMOJI = [("морозив", "🍦"), ("пельмен", "🥟"), ("варе�
              ("ковбас", "🌭"), ("сосиск", "🌭"), ("делікатес", "🥓"), ("пиво", "🍺"), ("алкогол", "🍷"),
              ("вино", "🍷"), ("цукерк", "🍬"), ("шоколад", "🍫"), ("печиво", "🍪"), ("вафл", "🧇"),
              ("круасан", "🥐"), ("горіх", "🥜"), ("сухофрукт", "🥜"), ("соління", "🥒"), ("батончик", "🍫"),
-             ("молоч", "🥛"), ("сир", "🧀"), ("кава", "☕"), ("чай", "🍵"), ("м'яс", "🍖"), ("акці", "🏷️")]
+             ("молоч", "🥛"), ("сир", "🧀"), ("кава", "☕"), ("чай", "🍵"), ("м'яс", "🍖")]
 
 
 def emoji_for(category):
@@ -281,7 +243,11 @@ def silpo_get(path_query):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.loads(r.read().decode("utf-8"))
-        except Exception as e:
+        except urllib.error.HTTPError as e:
+            if (e.code < 500 and e.code != 429) or attempt == 2:
+                raise  # 4xx — запит хибний, повтори не допоможуть
+            time.sleep(2 * (attempt + 1))
+        except Exception:
             if attempt == 2:
                 raise
             time.sleep(2 * (attempt + 1))  # 2 с, 4 с — і лише тоді здаємось
@@ -385,93 +351,59 @@ def read_silpo_pages():
     return rows
 
 
-def _rukav_text(s):
-    return " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", s or "")).split())
-
-
-def _rukav_name(s):
-    """Рукавичка пише назви ВЕЛИКИМИ літерами — робимо звичайний регістр."""
-    s = _rukav_text(s)
-    return (s[:1].upper() + s[1:].lower()) if s.isupper() else s
-
-
-def parse_rukav_html(text):
-    """Картки товарів <div class="fm-module-item"> зі збереженої сторінки market.rukavychka.ua."""
-    page_cat = "Акції та пропозиції"  # головна сторінка: там лише акційні товари
-    bc = re.search(r'class="breadcrumb fm-breadcrumb"[^>]*>(.*?)</ul>', text, re.S)
-    if bc:
-        crumbs = [_rukav_text(c) for c in re.findall(r"<li\b.*?</li>", bc.group(1), re.S)]
-        crumbs = [c for c in crumbs if c]
-        if crumbs:
-            page_cat = crumbs[-1]
-    rows = []
-    for card in re.split(r'(?=<div class="fm-module-item\b)', text)[1:]:
-        card = card.split('<div class="fm-module-overlay">')[0]
-        t = re.search(r'fm-module-title">\s*<a href="([^"]+)">(.*?)</a>', card, re.S)
-        p = re.search(r'fm-module-price-new[^"]*">\s*([\d\s.,]+)\s*грн', card)
-        if not t or not p:
-            continue  # немає назви або ціни
-        old = re.search(r'fm-module-price-old">\s*([\d\s.,]+)\s*грн', card)
-        code = re.search(r"Код товару:\s*(\w+)", card)
-        pid = re.search(r'name="product_id"\s+value="(\d+)"', card)
-        img = re.search(r'<div class="fm-module-img">.*?<img[^>]*?\ssrc="([^"]+)"', card, re.S)
-        sticker = re.search(r'fm-module-stickers-sticker[^"]*">\s*([^<]+?)\s*</div>', card)
-        cat = page_cat.replace("\u2019", "'")
-        href = htmllib.unescape(t.group(1)).strip()
-        image = htmllib.unescape(img.group(1)).strip() if img else None
-        if image and image.startswith("//"):
-            image = "https:" + image
-        key = code.group(1) if code else (pid.group(1) if pid else href)
-        rows.append({
-            "key": "rukavychka:" + key,
-            "name": _rukav_name(t.group(2)),
-            "brand": cat,
-            "category": cat,
-            "price": p.group(1).replace(" ", "").replace(",", "."),
-            "old": old.group(1).replace(" ", "").replace(",", ".") if old else None,
-            "deal": None,  # якщо є стара ціна, normalize() підставить «−N%»
-            "emoji": emoji_for(cat),
-            "store": RUKAV_STORE,
-            "image": image if image and image.startswith("https://") else None,
-            "link": href if href.startswith("https://") else None,
-        })
-    return rows
-
-
-def read_rukav_pages():
-    rows, seen = [], set()
-    if not RUKAV_PAGES_DIR.is_dir():
-        return rows
-    for f in sorted(f for f in RUKAV_PAGES_DIR.glob("*") if f.suffix.lower() in (".html", ".htm", ".txt")):
-        try:
-            got = parse_rukav_html(f.read_text(encoding="utf-8", errors="replace"))
-        except Exception as e:
-            log("  Рукавичка (сторінка) %s: помилка %r" % (f.name, e))
+def silpo_page_categories():
+    """Категорії зі збережених сторінок pages_silpo/: {slug: (скільки товарів у категорії на сайті, назва)}."""
+    out = {}
+    if not (SILPO_AUTO_PAGES and SILPO_PAGES_DIR.is_dir()):
+        return out
+    for f in sorted(SILPO_PAGES_DIR.glob("*")):
+        if f.suffix.lower() not in (".html", ".htm", ".txt"):
             continue
-        new = [r for r in got if r["key"] not in seen]  # дублікати між файлами відкидаємо
-        seen.update(r["key"] for r in new)
-        log("  Рукавичка (сторінка) %s: знайдено %d, нових %d" % (f.name, len(got), len(new)))
-        rows += new
-    return rows
+        try:
+            text = f.read_text(encoding="utf-8", errors="replace")
+            m = re.search(r'<script id="serverApp-state" type="application/json">(.*?)</script>', text, re.S)
+            state = json.loads(m.group(1))
+        except Exception:
+            continue
+        slug, title, total = None, "", 0
+        for v in state.values():
+            if not isinstance(v, dict):
+                continue
+            u, body = str(v.get("u", "")), v.get("b")
+            mm = re.search(r"/v\d+/[^/]+/branches/[^/]+/categories/([^/?#]+)$", u)
+            if mm and isinstance(body, dict):
+                slug, title = mm.group(1), body.get("title") or ""
+            if u.endswith("/products") and isinstance(body, dict):
+                total = max(total, int(body.get("total") or 0))  # найбільший список = основний
+        if slug and total:
+            out[slug] = (total, title)
+    return out
 
 
-def fetch_silpo():
-    """Усі товари заданих категорій Сільпо -> рядки у нашому форматі."""
-    titles = silpo_section_titles()
-    rows, seen = [], set()
-    cats = [c.strip() for c in SILPO_CATEGORIES.split(",") if c.strip()]
-    for spec in cats:
-        slug, _, label = spec.partition("=")
-        slug, label = slug.strip(), label.strip()
-        offset, total, got = 0, None, 0
-        while total is None or offset < total:
-            size = min(SILPO_PAGE_SIZE, SILPO_TOP) if SILPO_TOP > 0 else SILPO_PAGE_SIZE
-            q = SILPO_QUERY.format(limit=size, offset=offset, slug=slug)
-            data = silpo_get("/v1/uk/branches/%s/products?%s" % (SILPO_BRANCH, q))
+def silpo_load_category(slug, label, expected, titles, seen, rows):
+    """Тягне всі товари однієї категорії. Повертає кількість доданих. Кидає помилку, якщо жоден запит не підійшов."""
+    variants = SILPO_QUERIES
+    if _silpo_query_ok[0] in variants:  # спершу — варіант, що вже спрацював
+        variants = [_silpo_query_ok[0]] + [v for v in variants if v != _silpo_query_ok[0]]
+    last_err = None
+    for tpl in variants:
+        try:
+            first = silpo_get("/v1/uk/branches/%s/products?%s" % (SILPO_BRANCH, tpl.format(limit=SILPO_PAGE_SIZE, offset=0, slug=slug)))
+        except Exception as e:
+            last_err = e
+            continue
+        total = int(first.get("total") or 0)
+        if total > SILPO_MAX_ITEMS:
+            last_err = ValueError("запит повернув %d товарів (фільтр категорії не спрацював)" % total)
+            continue
+        if expected and abs(total - expected) > max(5, 0.1 * expected):
+            last_err = ValueError("очікувалось ≈%d товарів, API віддає %d" % (expected, total))
+            if len(variants) > 1:
+                continue
+        _silpo_query_ok[0] = tpl
+        data, offset, got = first, 0, 0
+        while True:
             items = data.get("items") or []
-            total = int(data.get("total") or 0)
-            if SILPO_TOP <= 0 and total > SILPO_MAX_ITEMS:  # фільтр категорії, схоже, не спрацював
-                raise ValueError("Сільпо: %d товарів у відповіді для «%s» — перевірте SILPO_QUERY" % (total, slug))
             if not items:
                 break
             for it in items:
@@ -480,120 +412,40 @@ def fetch_silpo():
                     continue
                 sub, top = titles.get(it.get("sectionSlug") or "", ("", ""))
                 row = silpo_row(it, top or sub or "Сільпо", sub, label)
-                if not row:
-                    continue
-                seen.add(pid)
-                rows.append(row)
-                got += 1
-                if got == SILPO_TOP:
-                    break
-            if SILPO_TOP > 0 and got >= SILPO_TOP:
-                break
+                if row:
+                    seen.add(pid)
+                    rows.append(row)
+                    got += 1
             offset += len(items)
+            if offset >= total:
+                break
             time.sleep(0.4)  # не навантажуємо API
-        log("  Сільпо «%s»: %d товарів (заявлено %s)" % (slug, got, total))
+            data = silpo_get("/v1/uk/branches/%s/products?%s" % (SILPO_BRANCH, tpl.format(limit=SILPO_PAGE_SIZE, offset=offset, slug=slug)))
+        log("  Сільпо «%s»: %d товарів (заявлено %d)" % (slug, got, total))
+        return got
+    raise ValueError("жоден варіант запиту не підійшов: %r" % (last_err,))
+
+
+def fetch_silpo():
+    """Усі товари категорій Сільпо (SILPO_CATEGORIES + категорії збережених сторінок) -> (рядки, кількість збоїв)."""
+    cats = {}
+    for spec in SILPO_CATEGORIES.split(","):
+        if spec.strip():
+            slug, _, label = spec.partition("=")
+            cats[slug.strip()] = (label.strip(), None)
+    for slug, (total, _title) in silpo_page_categories().items():
+        cats.setdefault(slug, ("", total))
+    titles = silpo_section_titles()
+    rows, seen, failed = [], set(), 0
+    for slug, (label, expected) in cats.items():
+        try:
+            silpo_load_category(slug, label, expected, titles, seen, rows)
+        except Exception as e:
+            failed += 1
+            log("  Сільпо «%s»: ПОМИЛКА %s" % (slug, e))
     if not rows:
         raise ValueError("Сільпо: API не повернуло жодного товару")
-    return rows
-
-
-def auchan_get(path_query):
-    req = urllib.request.Request(AUCHAN_API + path_query, headers=AUCHAN_HEADERS)
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return json.loads(r.read().decode("utf-8"))
-        except Exception:
-            if attempt == 2:
-                raise
-            time.sleep(2 * (attempt + 1))
-
-
-def kop(v):
-    """Ціна в копійках (як віддає zakaz.ua) -> гривні. None, якщо значення немає."""
-    try:
-        return round(float(v) / 100, 2) if v is not None else None
-    except (TypeError, ValueError):
-        return None
-
-
-def auchan_unit(it):
-    """Підпис одиниці виміру для картки: «кг», «300 г», «шт»."""
-    unit = str(it.get("unit") or "").lower()
-    if unit == "kg":
-        return "кг"
-    try:
-        w = float(it.get("weight") or 0)  # вага упаковки в грамах
-    except (TypeError, ValueError):
-        w = 0
-    if w >= 1000:
-        return ("%g кг" % round(w / 1000, 3)).replace(".", ",")
-    if w > 0:
-        return "%g г" % w
-    return "шт"
-
-
-def auchan_row(it, cat):
-    """Один товар Ашан (JSON з API zakaz.ua) -> рядок у нашому форматі."""
-    ean = it.get("ean") or it.get("id")
-    price = kop(it.get("price"))
-    if not ean or not it.get("title") or price is None or it.get("in_stock") is False:
-        return None
-    disc = it.get("discount") or {}
-    old = kop(disc.get("old_price")) if disc.get("status") else None
-    img = it.get("img") or {}
-    image = img.get("s350x350") or img.get("s350") or img.get("s150x150") if isinstance(img, dict) else None
-    link = it.get("web_url") or ""
-    if link.startswith("/"):
-        link = AUCHAN_SITE + link
-    return {
-        "key": "auchan:" + str(ean),
-        "name": " ".join(str(it["title"]).split()),
-        "brand": "%s · %s" % (auchan_unit(it), cat),
-        "category": cat,
-        "price": price,
-        "old": old,  # якщо є стара ціна, normalize() підставить «−N%»
-        "emoji": emoji_for(cat),
-        "store": AUCHAN_STORE,
-        "image": image,
-        "link": link or None,
-    }
-
-
-def fetch_auchan():
-    """Найпопулярніші товари заданих категорій Ашан -> рядки у нашому форматі (ціни свіжі при кожному оновленні)."""
-    rows, seen = [], set()
-    for spec in [c.strip() for c in AUCHAN_CATEGORIES.split(",") if c.strip()]:
-        slug, _, name = spec.partition("=")
-        slug = slug.strip()
-        cat = name.strip() or AUCHAN_CATEGORY_NAMES.get(slug) or slug.replace("-auchan", "").replace("-", " ").capitalize()
-        page, total, got = 1, None, 0
-        while total is None or got < min(total, AUCHAN_TOP or AUCHAN_MAX_ITEMS):
-            data = auchan_get("/stores/%s/categories/%s/products/?page=%d&per_page=%d"
-                              % (AUCHAN_STORE_ID, slug, page, AUCHAN_PAGE_SIZE))
-            items = data.get("results") or []
-            total = int(data.get("count") or len(items))
-            if not items:
-                break
-            for it in items:
-                row = auchan_row(it, cat)
-                if not row or row["key"] in seen:
-                    continue
-                seen.add(row["key"])
-                rows.append(row)
-                got += 1
-                if got == AUCHAN_TOP:
-                    break
-            if AUCHAN_TOP > 0 and got >= AUCHAN_TOP:
-                break
-            page += 1
-            if page > 500:  # запобіжник
-                break
-            time.sleep(0.4)  # не навантажуємо API
-        log("  Ашан «%s»: %d товарів (заявлено %s)" % (slug, got, total))
-    if not rows:
-        raise ValueError("Ашан: API не повернуло жодного товару")
-    return rows
+    return rows, failed
 
 
 def fetch_rows():
@@ -649,17 +501,9 @@ def update():
             rows += base
             sources.append(src)
         except Exception as e:  # збій АТБ-джерела не повинен блокувати Сільпо
-            if not (SILPO_ENABLED or AUCHAN_ENABLED):
+            if not SILPO_ENABLED:
                 raise
             log("Інші джерела недоступні:", repr(e))
-        carry_stores = set()  # магазини, джерело яких зараз не відповіло: їхні попередні товари лишаються
-        if AUCHAN_ENABLED:
-            try:
-                rows += fetch_auchan()
-                sources.append("Ашан (API zakaz.ua)")
-            except Exception as e:
-                carry_stores.add(AUCHAN_STORE)
-                log("ПОМИЛКА Ашан (лишаю попередні товари):", repr(e))
         carry_silpo = False
         if SILPO_ENABLED:
             pages = read_silpo_pages()  # збережені сторінки з архіву — завжди «їдуть» з оновленням
@@ -667,16 +511,13 @@ def update():
                 rows += pages
                 sources.append("збережені сторінки silpo.ua (папка pages_silpo/)")
             try:
-                rows += fetch_silpo()
+                api_rows, failed = fetch_silpo()
+                rows += api_rows
                 sources.append("Сільпо (API silpo.ua)")
+                carry_silpo = failed > 0  # частину категорій не вдалось оновити — лишаємо їхні попередні товари
             except Exception as e:
                 carry_silpo = True
                 log("ПОМИЛКА Сільпо (лишаю попередні товари):", repr(e))
-        if RUKAV_ENABLED:
-            rukav = read_rukav_pages()  # збережені сторінки з архіву (папка pages_rukavychka/)
-            if rukav:
-                rows += rukav
-                sources.append("збережені сторінки market.rukavychka.ua (папка pages_rukavychka/)")
         fresh = normalize(dedupe(rows))
         # Те, що вже було в data/products.json, але джерело зараз не віддало, — переносимо далі.
         have = {p["id"] for p in fresh}
@@ -685,8 +526,7 @@ def update():
         for p in previous:
             if p["id"] in have:
                 continue
-            if (p.get("store") == SILPO_STORE and carry_silpo) or p.get("store") in carry_stores \
-                    or p.get("store") not in stores:
+            if (p.get("store") == SILPO_STORE and carry_silpo) or p.get("store") not in stores:
                 carried.append(p)
         if carried:
             sources.append("попередні дані (%d)" % len(carried))
@@ -717,12 +557,8 @@ def scheduler():
 STATIC = {"/": "index.html", "/index.html": "index.html",
           "/search.html": "search.html", "/search": "search.html",
           "/search.css": "search.css", "/search.js": "search.js",
-          "/style.css": "style.css", "/app.js": "app.js",
-          "/map.html": "map.html", "/map.css": "map.css", "/map.js": "map.js",
-          **{"/map-module/" + f: "map-module/" + f for f in (
-              "locator.js", "geo.js", "routing.js", "map-view.js", "map-module.css", "data/stores.json")}}
+          "/style.css": "style.css", "/app.js": "app.js"}
 TYPES = {".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8",
-         ".json": "application/json; charset=utf-8",
          ".js": "text/javascript; charset=utf-8",
          ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp",
          ".gif": "image/gif", ".svg": "image/svg+xml", ".ico": "image/x-icon"}
@@ -731,10 +567,14 @@ TYPES = {".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8",
 def static_file(path):
     """Повертає відносний шлях дозволеного файлу сайту або None. Окрім списку — лише картинки з папки assets/."""
     name = STATIC.get(path)
+    # Усі сторінки дизайну (map.html, login.html, profile.js, storesDB.js …) лежать у корені проєкту:
+    # віддаємо лише .html/.css/.js з кореня (без підпапок), тому pages/, data/ і *.py недоступні ззовні.
+    if not name and path.count("/") == 1 and Path(path).suffix.lower() in (".html", ".css", ".js"):
+        name = path.lstrip("/")
     if not name and path.startswith("/assets/"):
         name = path.lstrip("/")
         parts = Path(name).parts
-        if ".." in parts or Path(name).suffix.lower() not in TYPES or Path(name).suffix.lower() in (".html", ".js", ".css", ".json"):
+        if ".." in parts or Path(name).suffix.lower() not in TYPES or Path(name).suffix.lower() in (".html", ".js", ".css"):
             return None
     if name and (ROOT / name).is_file():
         return name
@@ -777,6 +617,9 @@ def migrate_legacy():
 
 if __name__ == "__main__":
     migrate_legacy()
+    import sys
+    import autorefresh  # автооновлення кожні 30 хв + /api/status, /api/refresh
+    autorefresh.install(sys.modules[__name__])
     threading.Thread(target=scheduler, daemon=True).start()
     log("Сервер: http://localhost:%d  (оновлення кожні %g год.)" % (PORT, UPDATE_HOURS))
     ThreadingHTTPServer(("0.0.0.0", PORT), Handler).serve_forever()

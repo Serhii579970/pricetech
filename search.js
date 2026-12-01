@@ -155,9 +155,8 @@ const demoProducts = [
 /* Поточний список товарів: спочатку демо, потім замінюється реальними даними з /api/products */
 let products = demoProducts;
 let lastUpdated = null;
-const PAGE_SIZE = 12;
-let currentPage = 1;
-let totalPages = 1;
+const PAGE_SIZE = 60;
+let shownLimit = PAGE_SIZE;
 
 function esc(value) {
     return String(value ?? "").replace(/[&<>"']/g, c => (
@@ -214,7 +213,6 @@ const resultCount = document.querySelector("#result-count");
 const cartItems = document.querySelector("#cart-items");
 const cartCount = document.querySelector("#cart-count");
 const cartTotal = document.querySelector("#cart-total");
-const cartKcal = document.querySelector("#cart-kcal");
 
 const clearCartButton = document.querySelector("#clear-cart");
 const checkoutButton = document.querySelector("#checkout-button");
@@ -255,12 +253,6 @@ function createProductCard(product) {
         )
         : 0;
 
-    const nut = Nutrition.analyze(product);
-
-    const kcalLine = nut.known
-        ? `<p class="product-kcal" title="Орієнтовно">🔥 ${Math.round(nut.per100.k)} ккал/100 г${nut.pack ? ` · ≈${Math.round(nut.pack.k)} ккал/${esc(nut.label)}` : ""}</p>`
-        : "";
-
     return `
 
         <article class="product-card">
@@ -282,8 +274,6 @@ function createProductCard(product) {
                 <p class="product-store">
                     🏪 ${esc(product.store)}
                 </p>
-
-                ${kcalLine}
 
                 ${product.rating ? `<p class="product-rating">★ ${product.rating} / 5</p>` : `<p class="product-rating">${esc(product.brand || product.category)}</p>`}
 
@@ -333,7 +323,7 @@ function createProductCard(product) {
 
 function filterProducts(keepLimit) {
 
-    if (keepLimit !== true) currentPage = 1;
+    if (keepLimit !== true) shownLimit = PAGE_SIZE;
 
     const query = productSearch.value
         .trim()
@@ -449,58 +439,20 @@ function filterProducts(keepLimit) {
 
     }
 
-    totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-
-    if (currentPage > totalPages) currentPage = totalPages;
-
-    const start = (currentPage - 1) * PAGE_SIZE;
-
     productGrid.innerHTML = filtered
-        .slice(start, start + PAGE_SIZE)
+        .slice(0, shownLimit)
         .map(createProductCard)
         .join("");
 
-    if (totalPages > 1) {
-        productGrid.insertAdjacentHTML("beforeend", createPagination(start, filtered.length));
-    }
-
-}
-
-
-/* Пагінація: « ‹ 1 2 [3] 4 5 … 126 › » */
-function createPagination(start, total) {
-
-    const pages = new Set([1, totalPages]);
-    for (let i = currentPage - 2; i <= currentPage + 2; i++) pages.add(i);
-
-    const list = [...pages]
-        .filter(p => p >= 1 && p <= totalPages)
-        .sort((a, b) => a - b);
-
-    let buttons = "";
-    let prev = 0;
-
-    list.forEach(p => {
-        if (p - prev > 1) buttons += `<span class="page-dots">…</span>`;
-        buttons += `<button class="page-btn${p === currentPage ? " active" : ""}" data-page="${p}">${p}</button>`;
-        prev = p;
-    });
-
-    const from = start + 1;
-    const to = Math.min(start + PAGE_SIZE, total);
-
-    return `
-        <div class="pagination">
-            <div class="pagination-buttons">
-                <button class="page-btn" data-page="1" ${currentPage === 1 ? "disabled" : ""} aria-label="На початок" title="На початок">«</button>
-                <button class="page-btn" data-page="${currentPage - 1}" ${currentPage === 1 ? "disabled" : ""} aria-label="Попередня" title="Попередня">‹</button>
-                ${buttons}
-                <button class="page-btn" data-page="${currentPage + 1}" ${currentPage === totalPages ? "disabled" : ""} aria-label="Наступна" title="Наступна">›</button>
-                <button class="page-btn" data-page="${totalPages}" ${currentPage === totalPages ? "disabled" : ""} aria-label="В кінець" title="В кінець">»</button>
+    if (filtered.length > shownLimit) {
+        productGrid.insertAdjacentHTML("beforeend", `
+            <div style="grid-column:1/-1;text-align:center;padding:16px">
+                <button class="apply-button" id="show-more" style="max-width:320px">
+                    Показати ще (${filtered.length - shownLimit})
+                </button>
             </div>
-            <small>Показано ${from}–${to} із ${total}</small>
-        </div>
-    `;
+        `);
+    }
 
 }
 
@@ -654,13 +606,6 @@ function renderCart() {
         0
     );
 
-    const totalKcal = cart.reduce((sum, item) => {
-        const a = Nutrition.analyze(item);
-        return sum + (a.known && a.pack ? a.pack.k * item.quantity : 0);
-    }, 0);
-
-    cartKcal.textContent = "≈ " + Math.round(totalKcal).toLocaleString("uk-UA") + " ккал";
-
     cartCount.textContent = totalCount;
 
     cartTotal.textContent = formatPrice(totalPrice);
@@ -777,64 +722,16 @@ checkoutButton.addEventListener("click", function () {
 
 
 /* ==========================================
-   14a. КОШИК → ВКЛАДКА «КАЛОРІЇ»
-========================================== */
-
-document.querySelector("#to-calories").addEventListener("click", function () {
-
-    if (cart.length === 0) {
-        alert("Спочатку додай товари до кошика!");
-        return;
-    }
-
-    let saved = [];
-
-    try { saved = JSON.parse(localStorage.getItem("pt_calories_v1")) || []; } catch (e) { saved = []; }
-
-    cart.forEach(item => {
-
-        const a = Nutrition.analyze(item);
-
-        if (!a.known) return;
-
-        const exist = saved.find(s => s.id === item.id);
-
-        if (exist) {
-            exist.qty += item.quantity;
-            return;
-        }
-
-        saved.push({
-            id: item.id, name: item.name, store: item.store, price: item.price || 0, image: item.image || null,
-            emoji: a.emoji, grams: a.grams, label: a.label, step: a.step || 1,
-            per100: a.per100, qty: item.quantity
-        });
-
-    });
-
-    try { localStorage.setItem("pt_calories_v1", JSON.stringify(saved)); } catch (e) { /* без збереження */ }
-
-    window.location.href = "calories.html";
-
-});
-
-
-/* ==========================================
-   14b. ПЕРЕМИКАННЯ СТОРІНОК
+   14b. «ПОКАЗАТИ ЩЕ»
 ========================================== */
 
 productGrid.addEventListener("click", function (event) {
 
-    const button = event.target.closest(".page-btn");
+    if (!event.target.closest("#show-more")) return;
 
-    if (!button || button.disabled) return;
-
-    currentPage = Number(button.dataset.page);
+    shownLimit += PAGE_SIZE;
 
     filterProducts(true);
-
-    document.querySelector(".results-toolbar")
-        .scrollIntoView({ behavior: "smooth", block: "start" });
 
 });
 
