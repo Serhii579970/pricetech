@@ -1,0 +1,3270 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<!--[if IE 8 ]><html dir="ltr" lang="uk" class="ie8"><![endif]-->
+<!--[if IE 9 ]><html dir="ltr" lang="uk" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html dir="ltr" lang="uk">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+                        	<meta name="google-site-verification" content="r_Vqe1HYq0crYrG6fJpyt21McFy0twrSGTYjrVP3g1w" />
+            
+            			
+<title>Доставка - М’ясо, риба, птиця | Інтернет-магазин Рукавичка</title>
+
+<meta property="og:title" content="Доставка - М’ясо, риба, птиця | Інтернет-магазин Рукавичка" />
+<meta property="og:description" content="М’ясо, риба, птиця - швидка доставка додому та офісу. Замовляйте продукти онлайн у своєму місті з магазину Рукавичка" />
+<meta property="og:site_name" content="ТМ &amp;quot;Рукавичка&amp;quot;" />
+<meta property="og:url" content="https://market.rukavychka.ua/mjaso-riba-pticja/" />
+<meta property="og:image" content="https://market.rukavychka.ua/image/catalog/cats_new/myaso_ruba_pticha1.svg" />
+<meta property="og:image:alt" content="М’ясо, риба, птиця" />
+<meta property="og:type" content="website" />
+			
+<base href="https://market.rukavychka.ua/" />
+<meta name="description" content="М’ясо, риба, птиця - швидка доставка додому та офісу. Замовляйте продукти онлайн у своєму місті з магазину Рукавичка" />
+<link href="min/cache/2d9e97dcbe4d014906ab670ab9f44b3c.css?v=1.6.7" rel="stylesheet" media="screen" />
+<script src="min/cache/eb672adb0cb7e81f025bdc7f3d65601d.js?v=1.6.7"></script>
+<link href="https://market.rukavychka.ua/mjaso-riba-pticja/" rel="canonical" />
+<link href="https://market.rukavychka.ua/mjaso-riba-pticja/?page=2" rel="prev" />
+<link href="https://market.rukavychka.ua/mjaso-riba-pticja/?page=4" rel="next" />
+<link href="https://market.rukavychka.ua/image/catalog/logo/favicon.png" rel="icon" />
+<meta name="facebook-domain-verification" content="ja22dklwrj4blr9vg4r3ej6163m9qq" />
+
+			
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NK4Z8TD');</script>
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1625301747626782');
+  fbq('track', 'PageView');
+</script>
+	        
+<style>
+										.fm-module-stickers-sticker-stickers_special {
+						color:rgb(255, 255, 255);
+						background:rgb(228, 52, 46);
+					}
+										.fm-module-stickers-sticker-stickers_vlasna-torgova-marka {
+						color:rgb(255, 255, 255);
+						background:rgb(100, 9, 68);
+					}
+										.fm-module-stickers-sticker-stickers_new {
+						color:rgb(255, 255, 255);
+						background:rgb(14, 144, 23);
+					}
+									
+			#oct-infobar {background:rgb(32, 35, 52);}
+			.oct-infobar-text {color:rgb(166, 166, 166);}
+			.oct-infobar-text a {color:rgb(24, 164, 225);}
+			#oct-infobar-btn {background:rgb(3, 83, 180);color:rgb(255, 255, 255);}
+			#oct-infobar-btn:hover {background:rgb(255, 255, 255);color:rgb(32, 35, 52);}
+			</style></head>
+<body class="padding-top">
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NK4Z8TD" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1625301747626782&ev=PageView&noscript=1" /></noscript>
+	        
+
+			
+<div id="fm_sidebar_overlay"></div>
+<div id="fm_sidebar">
+    <div class="fm_sidebar-title d-flex alig-items-center justify-content-between">
+      <span class="fm_sidebar-title-text">Меню</span>
+      <span class="fm_sidebar-title-close"></span>
+    </div>
+    <div id="fm_sidebar_content" class="fm_sidebar-content"></div>
+</div>
+<nav id="fm_mobile_nav" class="d-lg-none fixed-top">
+    <button type="button" id="fm_mobile_menu_button" onclick="fmSidebar('Меню', 'menu');" class="fm_mobile_nav-item fm_mobile_sidebar_toggle"></button>
+    <button type="button" id="fm_mobile_user_button" onclick="fmSidebar('Авторизація', 'login');" class="fm_mobile_nav-item fm_mobile_sidebar_toggle"></button>
+        <button onclick="location.href='https://market.rukavychka.ua/compare-products/';" type="button" id="fm_mobile_compare_button" class="fm_mobile_nav-item"><span class="fm-menu-buttons-index fm-menu-compare-index">0</span></button>
+    <button onclick="location.href='https://market.rukavychka.ua/wishlist/';" type="button" id="fm_mobile_wishlist_button" class="fm_mobile_nav-item"><span class="fm-menu-buttons-index fm-menu-wishlist-index">0</span></button>
+        <button type="button" id="fm_mobile_cart_button" onclick="fmSidebar('Кошик', 'cart');" class="fm_mobile_nav-item fm_mobile_sidebar_toggle"><span class="fm-menu-buttons-index fm-menu-cart-index">0</span></button>
+    </nav>
+<nav id="top" class="top d-none d-lg-block">
+	<div class="container d-flex justify-content-between">
+	  			<ul class="info-list list-unstyled d-flex">
+						<li class="info-item"><a href="/vasha-rukavichka-ua" class="info-link">Про "Рукавичку"</a></li>
+						<li class="info-item"><a href="/dostavka_i_oplata" class="info-link">Доставка і оплата</a></li>
+			
+	        <li class="info-item special_link"><a href="/specials/" class="info-link">Акції та пропозиції</a></li>
+	        
+		</ul>
+				<div id="top-links" class="nav d-flex">
+			
+			 
+<div class="prmn-cmngr h-100"><div class="prmn-cmngr__content h-100">
+  <div class="prmn-cmngr__title h-100">
+    
+    <a class="prmn-cmngr__city btn btn-user btn-link btn-block h-100 d-flex align-items-center">
+      <span class="fas fa-map-marker-alt" style="margin-right:5px;"></span> Львів
+    </a>
+  </div>
+  <div class="prmn-cmngr__confirm">
+    Ваше місто &mdash; <span class="prmn-cmngr__confirm-city">Львів</span>?
+    <div class="prmn-cmngr__confirm-btns">
+        <input class="prmn-cmngr__confirm-btn btn fm-btn" value="Так" type="button" data-value="yes"
+               data-redirect="">
+        <input class="prmn-cmngr__confirm-btn btn" value="Ні" type="button" data-value="no">
+    </div>
+</div>
+</div></div>
+			<div class="dropdown" id="fm-account-dropdown">
+								<a href="javascript:;" onclick="octPopupLogin();" title="Особистий кабінет" class="btn btn-user btn-link btn-block h-100 d-flex align-items-center" role="button" aria-haspopup="true">Особистий кабінет</a>
+					        </div>
+		</div>
+	</div>
+</nav>
+<header>
+  <div class="container">
+    <div class="row align-items-center">
+		    	<div id="logo" class="col-6 col-md-2 col-lg-3 col-xl-3">
+						<div class="fm-logo">
+			<a href="https://market.rukavychka.ua/">
+				<img src="https://market.rukavychka.ua/image/catalog/logo/logo-rukavychka_-new.png" title="ТМ &quot;Рукавичка&quot;" alt="ТМ &quot;Рукавичка&quot;" class="img-fluid" />
+			</a>
+			</div>
+					</div>
+								<div class="fm-header-shedule d-none col-xl-2 d-xl-flex justify-content-center">
+          <div class="header-dropdown-box">
+            <a class="header-dropdown-toggle btn btn-header btn-link d-flex align-items-center h-100" href="javascript:;" role="button">
+              <i class="far fa-clock"></i>
+              <span>Час роботи</span>
+              <i class="fas fa-chevron-down"></i>
+            </a>
+            <div class="header-dropdown header-dropdown-shedule text-center">
+              <div class="header-dropdown-inner">
+                <div class="header-dropdown-title header-dropdown-title-bold">Час роботи магазину:</div>
+                <ul class="list-unstyled">
+                						<li>Пн-Пт 9:00-21:00
+</li>
+										<li>Сб 10:00-21:00
+</li>
+										<li>Нд 11:00-21:00
+</li>
+										<li>Замовлення приймаються ЦІЛОДОБОВО</li>
+					                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+						<div class="col-6 col-md-3 col-xl-2 d-flex fm-header-phones">
+          <div class="fm-phone-box d-flex align-items-center">
+            <div class="fm-phone-img">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="fm-phone-content text-right">
+            				<a class="btn btn-link dropdown-toggle d-flex align-items-center" href="tel:0800508150" role="button" id="us-phones-dropdown"><span>0 800 50 81 50</span></a>
+				
+						<a href="javascript:;" class="fm-phone-link" onclick="octPopupCallPhone()">Замовити дзвінок</a>
+						
+            </div>
+          </div>
+        </div>
+            </div>
+  </div>
+</header>
+<div class="menu-row sticky-top">
+	<div class="container">
+		<div class="row">
+			<div id="oct-menu-box" class="col-lg-3">
+	<div class="fm-menu d-flex align-items-center">
+        <div class="fm-menu-burg">
+          <span class="fm-menu-burg-top"></span>
+          <span class="fm-menu-burg-middle"></span>
+          <span class="fm-menu-burg-bottom"></span>
+        </div>
+        <span id="fm-menu-header" class="fm-menu-header">Каталог товару</span>
+    </div>
+	<nav id="oct-menu-dropdown-menu">
+		<ul id="oct-menu-ul" class="oct-menu-ul oct-menu-parent-ul list-unstyled">
+																		<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/vlasni_tm/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/categories/svg_218h218__montazhna-oblast-1-kopija.svg" alt="Власні торгові марки" /><span class="oct-menu-item-name">Власні торгові марки</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Власні торгові марки</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/kuharochka/"><span class="oct-menu-item-name">Кухарочка</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/tradicija/"><span class="oct-menu-item-name">Традиція</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/to-prosto/"><span class="oct-menu-item-name">То є просто</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/gljanc/"><span class="oct-menu-item-name">Глянц</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/sirko/"><span class="oct-menu-item-name">Сірко</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li"><a href="https://market.rukavychka.ua/vlasnij-import/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/categories/svg_218h218__montazhna-oblast-1-kopija-2.svg" alt="Власний імпорт" /><span class="oct-menu-item-name">Власний імпорт</span></a></li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/to_go/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/categories/218x218_3.svg" alt="To Go" /><span class="oct-menu-item-name">To Go</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> To Go</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/kulinaria/"><span class="oct-menu-item-name">Кулінарія</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/to_go_pidkatehoria/"><span class="oct-menu-item-name">To Go</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/mjaso-riba-pticja/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/myaso_ruba_pticha1.svg" alt="М’ясо, риба, птиця" /><span class="oct-menu-item-name">М’ясо, риба, птиця</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> М’ясо, риба, птиця</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/ikra/"><span class="oct-menu-item-name">Ікра</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/kovbasa-i-sosiski/"><span class="oct-menu-item-name">Ковбаса і сосиски</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/mjaso-i-napivfabrikati/"><span class="oct-menu-item-name">М’ясо і напівфабрикати</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/riba-i-moreprodukti/"><span class="oct-menu-item-name">Риба і морепродукти</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/molochni-produkti-ta-jajcja/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/molocni_prodyktu.svg" alt="Молочні продукти та яйця" /><span class="oct-menu-item-name">Молочні продукти та яйця</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Молочні продукти та яйця</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/vershki/"><span class="oct-menu-item-name">Вершки</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/zguschene-moloko/"><span class="oct-menu-item-name">Згущене молоко</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/jogurti-ta-deserti/"><span class="oct-menu-item-name">Йогурти та десерти</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/kislomolochni-napoji/"><span class="oct-menu-item-name">Кисломолочні напої</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/maslo-i-margarin/"><span class="oct-menu-item-name">Масло і маргарин</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/moloko/"><span class="oct-menu-item-name">Молоко</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/sir/"><span class="oct-menu-item-name">Сир</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/sir-kislomolochnij/"><span class="oct-menu-item-name">Сир кисломолочний</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/smetana/"><span class="oct-menu-item-name">Сметана</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/jajcja/"><span class="oct-menu-item-name">Яйця</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/zamorozheni-produkti/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/zamorojenue_productu.svg" alt="Заморожені продукти" /><span class="oct-menu-item-name">Заморожені продукти</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Заморожені продукти</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/vipichka-ta-tisto/"><span class="oct-menu-item-name">Випічка та тісто</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/napivfabrikati/"><span class="oct-menu-item-name">Напівфабрикати</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/riba-ta-moreprodukti/"><span class="oct-menu-item-name">Риба та морепродукти</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/pekarnja/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/pekarnya.svg" alt="Пекарня" /><span class="oct-menu-item-name">Пекарня</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Пекарня</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/deserti-ta-vipichka/"><span class="oct-menu-item-name">Десерти та випічка</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/hlib/"><span class="oct-menu-item-name">Хліб</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/frukti-ta-ovochi/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/fryctu_i_ovoshi.svg" alt="Фрукти та овочі" /><span class="oct-menu-item-name">Фрукти та овочі</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Фрукти та овочі</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/salati/"><span class="oct-menu-item-name">Салати</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/svizhi-ovochi/"><span class="oct-menu-item-name">Свіжі овочі</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/solinnja/"><span class="oct-menu-item-name">Соління</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/suhofrukti/"><span class="oct-menu-item-name">Сухофрукти</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/frukti-ta-jagodi/"><span class="oct-menu-item-name">Фрукти та ягоди</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/bakalija/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/bakaliya.svg" alt="Бакалія" /><span class="oct-menu-item-name">Бакалія</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Бакалія</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/boroshno/"><span class="oct-menu-item-name">Борошно</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/dlja-vipichki-ta-desertiv/"><span class="oct-menu-item-name">Для випічки та десертів</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/kashi-ta-mjusli/"><span class="oct-menu-item-name">Каші та мюслі</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/krupa/"><span class="oct-menu-item-name">Крупа</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/makaronni-virobi/"><span class="oct-menu-item-name">Макаронні вироби</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/sil/"><span class="oct-menu-item-name">Сіль</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/cukor-ta-cukrozaminniki/"><span class="oct-menu-item-name">Цукор та цукрозамінники</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/hotovi_snidanky/"><span class="oct-menu-item-name">Готові сніданки</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/konservi-olija-ocet/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/konservu_oliya_ochet.svg" alt="Консерви, олія, оцет" /><span class="oct-menu-item-name">Консерви, олія, оцет</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Консерви, олія, оцет</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/dzhem-varennja-povidlo/"><span class="oct-menu-item-name">Джем, варення, повидло</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/konservovani-ovochi/"><span class="oct-menu-item-name">Консервовані овочі</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/konservovana-riba/"><span class="oct-menu-item-name">Консервована риба</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/konservovane-mjaso/"><span class="oct-menu-item-name">Консервоване м'ясо</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/med/"><span class="oct-menu-item-name">Мед</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/olija/"><span class="oct-menu-item-name">Олія</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/ocet/"><span class="oct-menu-item-name">Оцет</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/sousi-ta-speciji/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/soysu_ta_spechii.svg" alt="Соуси та спеції" /><span class="oct-menu-item-name">Соуси та спеції</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Соуси та спеції</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/girchicja-ta-hrin/"><span class="oct-menu-item-name">Гірчиця та хрін</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/ketchup/"><span class="oct-menu-item-name">Кетчуп</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/majonez/"><span class="oct-menu-item-name">Майонез</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/pripravi-ta-speciji/"><span class="oct-menu-item-name">Приправи та спеції</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/sousi/"><span class="oct-menu-item-name">Соуси</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/alkogolni-napoji/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/alkogolni_napoi.svg" alt="Алкогольні напої" /><span class="oct-menu-item-name">Алкогольні напої</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Алкогольні напої</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/pivo/"><span class="oct-menu-item-name">Пиво</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/vyno/"><span class="oct-menu-item-name">Вино</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/horilka/"><span class="oct-menu-item-name">Горілка</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/likeri-ta-balzami/"><span class="oct-menu-item-name">Лікери та бальзами</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/viski_brendi_rom_dzhyn/"><span class="oct-menu-item-name">Віскі, Бренді, Ром, Джин</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/tjutjunovi-virobi/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/categories/svg_218h218__montazhna-oblast-1.svg" alt="Тютюнові вироби" /><span class="oct-menu-item-name">Тютюнові вироби</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Тютюнові вироби</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/sigareti/"><span class="oct-menu-item-name">Сигарети</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/stiki-dlja-iqos/"><span class="oct-menu-item-name">Стіки для IQOS</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/stiki-dlja-glo/"><span class="oct-menu-item-name">Стіки для GLO</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/napoji/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/napoi.svg" alt="Напої" /><span class="oct-menu-item-name">Напої</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Напої</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/toping-i-sirop/"><span class="oct-menu-item-name"> Топінг і сироп</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/kava/"><span class="oct-menu-item-name">Кава</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/kvas/"><span class="oct-menu-item-name">Квас та сидр</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/mineralna-voda/"><span class="oct-menu-item-name">Мінеральна вода</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/soki-ta-nektari/"><span class="oct-menu-item-name">Соки та нектари</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/solodki-napoji/"><span class="oct-menu-item-name">Солодкі напої</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/chaj/"><span class="oct-menu-item-name">Чай</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/solodoschi-chipsi-sneki/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/solodoshi_chipsu_chrku.svg" alt="Солодощі, чіпси, снеки" /><span class="oct-menu-item-name">Солодощі, чіпси, снеки</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Солодощі, чіпси, снеки</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/gorishki-ta-nasinnja/"><span class="oct-menu-item-name">Горішки та насіння</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/zhujki-ta-lodjaniki/"><span class="oct-menu-item-name">Жуйки та льодяники</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/kruasani/"><span class="oct-menu-item-name">Круасани</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/pechivo-ta-vafli/"><span class="oct-menu-item-name">Печиво та вафлі</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/halva-kozinaki-griljazh/"><span class="oct-menu-item-name">Халва, козинаки, грильяж</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/cukerki-ta-batonchiki/"><span class="oct-menu-item-name">Цукерки та батончики</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/chipsi-ta-suhariki/"><span class="oct-menu-item-name">Чіпси та сухарики</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/shokolad-v-plitkah/"><span class="oct-menu-item-name">Шоколад в плитках</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/shokoladni-pasti/"><span class="oct-menu-item-name">Шоколадні пасти</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/ditjachi-tovari/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/categories/218x218_2.svg" alt="Дитячі товари" /><span class="oct-menu-item-name">Дитячі товари</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Дитячі товари</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/ditjachi-kashi/"><span class="oct-menu-item-name">Дитячі каші</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/ditjachi-napoji/"><span class="oct-menu-item-name">Дитячі напої</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/pjure-ditjachi/"><span class="oct-menu-item-name">Пюре дитячі та десерти</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/pidhuznyky/"><span class="oct-menu-item-name">Підгузники</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/pobutova-himija/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/pobutova_ximiya.svg" alt="Побутова хімія" /><span class="oct-menu-item-name">Побутова хімія</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Побутова хімія</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/pribirannja/"><span class="oct-menu-item-name">Прибирання</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/kosmetika-ta-dogljad/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/kosnetuka_ta_doglyad.svg" alt="Косметика та догляд" /><span class="oct-menu-item-name">Косметика та догляд</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Косметика та догляд</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/osobista-gigina/"><span class="oct-menu-item-name">Особиста гігієна</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/vologi-servetki/"><span class="oct-menu-item-name">Вологі серветки</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/tovari-dlja-tvarin/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/tovapu_dlya_tvorun.svg" alt="Товари для тварин" /><span class="oct-menu-item-name">Товари для тварин</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Товари для тварин</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/korm-dlja-tvarin/"><span class="oct-menu-item-name">Корм для тварин</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+												<li class="oct-menu-li">
+					<div class="d-flex align-items-center justify-content-between">
+						<a href="https://market.rukavychka.ua/dlja-domu/" class="oct-menu-a d-flex align-items-center"><img class="oct-menu-cat-icon" src="https://market.rukavychka.ua/image/catalog/cats_new/kitchen.svg" alt="Для дому" /><span class="oct-menu-item-name">Для дому</span></a><span class="oct-menu-toggle"><i class="fas fa-chevron-right"></i></span>					</div>
+					<div class="oct-menu-child-ul">
+						<div class="oct-menu-back"><i class="fas fa-long-arrow-alt-left"></i> Для дому</div>
+						<ul class="oct-menu-ul list-unstyled">
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/dlja-vzuttja/"><span class="oct-menu-item-name">Для взуття</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/dribnici-dlja-domu/"><span class="oct-menu-item-name">Дрібниці для дому</span></a>								</div>
+															</li>
+														<li class="oct-menu-li">
+								<div class="d-flex align-items-center justify-content-between">
+									<a href="https://market.rukavychka.ua/kuhonne-priladdja/"><span class="oct-menu-item-name">Кухонне приладдя</span></a>								</div>
+															</li>
+																				</ul>
+					</div>
+				</li>
+										
+								</ul>
+	</nav>
+</div>
+
+	        <div class="col-lg-9 fm-menu-buttons-list-col d-flex justify-content-between">
+		        <div id="search" class="fm-search">
+    <input id="input_search" type="text" name="search" value="" placeholder="Знайдіть свої товари тут" class="w-100 h-100 menu-input">
+    <button type="button" id="fm-search-button" class="btn-search menu-btn-search h-100"><i class="fa fa-search"></i></button>
+	<div id="fm_livesearch_close" onclick="clearLiveSearch();" class="d-flex d-lg-none align-items-center justify-content-center"><img src="catalog/view/theme/oct_feelmart/img/livesearch-close-icon.svg" alt="" /></div>
+	<div id="fm_livesearch"></div>
+</div>
+
+
+<script>
+function clearLiveSearch() {
+	$('#fm_livesearch_close, #fm_sidebar_overlay').removeClass('visible');
+	$('#fm_livesearch').removeClass('expanded');
+	$('.menu-row').removeClass('active');
+	$('#fm_livesearch').html('');
+	$('#input_search').val('');
+
+}
+$(document).ready(function() {
+	let timer, delay = 500;
+
+	$('#input_search').keyup(function(event) {
+
+	    switch(event.keyCode) {
+			case 37:
+			case 39:
+			case 38:
+			case 40:
+				return;
+			case 27:
+				clearLiveSearch();
+				return;
+		}
+
+	    clearTimeout(timer);
+
+	    timer = setTimeout(function() {
+	        let value = $('#search input[name=\'search\']').val();
+
+			if (value.length >= 2) {
+				let key = encodeURIComponent(value);
+				octsearch.search(key, 'desktop');
+			} else if (value.length === 0) {
+				clearLiveSearch();
+			}
+
+	    }, delay );
+	});
+});
+
+let octsearch = {
+	'search': function(key, type) {
+		$.ajax({
+			url: 'index.php?route=octemplates/module/oct_live_search',
+			type: 'post',
+			data: 'key=' + key,
+			dataType: 'html',
+			cache: false,
+			success: function(data) {
+				$('#fm_livesearch').html(data).addClass('expanded');
+
+				if(data = data.match(/livesearch/g)) {
+					$('#fm_livesearch_close, #fm_sidebar_overlay').addClass('visible');
+					$('.menu-row').addClass('active');
+
+				} else {
+					$('#fm_livesearch_close, #fm_sidebar_overlay').removeClass('visible');
+					$('.menu-row').removeClass('active');
+				}
+			}
+		});
+	}
+}
+</script>
+
+		        <div class="fm-menu-buttons-list d-flex">
+		        			            <button title="Список порівняння" onclick="location.href='https://market.rukavychka.ua/compare-products/';" type="button" class="fm-menu-buttons-item fm-menu-buttons-compare">
+			            <span class="fm-menu-buttons-icon">
+			                <img src="catalog/view/theme/oct_feelmart/img/compare-icon.svg" alt="compare-icon">
+			                <span class="fm-menu-buttons-index fm-menu-compare-index">0</span>
+			            </span>
+		            </button>
+		            <button title="Список бажань" onclick="location.href='https://market.rukavychka.ua/wishlist/';" type="button" class="fm-menu-buttons-item fm-menu-buttons-wishlist">
+			            <span class="fm-menu-buttons-icon">
+			                <img src="catalog/view/theme/oct_feelmart/img/heart-icon.svg" alt="heart-icon">
+			                <span class="fm-menu-buttons-index fm-menu-wishlist-index">0</span>
+			            </span>
+		            </button>
+		            <button title="Кошик" id="cart" class="fm-menu-cart-box d-flex align-items-center" type="button" onclick="fmSidebar('Кошик', 'cart');">
+    <img src="catalog/view/theme/oct_feelmart/img/cart-icon.svg" alt="cart-icon">
+    <span class="fm-menu-buttons-index fm-menu-cart-index">0</span>
+    <span class="fm-menu-cart-text">0.00 грн.</span>
+</button>
+
+		        </div>
+	        </div>
+		</div>
+	</div>
+</div>
+
+<div id="product-category" class="container">
+	<nav aria-label="breadcrumb">
+	<ul class="breadcrumb fm-breadcrumb">
+						<li class="breadcrumb-item fm-breadcrumb-item"><a href="https://market.rukavychka.ua/"><i class="fa fa-home"></i></a></li>
+								<li class="breadcrumb-item fm-breadcrumb-item">М’ясо, риба, птиця</li>
+				</ul>
+</nav>
+<script type="application/ld+json">
+{
+	"@context": "http://schema.org",
+	"@type": "BreadcrumbList",
+	"itemListElement":
+	[
+																{
+				"@type": "ListItem",
+				"position": 1,
+				"item":
+				{
+					"@id": "https://market.rukavychka.ua/mjaso-riba-pticja/",
+					"name": "М’ясо, риба, птиця"
+				}
+			}						]
+}
+</script>
+
+	<div class="row">
+	    <div class="col-12">
+	        <h1 class="fm-main-title fm-page-title">М’ясо, риба, птиця</h1>
+	    </div>
+    </div>
+	<div class="content-top-box"></div>
+	<div class="row no-gutters">
+		<aside id="column-left" class="col-lg-3">
+	<div class="h-100">
+	  	  <div class="fm-module-column-box">
+	<div class="fm-column-title">Категорії</div>
+	<ul class="fm-categories-box list-unstyled">
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/vlasni_tm/">Власні торгові марки</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/kuharochka/">Кухарочка</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/tradicija/">Традиція</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/to-prosto/">То є просто</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/gljanc/">Глянц</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/sirko/">Сірко</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/vlasnij-import/">Власний імпорт</a></span>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/to_go/">To Go</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/kulinaria/">Кулінарія</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/to_go_pidkatehoria/">To Go</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item active"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/mjaso-riba-pticja/">М’ясо, риба, птиця</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/ikra/">Ікра</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/kovbasa-i-sosiski/">Ковбаса і сосиски</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/mjaso-i-napivfabrikati/">М’ясо і напівфабрикати</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/riba-i-moreprodukti/">Риба і морепродукти</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/molochni-produkti-ta-jajcja/">Молочні продукти та яйця</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/vershki/">Вершки</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/zguschene-moloko/">Згущене молоко</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/jogurti-ta-deserti/">Йогурти та десерти</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/kislomolochni-napoji/">Кисломолочні напої</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/maslo-i-margarin/">Масло і маргарин</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/moloko/">Молоко</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/sir/">Сир</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/sir-kislomolochnij/">Сир кисломолочний</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/smetana/">Сметана</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/jajcja/">Яйця</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/zamorozheni-produkti/">Заморожені продукти</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/vipichka-ta-tisto/">Випічка та тісто</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/napivfabrikati/">Напівфабрикати</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/riba-ta-moreprodukti/">Риба та морепродукти</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/pekarnja/">Пекарня</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/deserti-ta-vipichka/">Десерти та випічка</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/hlib/">Хліб</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/frukti-ta-ovochi/">Фрукти та овочі</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/salati/">Салати</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/svizhi-ovochi/">Свіжі овочі</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/solinnja/">Соління</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/suhofrukti/">Сухофрукти</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/frukti-ta-jagodi/">Фрукти та ягоди</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/bakalija/">Бакалія</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/boroshno/">Борошно</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/dlja-vipichki-ta-desertiv/">Для випічки та десертів</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/kashi-ta-mjusli/">Каші та мюслі</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/krupa/">Крупа</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/makaronni-virobi/">Макаронні вироби</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/sil/">Сіль</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/cukor-ta-cukrozaminniki/">Цукор та цукрозамінники</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/hotovi_snidanky/">Готові сніданки</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/konservi-olija-ocet/">Консерви, олія, оцет</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/dzhem-varennja-povidlo/">Джем, варення, повидло</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/konservovani-ovochi/">Консервовані овочі</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/konservovana-riba/">Консервована риба</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/konservovane-mjaso/">Консервоване м'ясо</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/med/">Мед</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/olija/">Олія</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/ocet/">Оцет</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/sousi-ta-speciji/">Соуси та спеції</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/girchicja-ta-hrin/">Гірчиця та хрін</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/ketchup/">Кетчуп</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/majonez/">Майонез</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/pripravi-ta-speciji/">Приправи та спеції</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/sousi/">Соуси</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/alkogolni-napoji/">Алкогольні напої</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/pivo/">Пиво</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/vyno/">Вино</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/horilka/">Горілка</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/likeri-ta-balzami/">Лікери та бальзами</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/viski_brendi_rom_dzhyn/">Віскі, Бренді, Ром, Джин</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/tjutjunovi-virobi/">Тютюнові вироби</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/sigareti/">Сигарети</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/stiki-dlja-iqos/">Стіки для IQOS</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/stiki-dlja-glo/">Стіки для GLO</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/napoji/">Напої</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/toping-i-sirop/"> Топінг і сироп</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/kava/">Кава</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/kvas/">Квас та сидр</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/mineralna-voda/">Мінеральна вода</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/soki-ta-nektari/">Соки та нектари</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/solodki-napoji/">Солодкі напої</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/chaj/">Чай</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/solodoschi-chipsi-sneki/">Солодощі, чіпси, снеки</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/gorishki-ta-nasinnja/">Горішки та насіння</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/zhujki-ta-lodjaniki/">Жуйки та льодяники</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/kruasani/">Круасани</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/pechivo-ta-vafli/">Печиво та вафлі</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/halva-kozinaki-griljazh/">Халва, козинаки, грильяж</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/cukerki-ta-batonchiki/">Цукерки та батончики</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/chipsi-ta-suhariki/">Чіпси та сухарики</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/shokolad-v-plitkah/">Шоколад в плитках</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/shokoladni-pasti/">Шоколадні пасти</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/ditjachi-tovari/">Дитячі товари</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/ditjachi-kashi/">Дитячі каші</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/ditjachi-napoji/">Дитячі напої</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/pjure-ditjachi/">Пюре дитячі та десерти</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/pidhuznyky/">Підгузники</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/pobutova-himija/">Побутова хімія</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/pribirannja/">Прибирання</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/kosmetika-ta-dogljad/">Косметика та догляд</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/osobista-gigina/">Особиста гігієна</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/vologi-servetki/">Вологі серветки</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/tovari-dlja-tvarin/">Товари для тварин</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/korm-dlja-tvarin/">Корм для тварин</a></span>
+						        </li>
+						</ul>
+						</li>
+					 <li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/dlja-domu/">Для дому</a><a href="javascript:void(0);" class="fm-categories-toggle"><i class="fas fa-chevron-down"></i></a></span>
+						<ul class="fm-categories-children fm-categories-2 list-unstyled">
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/dlja-vzuttja/">Для взуття</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/dribnici-dlja-domu/">Дрібниці для дому</a></span>
+						        </li>
+							<li class="fm-categories-item"><span class="d-flex justify-content-between"><a href="https://market.rukavychka.ua/kuhonne-priladdja/">Кухонне приладдя</a></span>
+						        </li>
+						</ul>
+						</li>
+			</ul>
+</div>
+
+	  	</div>
+</aside>
+
+								<div id="content" class="col-lg-9 fm-content fm-category-content">
+
+						
+														<div class="fm-category-sort-block d-flex justify-content-between">
+					<div class="sort-limit">
+						<select id="input-sort" class="sort-select" onchange="location = this.value;">
+																								<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.sort_order&amp;order=ASC">Порядок сортування (за зростанням)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.sort_order&amp;order=DESC">Порядок сортування (по спадаючій)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=pd.name&amp;order=ASC" selected="selected">За назвою (за зростанням)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=pd.name&amp;order=DESC">За назвою (по спадаючій)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.price&amp;order=ASC">За ціною (за зростанням)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.price&amp;order=DESC">За ціною (по спадаючій)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.model&amp;order=ASC">За кодом товару (за зростанням)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.model&amp;order=DESC">За кодом товару (по спадаючій)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.quantity&amp;order=ASC">За кількістю (за зростанням)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.quantity&amp;order=DESC">За кількіст (по спадаючій)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.viewed&amp;order=ASC">За популярністю (за зростанням)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.viewed&amp;order=DESC">За популярністю (по спадаючій)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.date_added&amp;order=ASC">За датою додавання (за зростанням)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=p.date_added&amp;order=DESC">За датою додавання (по спадаючій)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=rating&amp;order=ASC">За рейтингом (за зростанням)</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?sort=rating&amp;order=DESC">За рейтингом (по спадаючій)</option>
+																					</select>
+						<select id="input-limit" class="limit-select" onchange="location = this.value;">
+																								<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?limit=24" selected="selected">24</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?limit=25">25</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?limit=50">50</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?limit=75">75</option>
+																																<option value="https://market.rukavychka.ua/mjaso-riba-pticja/?limit=100">100</option>
+																					</select>
+					</div>
+					<div class="fm-category-appearance btn-group">
+						<button type="button" id="list-view" class="fm-category-appearance-btn" data-toggle="tooltip" data-placement="top" title="Список"><i class="fa fa-th-list"></i></button>
+						<button type="button" id="grid-view" class="fm-category-appearance-btn" data-toggle="tooltip" data-placement="top" title="Сітка"><i class="fa fa-th"></i></button>
+					</div>
+				</div>
+																	<div class="row no-gutters fm-category-products">
+
+							
+						
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('9567')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('9567');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('9567');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovb-sush-kabanosy-cheese-mjas-ptic-80g-dmitruk-1301030444">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1301030444/1301030444-228x228.jpg" class="img-fluid" alt="КОВБ СУШ KABANOSY CHEESE МЯС ПТИЦ 80Г ДМИТРУК" title="КОВБ СУШ KABANOSY CHEESE МЯС ПТИЦ 80Г ДМИТРУК" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301030444</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovb-sush-kabanosy-cheese-mjas-ptic-80g-dmitruk-1301030444">КОВБ СУШ KABANOSY CHEESE МЯС ПТИЦ 80Г ДМИТРУК</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">104.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="9567" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('9566')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('9566');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('9566');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovb-sush-kabanosy-original-z-svin-80g-dmitruk-1301030443">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1301030443/1301030443-228x228.jpg" class="img-fluid" alt="Ковб Суш Kabanosy Original З Свин 80Г Дмитрук" title="Ковб Суш Kabanosy Original З Свин 80Г Дмитрук" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301030443</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovb-sush-kabanosy-original-z-svin-80g-dmitruk-1301030443">Ковб Суш Kabanosy Original З Свин 80Г Дмитрук</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">104.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="9566" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('7547')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('7547');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('7547');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovb-sush-z-jalovich-sk-vgat-75g-rancho-1301060181">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1301060181/1301060181-228x228.jpg" class="img-fluid" alt="Ковб Суш З Ялович С/К В/Гат 75Г Ранчо" title="Ковб Суш З Ялович С/К В/Гат 75Г Ранчо" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301060181</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovb-sush-z-jalovich-sk-vgat-75g-rancho-1301060181">Ковб Суш З Ялович С/К В/Гат 75Г Ранчо</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">75.74 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="7547" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						<div class="fm-module-stickers">
+															<div class="fm-module-sticker-discount">-34%</div>
+																									</div>
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('7548')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('7548');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('7548');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovb-sush-zi-svininoju-sk-1gat-75g-rancho-1301060182">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1301060182/1301060182-228x228.jpg" class="img-fluid" alt="Ковб Суш ЗІ Свининою С/К 1Гат 75Г Ранчо" title="Ковб Суш ЗІ Свининою С/К 1Гат 75Г Ранчо" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301060182</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovb-sush-zi-svininoju-sk-1gat-75g-rancho-1301060182">Ковб Суш ЗІ Свининою С/К 1Гат 75Г Ранчо</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-top d-flex align-items-center justify-content-center">
+										<span class="fm-module-price-old">79.90 грн.</span>
+									</div>
+									<div class="fm-module-price-bottom">
+										
+			<span class="fm-module-price-new new-special-price">52.90 грн.</span>
+			
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="7548" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('3302')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('3302');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('3302');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovb-sushena-z-jalovichinoju-vischogo-gatunku-1kg-rancho-1301030409">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1301030409/1301030409-228x228.jpg" class="img-fluid" alt="КОВБ СУШЕНА З ЯЛОВИЧИНОЮ, ВИЩОГО ГАТУНКУ, 1КГ, РАНЧО" title="КОВБ СУШЕНА З ЯЛОВИЧИНОЮ, ВИЩОГО ГАТУНКУ, 1КГ, РАНЧО" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301030409</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovb-sushena-z-jalovichinoju-vischogo-gatunku-1kg-rancho-1301030409">КОВБ СУШЕНА З ЯЛОВИЧИНОЮ, ВИЩОГО ГАТУНКУ, 1КГ, РАНЧО</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">819.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="3302" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						<div class="fm-module-stickers">
+															<div class="fm-module-sticker-discount">-29%</div>
+																									</div>
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('10996')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('10996');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('10996');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovb-teljacha-z-vershk-mal-bat-vg-500g-rancho-1301010818">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1301010818/1301010818-228x228.jpg" class="img-fluid" alt="Ковб Теляча З Вершк Мал Бат В/Г 500Г Ранчо" title="Ковб Теляча З Вершк Мал Бат В/Г 500Г Ранчо" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301010818</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovb-teljacha-z-vershk-mal-bat-vg-500g-rancho-1301010818">Ковб Теляча З Вершк Мал Бат В/Г 500Г Ранчо</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-top d-flex align-items-center justify-content-center">
+										<span class="fm-module-price-old">169.90 грн.</span>
+									</div>
+									<div class="fm-module-price-bottom">
+										
+			<span class="fm-module-price-new new-special-price">119.90 грн.</span>
+			
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="10996" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('11015')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('11015');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('11015');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovb-shinkovana-nk-1gat-gazu-400g-rodinkovb-1301021455">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1301021455/1301021455-228x228.jpg" class="img-fluid" alt="Ковб Шинкована Н/К 1Гат Газ/У 400Г Родинна Ковбаска" title="Ковб Шинкована Н/К 1Гат Газ/У 400Г Родинна Ковбаска" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301021455</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovb-shinkovana-nk-1gat-gazu-400g-rodinkovb-1301021455">Ковб Шинкована Н/К 1Гат Газ/У 400Г Родинна Ковбаска</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">189.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="11015" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						<div class="fm-module-stickers">
+																											<div class="fm-module-stickers-sticker fm-module-stickers-sticker-stickers_vlasna-torgova-marka">
+						Власна торгова марка
+					</div>
+												</div>
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('1398')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('1398');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('1398');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovbasa-oliv-z-mjasom-ptici-varena-1gatunok-1kg-tm-tradicija-1301010651">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1301010651/1301010651-228x228.png" class="img-fluid" alt="КОВБАСА ОЛІВ'Є З М'ЯСА ПТИЦІ ВАРЕНА  1 ГАТУНКУ 1КГ ТРАДИЦІЯ" title="КОВБАСА ОЛІВ'Є З М'ЯСА ПТИЦІ ВАРЕНА  1 ГАТУНКУ 1КГ ТРАДИЦІЯ" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301010651</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovbasa-oliv-z-mjasom-ptici-varena-1gatunok-1kg-tm-tradicija-1301010651">КОВБАСА ОЛІВ'Є З М'ЯСА ПТИЦІ ВАРЕНА  1 ГАТУНКУ 1КГ ТРАДИЦІЯ</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">239.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="0.1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="1398" />
+					<input class="min-qty" type="hidden" value="0.1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						<div class="fm-module-stickers">
+															<div class="fm-module-sticker-discount">-35%</div>
+																									</div>
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('5007')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('5007');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('5007');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovb-saljami-zolotista-sk-vg-vu-75g-mjasna-gil-1301060167">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1301060167/1301060167-228x228.jpg" class="img-fluid" alt="КОВБАСА САЛЯМІ ЗОЛОТИСТА СИРОКОПЧЕНА 75Г МЯСНА ГІЛЬДІЯ" title="КОВБАСА САЛЯМІ ЗОЛОТИСТА СИРОКОПЧЕНА 75Г МЯСНА ГІЛЬДІЯ" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301060167</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovb-saljami-zolotista-sk-vg-vu-75g-mjasna-gil-1301060167">КОВБАСА САЛЯМІ ЗОЛОТИСТА СИРОКОПЧЕНА 75Г МЯСНА ГІЛЬДІЯ</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-top d-flex align-items-center justify-content-center">
+										<span class="fm-module-price-old">84.90 грн.</span>
+									</div>
+									<div class="fm-module-price-bottom">
+										
+			<span class="fm-module-price-new new-special-price">54.90 грн.</span>
+			
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="5007" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('1460')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('1460');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('1460');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovbasa-saljami-sirokopchena-vischogo-gatunku-vu-75g-tm-mjasna-gildija-1301060168">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1301060168/1301060168-228x228.jpg" class="img-fluid" alt="КОВБАСА САЛЯМІ СИРО-КОПЧЕНА ВИЩОГО ГАТУНКУ 75Г МЯСНА ГІЛЬДІЯ" title="КОВБАСА САЛЯМІ СИРО-КОПЧЕНА ВИЩОГО ГАТУНКУ 75Г МЯСНА ГІЛЬДІЯ" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301060168</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovbasa-saljami-sirokopchena-vischogo-gatunku-vu-75g-tm-mjasna-gildija-1301060168">КОВБАСА САЛЯМІ СИРО-КОПЧЕНА ВИЩОГО ГАТУНКУ 75Г МЯСНА ГІЛЬДІЯ</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">99.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="1460" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('9590')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('9590');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('9590');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovbaski-berlinski-nk-vgat-330g-mrgrill-1301040764">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/rukavycka_site-03-228x228.jpg" class="img-fluid" alt="КОВБАСКИ БЕРЛІНСЬКІ Н/К В/ГАТ 330Г MR.GRILL" title="КОВБАСКИ БЕРЛІНСЬКІ Н/К В/ГАТ 330Г MR.GRILL" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301040764</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovbaski-berlinski-nk-vgat-330g-mrgrill-1301040764">КОВБАСКИ БЕРЛІНСЬКІ Н/К В/ГАТ 330Г MR.GRILL</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">174.99 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="9590" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						<div class="fm-module-stickers">
+																											<div class="fm-module-stickers-sticker fm-module-stickers-sticker-stickers_new">
+						Новинка
+					</div>
+												</div>
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('11944')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('11944');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('11944');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovbaski-gril-svinjachi-firmovi-oholodzheni-gu-500-g-1201050057">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/11-kovbaski-firmovi-art-2649967-228x228.jpg" class="img-fluid" alt="Ковбаски гриль свинячі &quot;Фірмові&quot; охолоджені, г/у, 500 г" title="Ковбаски гриль свинячі &quot;Фірмові&quot; охолоджені, г/у, 500 г" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1201050057</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovbaski-gril-svinjachi-firmovi-oholodzheni-gu-500-g-1201050057">Ковбаски гриль свинячі &quot;Фірмові&quot; охолоджені, г/у, 500 г</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">182.00 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="11944" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('827')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('827');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('827');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovbaski-domashni-1kg-301050036">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/tovaru/kovbasky-domashni-228x228.jpg" class="img-fluid" alt="КОВБАСКИ ДОМАШНІ (ціна за 100г)" title="КОВБАСКИ ДОМАШНІ (ціна за 100г)" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 0301050036</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovbaski-domashni-1kg-301050036">КОВБАСКИ ДОМАШНІ (ціна за 100г)</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">17.40 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="0.1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="827" />
+					<input class="min-qty" type="hidden" value="0.1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="0.1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('9589')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('9589');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('9589');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/kovbaski-djusseldorfski-nk-vg-330g-mrgrill-1301040763">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1301040763/1301040763-228x228.jpg" class="img-fluid" alt="Ковбаски ДюссельдорфськІ Н/К В/Г 330Г Mr.grill" title="Ковбаски ДюссельдорфськІ Н/К В/Г 330Г Mr.grill" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1301040763</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/kovbaski-djusseldorfski-nk-vg-330g-mrgrill-1301040763">Ковбаски ДюссельдорфськІ Н/К В/Г 330Г Mr.grill</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">151.99 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="9589" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('9624')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('9624');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('9624');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/korjushka-vjalena-1kg-dobra-riba-1302030103">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1302030103/1302030103-228x228.jpg" class="img-fluid" alt="Корюшка Вялена 1Кг Добра Риба" title="Корюшка Вялена 1Кг Добра Риба" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1302030103</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/korjushka-vjalena-1kg-dobra-riba-1302030103">Корюшка Вялена 1Кг Добра Риба</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">999.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="9624" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('11102')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('11102');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('11102');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/krabovi-palichki-admiralski-ohol-250g-vici-1302080060">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1302080060/1302080060-228x228.jpg" class="img-fluid" alt="КРАБОВІ ПАЛИЧКИ АДМІРАЛЬСЬКІ ОХОЛ 250Г VICI" title="КРАБОВІ ПАЛИЧКИ АДМІРАЛЬСЬКІ ОХОЛ 250Г VICI" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1302080060</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/krabovi-palichki-admiralski-ohol-250g-vici-1302080060">КРАБОВІ ПАЛИЧКИ АДМІРАЛЬСЬКІ ОХОЛ 250Г VICI</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">119.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="11102" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						<div class="fm-module-stickers">
+															<div class="fm-module-sticker-discount">-33%</div>
+																									</div>
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('7648')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('7648');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('7648');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/krabovi-palichki-admiralski-sm-250g-vici-1401030204">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1401030204/1401030204-228x228.jpg" class="img-fluid" alt="КрабовІ Палички АдмІральськІ С/М 250Г Vici" title="КрабовІ Палички АдмІральськІ С/М 250Г Vici" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1401030204</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/krabovi-palichki-admiralski-sm-250g-vici-1401030204">КрабовІ Палички АдмІральськІ С/М 250Г Vici</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-top d-flex align-items-center justify-content-center">
+										<span class="fm-module-price-old">149.90 грн.</span>
+									</div>
+									<div class="fm-module-price-bottom">
+										
+			<span class="fm-module-price-new new-special-price">99.90 грн.</span>
+			
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="7648" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('7585')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('7585');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('7585');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/krabovi-palichki-ohol-200g-aqua-vita-1302080047">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/rukavycka_site-03-228x228.jpg" class="img-fluid" alt="КРАБОВІ ПАЛИЧКИ ОХОЛ 200Г AQUA VITA" title="КРАБОВІ ПАЛИЧКИ ОХОЛ 200Г AQUA VITA" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1302080047</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/krabovi-palichki-ohol-200g-aqua-vita-1302080047">КРАБОВІ ПАЛИЧКИ ОХОЛ 200Г AQUA VITA</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">77.50 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="7585" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('9630')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('9630');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('9630');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/krabovi-palichki-ohol-220g-vodnij-svi-1302080059">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1302080059/1302080059-228x228.jpg" class="img-fluid" alt="КРАБОВІ ПАЛИЧКИ ОХОЛ 220Г ВОДНИЙ СВІ" title="КРАБОВІ ПАЛИЧКИ ОХОЛ 220Г ВОДНИЙ СВІ" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1302080059</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/krabovi-palichki-ohol-220g-vodnij-svi-1302080059">КРАБОВІ ПАЛИЧКИ ОХОЛ 220Г ВОДНИЙ СВІ</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">132.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="9630" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('7587')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('7587');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('7587');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/krabovi-palichki-ohol-90g-vodnij-mir-1302080050">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/rukavycka_site-03-228x228.jpg" class="img-fluid" alt="КРАБОВІ ПАЛИЧКИ ОХОЛ 90Г ВОДНИЙ МИР" title="КРАБОВІ ПАЛИЧКИ ОХОЛ 90Г ВОДНИЙ МИР" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1302080050</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/krabovi-palichki-ohol-90g-vodnij-mir-1302080050">КРАБОВІ ПАЛИЧКИ ОХОЛ 90Г ВОДНИЙ МИР</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">49.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="7587" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('7641')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('7641');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('7641');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/krabovi-palichki-sm-500g-vici-1401030009">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1401030009/1401030009-228x228.jpg" class="img-fluid" alt="КрабовІ Палички С/М 500Г Vici" title="КрабовІ Палички С/М 500Г Vici" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1401030009</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/krabovi-palichki-sm-500g-vici-1401030009">КрабовІ Палички С/М 500Г Vici</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">249.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="7641" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('7642')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('7642');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('7642');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/krabovi-palichki-sm-krab-krabich-500g-vici-1401030023">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1401030023/1401030023-228x228.jpg" class="img-fluid" alt="КРАБОВІ ПАЛИЧКИ С/М КРАБ КРАБИЧ 500Г VICI" title="КРАБОВІ ПАЛИЧКИ С/М КРАБ КРАБИЧ 500Г VICI" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1401030023</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/krabovi-palichki-sm-krab-krabich-500g-vici-1401030023">КРАБОВІ ПАЛИЧКИ С/М КРАБ КРАБИЧ 500Г VICI</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">259.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="7642" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('9544')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('9544');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('9544');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/krevetka-chischena-varena-250g-norven-1203030014">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/rukavycka_site-03-228x228.jpg" class="img-fluid" alt="КРЕВЕТКА ЧИЩЕНА ВАРЕНА 250Г НОРВЕН" title="КРЕВЕТКА ЧИЩЕНА ВАРЕНА 250Г НОРВЕН" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1203030014</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/krevetka-chischena-varena-250g-norven-1203030014">КРЕВЕТКА ЧИЩЕНА ВАРЕНА 250Г НОРВЕН</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">319.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="9544" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+										<div class="product-layout product-grid col-6 col-md-4 col-lg-4">
+						<div class="fm-module-item d-flex flex-column h-100">
+							<div class="fm-module-img">
+
+						
+								<ul class="fm-module-buttons-list list-unstyled d-flex">
+
+						<li class="fm-module-buttons-item">
+				<button type="button" class="fm-module-buttons-link fm-module-buttons-quickview" title="Швидкий перегляд" onclick="octPopUpView('7655')"><i class="far fa-eye"></i></button>
+			</li>
+						
+									<li class="fm-module-buttons-item fm-module-buttons-compare">
+										<button type="button" title="До порівняння" onclick="compare.add('7655');" class="fm-module-buttons-link"><i class="fas fa-sliders-h"></i></button>
+									</li>
+									<li class="fm-module-buttons-item fm-module-buttons-wishlist">
+										<button type="button" onclick="wishlist.add('7655');" title="В закладки" class="fm-module-buttons-link"><i class="far fa-heart"></i></button>
+									</li>
+								</ul>
+								<a href="https://market.rukavychka.ua/krevetki-v-panc-z-golov-7090-vm-900g-esva-1401040468">
+									<img src="https://market.rukavychka.ua/image/cache/catalog/products/1401040468/1401040468-228x228.jpg" class="img-fluid" alt="Креветки В Панц З Голов 70/90 В/М 900Г Esva" title="Креветки В Панц З Голов 70/90 В/М 900Г Esva" />
+								</a>
+																<div class="fm-module-rating d-flex align-items-center justify-content-center">
+									<div class="fm-module-rating-stars d-flex align-items-center">
+																														<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																																								<span class="fm-module-rating-star"></span>
+																													</div>
+									<div class="fm-module-reviews"><i class="fas fa-comment"></i><span>0</span></div>
+								</div>
+															</div>
+							<div class="fm-category-product-caption">
+																<div class="fm-category-product-model">Код товару: 1401040468</div>
+																<div class="fm-module-title">
+									<a href="https://market.rukavychka.ua/krevetki-v-panc-z-golov-7090-vm-900g-esva-1401040468">Креветки В Панц З Голов 70/90 В/М 900Г Esva</a>
+								</div>
+																<div class="fm-module-price mt-auto">
+																		<div class="fm-module-price-bottom">
+										<span class="fm-module-price-new">399.90 грн.</span>
+									</div>
+																										</div>
+																
+						
+								<div class="fm-category-btn-box">
+					                
+						<div class="fm-product-quantity d-flex flex-column align-items-center">
+				<div class="btn-group" role="group">
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-left fm-minus-ocapp">-</button>
+            
+					<input type="text" class="form-control" name="quantity" value="1" />
+					
+            <button type="button" class="fm-product-quantity-btn fm-product-quantity-btn-right fm-plus-ocapp">+</button>
+            
+					<input type="hidden" name="product_id" value="7655" />
+					<input class="min-qty" type="hidden" value="1" name="min_quantity">
+
+            <input class="order_step" type="hidden" value="1" name="order_step">
+            
+				</div>
+			</div>
+			<button type="button" class="fm-product-btn fm-cat-button-cart"><img src="catalog/view/theme/oct_feelmart/img/shop-cart-icon.svg" alt="До кошика" /><span>До кошика</span></button>
+						
+				                </div>
+							</div>
+							<div class="fm-module-overlay"></div>
+						</div>
+					</div>
+									</div>
+				<ul class="pagination"><li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/">|&lt;</a></li><li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/?page=2">&lt;</a></li><li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/">1</a></li><li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/?page=2">2</a></li><li class="active"><span>3</span></li><li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/?page=4">4</a></li><li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/?page=5">5</a></li><li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/?page=6">6</a></li><li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/?page=7">7</a></li><li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/?page=8">8</a></li><li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/?page=4">&gt;</a></li><li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/?page=8">&gt;|</a></li></ul>
+																		</div>
+		
+	</div>
+	
+</div>
+
+	  
+
+	  
+
+                        
+
+			<div id="fm_overlay"></div>
+			
+<footer class="row-padding-top">
+
+						
+	<div class="fm-main-footer">
+		<div class="container">
+	        <div class="row">
+	        	<div class="col-sm-6 col-md-6 col-lg-3 text-center fm-main-footer-first order-0">
+		            <div class="fm-main-footer-contact">
+		            				            <div class="header-dropdown-box">
+			            	
+							<a class="btn btn-link dropdown-toggle d-flex justify-content-center align-items-center" href="tel:0800508150" role="button">0 800 50 81 50</a>
+						
+			            </div>
+	                    			            			            <button type="button" onclick="octPopupCallPhone()" class="fm-main-footer-contact-btn fm-btn">Зв'язатися з нами</button>
+									            	                    	                    <a href="mailto:market@rukavychka.ua" class="fm-main-footer-contact-link">market@rukavychka.ua</a>
+	                    			            <ul class="fm-main-footer-payments-list list-unstyled d-flex justify-content-center">
+				            		                    							<li class="fm-main-footer-payments-item privat24"></li>
+									                    		                    		                    							<li class="fm-main-footer-payments-item visa"></li>
+									                    		                    		                    		                    							<li class="fm-main-footer-payments-item liqpay"></li>
+									                    		                    		                    							<li class="fm-main-footer-payments-item mastercard"></li>
+									                    										            </ul>
+		            </div>
+		        </div>
+	            	            <div class="col-sm-6 col-md-6 col-lg-3 fm-main-footer-second fm-main-footer-list order-2 order-lg-1">
+	            	<div class="fm-main-footer-title fm-main-footer-title-toggle">
+		            	<span>Категорії</span>
+		            </div>
+	                <ul class="fm-main-footer-links-list list-unstyled">
+	                		                    <li><a href="https://market.rukavychka.ua/mjaso-riba-pticja/" title="М’ясо, риба, птиця">М’ясо, риба, птиця</a></li>
+	                    	                    <li><a href="https://market.rukavychka.ua/molochni-produkti-ta-jajcja/" title="Молочні продукти та яйця">Молочні продукти та яйця</a></li>
+	                    	                    <li><a href="https://market.rukavychka.ua/zamorozheni-produkti/" title="Заморожені продукти">Заморожені продукти</a></li>
+	                    	                    <li><a href="https://market.rukavychka.ua/pekarnja/" title="Пекарня">Пекарня</a></li>
+	                    	                    <li><a href="https://market.rukavychka.ua/frukti-ta-ovochi/" title="Фрукти та овочі">Фрукти та овочі</a></li>
+	                    	                    <li><a href="https://market.rukavychka.ua/bakalija/" title="Бакалія">Бакалія</a></li>
+	                    	                    <li><a href="https://market.rukavychka.ua/konservi-olija-ocet/" title="Консерви, олія, оцет">Консерви, олія, оцет</a></li>
+	                    	                    <li><a href="https://market.rukavychka.ua/sousi-ta-speciji/" title="Соуси та спеції">Соуси та спеції</a></li>
+	                    	                    <li><a href="https://market.rukavychka.ua/napoji/" title="Напої">Напої</a></li>
+	                    	                </ul>
+	            </div>
+	            	            	            <div class="col-sm-6 col-md-6 col-lg-3 fm-main-footer-third fm-main-footer-list order-3 order-lg-2">
+	                <div class="fm-main-footer-title fm-main-footer-title-toggle">
+	                	<span>Інформація</span>
+	                </div>
+	                <ul class="fm-main-footer-links-list list-unstyled">
+	                    	                    <li><a href="/vasha-rukavichka-ua"  title="Про "Рукавичку"">Про "Рукавичку"</a></li>
+	                    	                    <li><a href="/dostavka_i_oplata"  title="Доставка і оплата">Доставка і оплата</a></li>
+	                    	                    <li><a href="/obrobka-personalnyh-danyh"  title="Умови використання">Умови використання</a></li>
+	                    	                    <li><a href="/cookie"  title="Політика cookie">Політика cookie</a></li>
+	                    	                    <li><a href="/oferta"  title="Пропозиція (Оферта)">Пропозиція (Оферта)</a></li>
+	                    	                    <li><a href="https://market.rukavychka.ua/contact-us/"  title="Зворотній зв&#39язок">Зворотній зв&#39язок</a></li>
+	                    	                    <li><a href="https://market.rukavychka.ua/sitemap/"  title="Карта сайту">Карта сайту</a></li>
+	                    	                </ul>
+	            </div>
+	            
+	            <div class="col-sm-6 col-md-6 col-lg-3 fm-main-footer-fourth fm-main-footer-list order-1 order-lg-3">
+	                	            	<div class="fm-main-footer-shedule">
+	                	<div class="fm-main-footer-title">Час роботи</div>
+                        <ul class="fm-main-footer-shedule-list list-unstyled">
+                        	                            <li class="fm-main-footer-shedule-item">Пн-Пт 9:00-21:00
+</li>
+                                                        <li class="fm-main-footer-shedule-item">Сб 10:00-21:00
+</li>
+                                                        <li class="fm-main-footer-shedule-item">Нд 11:00-21:00
+</li>
+                                                        <li class="fm-main-footer-shedule-item">Замовлення приймаються ЦІЛОДОБОВО</li>
+                                                    </ul>
+	            	</div>
+	                
+                                        <div class="fm-main-footer-socials">
+                        <div class="fm-main-footer-title">Ми в соціальних мережах:</div>
+                        <ul class="fm-main-footer-social-list list-unstyled d-flex flex-wrap justify-content-center justify-content-lg-start">
+                        	                            <li class="fm-main-footer-social-item"><a rel="nofollow, noreferrer" href="https://www.facebook.com/rukavychka.ua/" class="fm-main-footer-social-link fm-main-footer-social-link-fa-facebook-f" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                                                        <li class="fm-main-footer-social-item"><a rel="nofollow, noreferrer" href="https://www.instagram.com/rukavychka.ua/?hl=uk" class="fm-main-footer-social-link fm-main-footer-social-link-fa-instagram" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                                                        <li class="fm-main-footer-social-item"><a rel="nofollow, noreferrer" href="https://www.youtube.com/channel/UC8yerOkBLmeTo0w0YTZtjEQ" class="fm-main-footer-social-link fm-main-footer-social-link-fa-youtube" target="_blank"><i class="fab fa-youtube"></i></a></li>
+                                                    </ul>
+                    </div>
+                    	            </div>
+	        </div>
+	        <div class="fm-main-footer-credits">
+		        <div class="container">
+			        <div class="row">
+			            <div class="col-lg-12 text-center">
+			                			                ТМ "Рукавичка" © 2022<br>
+			                Виготовлено в компанії <a href="https://soltech.com.ua/">SolTech</a>
+			            </div>
+			        </div>
+		        </div>
+	        </div>
+	    </div>
+	</div>
+
+				        <div id="fm_fixed_contact_substrate"></div>
+	        <div id="fm_fixed_contact_button" class="d-flex align-items-center justify-content-center">
+		        <div class="fm-fixed-contact-pulsation"></div>
+		        <div class="fm-fixed-contact-icon d-flex align-items-center justify-content-center"><i class="far fa-comment-dots"></i><i class="fas fa-times d-none"></i></div>
+		        <div class="fm-fixed-contact-dropdown d-flex flex-column align-items-start">
+		        			            
+		            		            
+		            		            
+		            		            
+		            		            
+		            		            <a rel="nofollow" href="mailto:market@rukavychka.ua" class="fm-fixed-contact-item d-flex align-items-center"><span class="fm-fixed-contact-item-icon fm-fixed-contact-email d-flex align-items-center justify-content-center"><i class="far fa-envelope"></i></span><span>market@rukavychka.ua</span></a>
+		            		            
+		            		            <a rel="nofollow" id="uptocall-mini" href="javascript:;" onclick="octPopupCallPhone()" class="fm-fixed-contact-item d-flex align-items-center"><span class="fm-fixed-contact-item-icon fm-fixed-contact-call d-flex align-items-center justify-content-center"><i class="fas fa-phone"></i></span><span>Замовити дзвінок</span></a>
+		            		        </div>
+		    </div>
+		    			
+
+			<div class="dop_menu_footer">
+				<a href="javascript:;" onClick="fmSidebar('Меню', 'menu');">
+					<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M27.6 25.6a2 2 0 01-2 2h-6.8a2 2 0 01-2-2v-6.8a2 2 0 012-2h6.8a2 2 0 012 2v6.8zm-8.8 0h6.8v-6.8h-6.8v6.8zM27.6 12.8a2 2 0 01-2 2h-6.8a2 2 0 01-2-2V6a2 2 0 012-2h6.8a2 2 0 012 2v6.8zm-8.8 0h6.8V6h-6.8v6.8zM14.8 25.6a2 2 0 01-2 2H6a2 2 0 01-2-2v-6.8a2 2 0 012-2h6.8a2 2 0 012 2v6.8zm-8.8 0h6.8v-6.8H6v6.8zM14.8 9.4A5.4 5.4 0 114 9.4a5.4 5.4 0 0110.8 0zm-5.4 3.4a3.4 3.4 0 100-6.8 3.4 3.4 0 000 6.8z" fill="#ffffff"></path></svg>
+					<span>Всі товари</span>
+				</a>
+			</div>
+			
+</footer>
+
+							<div id="back-top">
+			        <a href="#top"><i class="fas fa-chevron-up"></i></a>
+			    </div>
+						
+
+						
+<div class="modal-holder"></div>
+
+            			<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-162015762-1"></script>
+<script>
+	window.dataLayer = window.dataLayer || [];
+
+	function gtag(){dataLayer.push(arguments);}
+
+	gtag('js', new Date());
+
+	gtag('config', 'UA-162015762-1');
+
+	if(typeof dataGoogleLayer != 'undefined') {
+		gtag('event', 'purchase', dataGoogleLayer);
+	}
+
+	</script>
+
+
+
+						
+
+							<script>
+				var cart = {
+	'add': function(product_id, quantity) {
+		$.ajax({
+			url: 'index.php?route=checkout/cart/add',
+			type: 'post',
+			data: 'product_id=' + product_id + '&quantity=' + (typeof(quantity) != 'undefined' ? quantity : 0),
+			dataType: 'json',
+			cache: false,
+			beforeSend: function() {
+				$('#cart > button').button('loading');
+			},
+			complete: function() {
+				$('#cart > button').button('reset');
+			},
+			success: function(json) {
+				$('.alert-dismissible, .text-danger').remove();
+
+				if (json['redirect']) {
+					location = json['redirect'];
+				}
+
+				if (json['error'] && json['error']['error_warning']) {
+					fmNotify('danger', '<div class="alert-text-item">' + json['error']['error_warning'] + '</div>');
+				}
+
+				if (json['success']) {
+					fmNotify('success', json['success']);
+
+					if(typeof octYandexEcommerce == 'function') {
+						octYandexEcommerce(json);
+				    }
+
+					// Need to set timeout otherwise it wont update the total
+					setTimeout(function () {
+						$('.fm-menu-cart-index').html(json['total_products']);
+						$('.fm-menu-cart-text').html(json['total_amount']);
+					}, 100);
+				}
+			},
+			error: function(xhr, ajaxOptions, thrownError) {
+				alert(thrownError + "\r\n" + xhr.statusText + "\r\n" + xhr.responseText);
+			}
+		});
+	},
+	'update': function(key, quantity) {
+		$.ajax({
+			url: 'index.php?route=checkout/cart/edit',
+			type: 'post',
+			data: 'key=' + key + '&quantity=' + (typeof(quantity) != 'undefined' ? quantity : 0),
+			dataType: 'json',
+			cache: false,
+			beforeSend: function() {
+				$('#cart > button').button('loading');
+			},
+			complete: function() {
+				$('#cart > button').button('reset');
+			},
+			success: function(json) {
+				// Need to set timeout otherwise it wont update the total
+				setTimeout(function () {
+					$('#oct-cart-quantity, .header-cart-index, #mobile_cart_index').html(json['total_products']);
+					$('.fm-menu-cart-text').html(json['total_amount']);
+				}, 100);
+
+				var now_location = String(document.location.pathname);
+
+				if ((now_location == '/cart/') || (now_location == '/cart') || (now_location == '/checkout/') || (now_location == '/checkout') || (getURLVar('route') == 'checkout/cart') || (getURLVar('route') == 'checkout/checkout')) {
+					location = 'index.php?route=checkout/cart';
+				} else {
+					$('#cart > ul').load('index.php?route=common/cart/info ul li');
+				}
+			},
+			error: function(xhr, ajaxOptions, thrownError) {
+				alert(thrownError + "\r\n" + xhr.statusText + "\r\n" + xhr.responseText);
+			}
+		});
+	},
+	'remove': function(key) {
+		$.ajax({
+			url: 'index.php?route=checkout/cart/remove',
+			type: 'post',
+			data: 'key=' + key,
+			dataType: 'json',
+			cache: false,
+			beforeSend: function() {
+				$('#cart > button').button('loading');
+			},
+			complete: function() {
+				$('#cart > button').button('reset');
+			},
+			success: function(json) {
+				// Need to set timeout otherwise it wont update the total
+				setTimeout(function () {
+					//$('#oct-cart-quantity, .header-cart-index, .mobile-header-index').html(json['total_products']);
+					//$('.fm-cart-text').html(json['total_amount']);
+				}, 100);
+
+				var now_location = String(document.location.pathname);
+
+				if ((now_location == '/cart/') || (now_location == '/cart') || (now_location == '/checkout/') || (now_location == '/checkout') || (getURLVar('route') == 'checkout/cart') || (getURLVar('route') == 'checkout/checkout')) {
+					location = 'index.php?route=checkout/cart';
+				} else {
+					$('#cart > ul').load('index.php?route=common/cart/info ul li');
+				}
+			},
+			error: function(xhr, ajaxOptions, thrownError) {
+				alert(thrownError + "\r\n" + xhr.statusText + "\r\n" + xhr.responseText);
+			}
+		});
+	}
+}
+
+$('body').on('click', '.fm-plus-ocapp', function() {
+	const oldVal = $(this).prev().val();
+	const order_step = parseFloat($(this).parent().find('.order_step').val());
+	var newVal = parseFloat($(this).prev().val()) + parseFloat(order_step);
+
+	$(this).prev().val(newVal.toFixed(1));
+});
+
+$('body').on('click', '.fm-minus-ocapp', function() {
+	const oldVal = $(this).next().val();
+	const minimum = $(this).parent().find('.min-qty').val();
+	const order_step = parseFloat($(this).parent().find('.order_step').val());
+  
+	if (oldVal > minimum) {
+    	var newVal = parseFloat($(this).next().val()) - parseFloat(order_step);
+	} else {
+    	newVal = 1;
+	}
+  
+	if (newVal < minimum) {
+    	newVal = minimum;
+	}
+  
+	$(this).next().val(newVal.toFixed(1));
+});
+				</script>
+						
+
+						<script>
+			function getOctInformationBar() {
+				$.ajax({
+					url: "index.php?route=common/footer/getOctInfoBar",
+					type: "post",
+					dataType: "json",
+					cache: false,
+					success: function(t) {
+						if (t['text_oct_information_bar']) {
+							var html = '<div id="oct-infobar"><div class="container"><div class="row"><div class="col-lg-12 d-flex align-items-center justify-content-between flex-column flex-md-row"><div class="oct-infobar-text">'+ t['text_oct_information_bar'] +'</div><button type="button" id="oct-infobar-btn" class="mt-3 mt-md-0">'+ t['oct_info_bar_close'] +'</button></div></div></div></div>';
+
+							$("#top").before(html);
+
+							$('#oct-infobar-btn').on('click', function () {
+								$('#oct-infobar').addClass('hidden');
+								const date = new Date(t['oct_information_bar_day_now'].replace(/-/g, "/"));
+								date.setTime(date.getTime() + (t['oct_info_max_day'] * 24 * 60 * 60 * 1000));
+								document.cookie = t['oct_information_bar_value']+'=1; path=/; expires=' + date.toUTCString();
+							});
+						}
+					},
+					error: function(e, t, i) {
+					}
+				});
+			}
+
+			$(function() {
+				if (getOCTCookie('oct_information_bar') == 'undefined') {
+					getOctInformationBar();
+				}
+			});
+			</script>
+			
+						
+
+						<script>
+			function get_oct_policy() {
+				$.ajax({
+					url: "index.php?route=common/footer/getOctPolicy",
+					type: "post",
+					dataType: "json",
+					cache: false,
+					success: function(t) {
+						if (t['text_oct_policy']) {
+							var html = '<div id="oct-policy" class="fixed-bottom"><div class="container"><div class="row"><div class="col-lg-12 d-flex align-items-center justify-content-between flex-column flex-md-row"><div class="oct-policy-text">'+ t['text_oct_policy'] +'</div><button type="button" id="oct-policy-btn">'+ t['oct_policy_accept'] +'</button></div></div></div></div>';
+
+							$('body').append(html);
+
+							$('#oct-policy-btn').on('click', function () {
+								$('#oct-policy').addClass('hidden');
+								const date = new Date(t['oct_policy_day_now'].replace(/-/g, "/"));
+								date.setTime(date.getTime() + (t['oct_max_day'] * 24 * 60 * 60 * 1000));
+								document.cookie = t['oct_policy_value']+'=1; path=/; expires=' + date.toUTCString();
+							});
+						}
+					},
+					error: function(e, t, i) {
+					}
+				});
+			}
+
+			$(function() {
+				if (getOCTCookie('mr_policy') == 'undefined') {
+					get_oct_policy();
+				}
+			});
+			</script>
+						
+
+
+
+
+
+
+
+
+
+
+			
+
+	 	  <script>
+	  $.each($("[onclick^='cart.add']"), function() {
+	  product_id = $(this).attr('onclick').match(/[0-9]+/);
+	  $(this).addClass('remarketing_cart_button').attr('data-product_id', product_id);
+	  })
+	  
+	  $(document).on('click', '.remarketing_cart_button', function(){
+		 product_id = $(this).attr('data-product_id');
+		  $.ajax({ 
+              type: 'post',
+              url:  'index.php?route=product/product/shortProduct',
+			  data: 'product_id='+product_id,
+              dataType: 'json',
+              success: function(json) {
+			  if (json['success']){
+			
+			  special = parseInt(json['product']['special']).toFixed(2);
+			  price = parseInt(json['product']['price']).toFixed(2);
+			  if(!isNaN(special) && special > 0) price = special;
+			  			 if (typeof  fbq != 'undefined') {
+              fbq('track', 'AddToCart', {
+                content_name: json['product']['name'], 
+                content_ids: "['" + json['product']['facebook_id'] + "']", 
+                content_type: 'product',
+                content_category: $('h1').text(),
+                value: price,
+                currency: 'UAH' 
+              }); 
+			}
+				
+			
+		}
+	 }
+		 })
+	  })
+	  </script>
+	  
+
+</body>
+</html>
+
