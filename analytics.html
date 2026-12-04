@@ -52,15 +52,31 @@
                     <div><h2>Історія цін</h2></div>
                 </div>
 
-                <label class="analytics-product-search" for="product-select">
-                    <span>⌕</span>
-                    <select id="product-select">
-                        <option value="milk">Молоко</option>
-                        <option value="coffee">Кава мелена</option>
-                        <option value="eggs">Яйця курячі</option>
-                        <option value="pasta">Макарони</option>
-                    </select>
-                </label>
+                <div class="analytics-controls">
+    <label class="analytics-product-search" for="product-select">
+        <span>⌕</span>
+        <select id="product-select">
+            <option value="milk">Молоко</option>
+            <option value="coffee">Кава мелена</option>
+            <option value="eggs">Яйця курячі</option>
+            <option value="pasta">Макарони</option>
+        </select>
+    </label>
+
+    <label class="analytics-search-field" for="analytics-search">
+        <input
+            type="search"
+            id="analytics-search"
+            placeholder="Знайти товар..."
+            autocomplete="off"
+        >
+    </label>
+<label class="analytics-store-field" for="analytics-store">
+    <select id="analytics-store">
+        <option value="">Усі магазини</option>
+    </select>
+</label>
+</div>
 
                 <div class="period-tabs" role="group" aria-label="Період графіка">
                     <button type="button" class="period-button active" data-period="7" aria-pressed="true">7 днів</button>

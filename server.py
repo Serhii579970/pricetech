@@ -715,6 +715,13 @@ def scheduler():
 
 
 STATIC = {"/": "index.html", "/index.html": "index.html",
+          "/login.html": "login.html", "/login.css": "login.css", "/login.js": "login.js",
+          "/register.html": "register.html", "/register.css": "register.css", "/register.js": "register.js",
+          "/profile.html": "profile.html", "/profile.css": "profile.css", "/profile.js": "profile.js",
+          "/avatar.css": "avatar.css", "/avatar.js": "avatar.js",
+          "/auth-guard.js": "auth-guard.js", "/supabase.js": "supabase.js",
+          "/analytics.html": "analytics.html","/analytics.css": "analytics.css","/analytics.js": "analytics.js", "/calories.html": "calories.html",
+          "/notifications.html": "notifications.html", "/shopping-list.html": "shopping-list.html",
           "/search.html": "search.html", "/search": "search.html",
           "/search.css": "search.css", "/search.js": "search.js",
           "/style.css": "style.css", "/app.js": "app.js",
@@ -749,20 +756,36 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Access-Control-Allow-Origin", "*")
         self.end_headers()
         self.wfile.write(body)
-
     def do_GET(self):
         path = self.path.split("?")[0]
+
+        if path == "/api/price-history":
+            history = []
+            for file in sorted(BACKUP_DIR.glob("products-*.json")):
+                try:
+                    data = json.loads(file.read_text(encoding="utf-8"))
+                    history.append({
+                        "date": file.stem.replace("products-", ""),
+                        "products": data.get("products", [])
+                    })
+                except (json.JSONDecodeError, OSError):
+                    continue
+
+            body = json.dumps(history, ensure_ascii=False).encode("utf-8")
+            return self._send(200, body, "application/json; charset=utf-8")
+
         if path == "/api/products":
             with lock:
                 body = DATA_FILE.read_bytes() if DATA_FILE.exists() else None
             if body is None:
                 return self._send(503, b'{"error":"data not ready"}', "application/json")
             return self._send(200, body, "application/json; charset=utf-8")
-        name = static_file(path)  # віддаємо лише дозволені файли
+
+        name = static_file(path)
         if name:
             return self._send(200, (ROOT / name).read_bytes(), TYPES[Path(name).suffix.lower()])
-        self._send(404, b"Not found", "text/plain; charset=utf-8")
 
+        self._send(404, b"Not found", "text/plain; charset=utf-8")
     def log_message(self, *a):
         pass
 
