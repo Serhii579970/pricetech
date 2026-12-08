@@ -136,3 +136,68 @@
     .period-button { font-size: 9px; }
     .chart-wrap { height: 230px; }
 }
+
+
+.analytics-controls {
+    display: grid;
+    grid-template-columns: minmax(130px, 1fr) minmax(130px, 1fr);
+    gap: 10px;
+    margin-bottom: 9px;
+}
+
+.analytics-search-field {
+    min-width: 0;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    border: 1px solid rgba(91,143,190,.28);
+    border-radius: 10px;
+    background: #102139;
+}
+
+.analytics-search-field input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    color: #dce8f7;
+    background: transparent;
+    font-size: 12px;
+}
+
+.analytics-search-field input::placeholder {
+    color: #91a2b9;
+}
+
+@media (max-width: 520px) {
+    .analytics-controls {
+        grid-template-columns: 1fr;
+    }
+}
+.analytics-store-field {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    height: 38px;
+    padding: 0 10px;
+    border: 1px solid rgba(91, 143, 190, .28);
+    border-radius: 10px;
+    background: #102139;
+}
+
+.analytics-store-field select {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    color: #dce8f7;
+    background: #102139;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.analytics-store-field option {
+    background: #102139;
+    color: white;
+}
