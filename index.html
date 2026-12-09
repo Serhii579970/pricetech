@@ -75,10 +75,10 @@
 
                 <div class="hero-buttons">
 
-                   <a href="search.html" class="primary-button">
+                   <button type="button" class="primary-button" id="start-button">
     Почати зараз
     <span>→</span>
-</a>
+</button>
 
                     <button class="secondary-button" id="more-button">
                         Дізнатися більше
@@ -156,7 +156,39 @@
             </p>
         </section>
 
-    </main>
+<!-- ВІКНО ВИБОРУ СПОСОБУ ВХОДУ -->
+<div class="access-modal" id="access-modal">
+    <div class="access-modal-content">
+<button class="modal-close" id="modal-close">
+    ×
+</button>
+
+        <div class="modal-icon">🛍️</div>
+
+        <h2>Ласкаво просимо до PriceTech!</h2>
+
+        <p>
+            Обери, як бажаєш продовжити користування платформою.
+        </p>
+
+        <a href="login.html" class="modal-login">
+            Увійти або зареєструватися
+            <span>→</span>
+        </a>
+
+        <a href="search.html" class="modal-guest">
+            Продовжити без реєстрації
+        </a>
+
+        <p class="modal-note">
+            Ти завжди зможеш створити акаунт пізніше.
+        </p>
+
+    </div>
+</div>
+</main>
+
+
 
 
     <script src="app.js"></script>
