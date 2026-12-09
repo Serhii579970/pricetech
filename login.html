@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вхід | PriceTech</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <main class="login-container">
+
+        <section class="login-intro">
+            <a href="index.html" class="logo">
+               <img src="assets/logo.png" alt="PriceTech">
+            </a>
+
+            <div class="intro-content">
+                <span class="intro-label">РАДІ БАЧИТИ ТЕБЕ ЗНОВУ</span>
+
+                <h1>
+                    Розумні покупки
+                    <span>починаються тут!</span>
+                </h1>
+
+                <p>
+                    Увійди до свого акаунту PriceTech,
+                    порівнюй ціни, знаходь вигідні пропозиції
+                    та плануй покупки зручно.
+                </p>
+
+                <div class="intro-features">
+                    <div>✦ Порівняння цін</div>
+                    <div>✦ Магазини поруч</div>
+                    <div>✦ Твоя історія покупок</div>
+                </div>
+            </div>
+
+            <p class="intro-footer">
+                PriceTech — купуй розумніше щодня.
+            </p>
+        </section>
+
+        <section class="login-form-section">
+
+            <div class="login-card">
+
+                <a href="index.html" class="mobile-logo">
+                    Price<span>Tech</span>
+                </a>
+
+                <div class="form-heading">
+                    <span class="form-label">З ПОВЕРНЕННЯМ!</span>
+                    <h2>Вхід до акаунту</h2>
+                    <p>Введи свої дані, щоб продовжити роботу з PriceTech.</p>
+                </div>
+
+                <form id="login-form">
+
+                    <div class="form-group">
+                        <label for="email">Електронна пошта</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="example@gmail.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Пароль</label>
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Введіть пароль"
+                            autocomplete="current-password"
+                            required
+                        >
+                    </div>
+
+                    <div class="forgot-password">
+                        <a href="forgot-password.html">Забули пароль?</a>
+                    </div>
+
+                    <button type="submit" id="login-button">
+                        Увійти
+                        <span>→</span>
+                    </button>
+
+                    <p id="login-message" aria-live="polite"></p>
+
+                </form>
+
+                <div class="form-divider">
+                    <span>ЩЕ НЕ МАЄШ АКАУНТУ?</span>
+                </div>
+
+                <p class="register-link">
+                    <a href="register.html">Створити акаунт</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="login.js"></script>
+
+</body>
+</html>

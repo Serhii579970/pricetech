@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій профіль | PriceTech</title>
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="avatar.css">
+</head>
+<body>
+<div class="app-layout" id="profile-app" style="visibility: hidden;">
+    <aside class="sidebar">
+        <a href="index.html" class="sidebar-logo">
+            <img src="assets/logo.png" alt="PriceTech">
+        </a>
+        <nav class="sidebar-nav" aria-label="Головна навігація">
+            <a href="index.html" class="sidebar-link"><span>⌂</span> Головна</a>
+            <a href="search.html" class="sidebar-link"><span>⌕</span> Пошук</a>
+            <a href="map.html" class="sidebar-link"><span>▧</span> Карта магазинів</a>
+            <a href="shopping-list.html" class="sidebar-link"><span>🛒</span> Список покупок</a>
+            <a href="calories.html" class="sidebar-link"><span>◉</span> Калорії</a>
+            <a href="analytics.html" class="sidebar-link"><span>▥</span> Аналітика цін</a>
+            <a href="notifications.html" class="sidebar-link"><span>♧</span> Сповіщення</a>
+            <a href="profile.html" class="sidebar-link active" aria-current="page"><span>♙</span> Профіль</a>
+        </nav>
+        <div class="sidebar-bottom">
+            <p>PriceTech © 2026</p>
+            <p>Розумні покупки — ближче</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div class="topbar-spacer"></div>
+            <a class="top-icon" href="notifications.html" aria-label="Сповіщення" title="Сповіщення">♧<i></i></a>
+            <a class="avatar top-avatar guest-avatar" href="login.html" aria-label="Увійти або зареєструватися" id="top-avatar">♙</a>
+        </header>
+
+        <section class="welcome-heading">
+            <div>
+                <span class="eyebrow">PERSONAL ACCOUNT</span>
+                <h1>Привіт, <span id="welcome-name">Вікторіє</span>! 👋</h1>
+                <p>Керуй своїми налаштуваннями та переглядай статистику.</p>
+            </div>
+            <div class="status-pill"><span></span> Особистий кабінет</div>
+        </section>
+
+        <section class="profile-grid">
+            <article class="panel profile-card">
+                <div class="panel-title">
+                    <div>
+                        <h2>Особиста інформація</h2>
+                        <p>Твої дані у PriceTech</p>
+                    </div>
+                    <span class="panel-icon">♙</span>
+                </div>
+
+                <div class="identity">
+                    <div class="profile-photo-wrap">
+                        <div class="profile-photo" id="profile-photo" aria-label="Фото профілю">В</div>
+                        <label class="photo-edit" for="avatar-upload" title="Завантажити фото">✎</label>
+                        <input id="avatar-upload" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+                    </div>
+                    <div class="identity-copy">
+                       <h3 id="profile-name">Завантаження...</h3>
+                        <p id="profile-email"></p>
+                        <span class="verified-pill">● Мій акаунт PriceTech</span>
+                    </div>
+                </div>
+
+                <div class="profile-actions">
+                    <button class="action-row" type="button" id="edit-profile">
+                        <span class="action-icon">⚙</span>
+                        <span><strong>Налаштування профілю</strong><small>Зміни ім'я та електронну пошту</small></span>
+                        <b>›</b>
+                    </button>
+                    <a class="action-row" href="notifications.html">
+                        <span class="action-icon">♧</span>
+                        <span><strong>Мої обрані товари</strong><small>Керування сповіщеннями</small></span>
+                        <b>›</b>
+                    </a>
+                    <a class="action-row" href="shopping-list.html">
+                        <span class="action-icon">▤</span>
+                        <span><strong>Історія покупок</strong><small>Перегляд списків покупок</small></span>
+                        <b>›</b>
+                    </a>
+                    <a class="action-row" href="notifications.html">
+                        <span class="action-icon">♡</span>
+                        <span><strong>Допомога та підтримка</strong><small>Інформація та зворотний зв'язок</small></span>
+                        <b>›</b>
+                    </a>
+                </div>
+<button type="button" id="logout-button" class="logout-button">
+    ↪ Вийти з акаунта
+</button>
+                <div class="profile-note" id="profile-note" role="status" aria-live="polite">
+                    Дані цього демо-профілю зберігаються лише в цьому браузері.
+                </div>
+            </article>
+
+            <div class="right-column">
+                <section class="stats-grid" aria-label="Моя статистика">
+                    <article class="panel stat-card">
+                        <span class="stat-label">Зекономлено</span>
+                        <strong class="stat-value">3 248 <small>₴</small></strong>
+                        <span class="stat-caption">за весь час</span>
+                    </article>
+                    <article class="panel stat-card">
+                        <span class="stat-label">Знайдено товарів</span>
+                        <strong class="stat-value">128</strong>
+                        <span class="stat-caption">вигідних пропозицій</span>
+                    </article>
+                    <article class="panel stat-card">
+                        <span class="stat-label">Відвідано магазинів</span>
+                        <strong class="stat-value">18</strong>
+                        <span class="stat-caption">у твоєму місті</span>
+                    </article>
+                    <article class="panel stat-card">
+                        <span class="stat-label">Обраних товарів</span>
+                        <strong class="stat-value">12</strong>
+                        <span class="stat-caption">у списку спостереження</span>
+                    </article>
+                </section>
+
+                <section class="panel achievement-card">
+                    <div class="achievement-icon">🏆</div>
+                    <div>
+                        <span class="eyebrow">ТВОЄ ДОСЯГНЕННЯ</span>
+                        <h2>Розумні покупки</h2>
+                        <p>Ти на шляху до вигідніших покупок!</p>
+                    </div>
+                    <span class="achievement-heart">♥</span>
+                </section>
+
+                <section class="panel profile-tip">
+                    <span class="tip-icon">✦</span>
+                    <div>
+                        <strong>Порада PriceTech</strong>
+                        <p>Додавай товари до обраного, щоб стежити за зміною їхніх цін.</p>
+                    </div>
+                    <a href="search.html">Знайти товари →</a>
+                </section>
+            </div>
+        </section>
+
+        <footer class="page-footer">PriceTech © 2026 · Розумні покупки — ближче.</footer>
+    </main>
+</div>
+
+<dialog class="edit-dialog" id="edit-dialog">
+    <form id="profile-form" method="dialog">
+        <div class="dialog-heading">
+            <div><span class="eyebrow">PROFILE SETTINGS</span><h2>Редагувати профіль</h2></div>
+            <button class="dialog-close" type="button" id="close-dialog" aria-label="Закрити">×</button>
+        </div>
+        <label for="name-input">Ім'я та прізвище</label>
+        <input id="name-input" name="name" type="text" maxlength="60" required placeholder="Наприклад, Вікторія Хомич">
+        <label for="email-input">Електронна пошта</label>
+        <input id="email-input" name="email" type="email" maxlength="120" required placeholder="name@example.com">
+        <p class="dialog-hint">На цьому етапі це демонстраційне редагування. Після підключення Supabase дані зберігатимуться в обліковому записі.</p>
+        <div class="dialog-actions">
+            <button class="secondary-button" type="button" id="cancel-edit">Скасувати</button>
+            <button class="primary-button" type="submit">Зберегти зміни</button>
+        </div>
+    </form>
+</dialog>
+
+<script type="module" src="profile.js"></script>
+    <script type="module" src="avatar.js"></script>
+</body>
+</html>
