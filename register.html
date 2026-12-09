@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстрація | PriceTech</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+    <main class="register-container">
+
+        <section class="register-intro">
+            <a href="index.html" class="logo">
+              <img src="assets/logo.png" alt="PriceTech">
+            </a>
+
+            <div class="intro-content">
+                <span class="intro-label">РОЗУМНІ ПОКУПКИ — БЛИЖЧЕ</span>
+
+                <h1>
+                    Знаходь найкращі ціни
+                    <span>поруч із собою!</span>
+                </h1>
+
+                <p>
+                    Приєднуйся до PriceTech, порівнюй ціни
+                    в магазинах свого міста та купуй вигідніше.
+                </p>
+
+                <div class="intro-features">
+                    <div>✦ Порівняння цін</div>
+                    <div>✦ Магазини поруч</div>
+                    <div>✦ Розумні покупки</div>
+                </div>
+            </div>
+
+            <p class="intro-footer">
+                PriceTech — купуй розумніше щодня.
+            </p>
+        </section>
+
+        <section class="register-form-section">
+
+            <div class="register-card">
+
+                <a href="index.html" class="mobile-logo">Price<span>Tech</span></a>
+
+                <div class="form-heading">
+                    <span class="form-label">ПРИЄДНУЙСЯ ДО НАС</span>
+                    <h2>Створити акаунт</h2>
+                    <p>Заповни дані, щоб розпочати роботу з PriceTech.</p>
+                </div>
+
+                <form id="register-form">
+
+                    <div class="form-group">
+                        <label for="full-name">Ім'я</label>
+                        <input
+                            type="text"
+                            id="full-name"
+                            placeholder="Введіть ваше ім'я"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Електронна пошта</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="example@gmail.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Пароль</label>
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Мінімум 8 символів"
+                            minlength="8"
+                            autocomplete="new-password"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirm-password">Підтвердження пароля</label>
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            placeholder="Повторіть пароль"
+                            minlength="8"
+                            autocomplete="new-password"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" id="register-button">
+                        Зареєструватися
+                        <span>→</span>
+                    </button>
+
+                    <p id="register-message" aria-live="polite"></p>
+
+                </form>
+
+                <div class="form-divider">
+                    <span>ВЖЕ МАЄШ АКАУНТ?</span>
+                </div>
+
+                <p class="login-link">
+                    <a href="login.html">Увійти до акаунту</a>
+                </p>
+
+                <p class="terms">
+                    Створюючи акаунт, ти погоджуєшся з умовами
+                    використання сервісу.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="register.js"></script>
+
+</body>
+</html>
