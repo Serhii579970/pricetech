@@ -567,6 +567,12 @@ button { cursor: pointer; }
     color: #e23f38;
     font-size: 16px;
 }
+
+.pt-store-pin-badge.logo-rukavychka {
+    background: #ffffff;
+    color: #52ae32;
+    font-size: 16px;
+}
 .pt-store-pin-badge.logo-default {
     background: var(--green);
     color: #06150f;
@@ -1160,6 +1166,7 @@ button { cursor: pointer; }
 .logo-silpo { color: #e64b46; font-size: 20px; }
 .logo-varus { background: #f58220; color: #fff; }
 .logo-aushan { color: #e23f38; font-size: 20px; }
+.logo-rukavychka { color: #52ae32; font-size: 20px; }
 .logo-default { background: var(--green); color: #06150f; font-size: 14px; }
 
 .store-details { min-width: 0; }

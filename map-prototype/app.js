@@ -183,6 +183,7 @@ function getStoreBrandMeta(storeName) {
     if (lower.includes('сільпо') || lower.includes('silpo')) return { cls: 'logo-silpo', label: 'С' };
     if (lower.includes('varus')) return { cls: 'logo-varus', label: 'V' };
     if (lower.includes('ашан')) return { cls: 'logo-aushan', label: 'А' };
+    if (lower.includes('рукавичка') || lower.includes('rukavychka')) return { cls: 'logo-rukavychka', label: 'Р' };
     return { cls: 'logo-default', label: storeName.slice(0, 2).toUpperCase() };
 }
 
